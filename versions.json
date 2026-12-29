@@ -453,20 +453,20 @@
   "act512": {
    "title": "ACT 512 \u00b7 Financial Statement Analysis",
    "short": "ACT 512",
-   "version": "10f613091576",
-   "built": "2026-12-29 13:01",
-   "bytes": 126679856,
+   "version": "694975865041",
+   "built": "2026-12-29 13:13",
+   "bytes": 126916586,
    "clips": 220,
    "files": [
     {
      "url": "/act512/index.html",
-     "bytes": 1794462,
-     "hash": "36bafb4c7c7475b1"
+     "bytes": 1794248,
+     "hash": "a18ef02cfbe69430"
     },
     {
      "url": "/act512/clips.json",
      "bytes": 15034,
-     "hash": "15d4f4e56c929d8e"
+     "hash": "7c70bb8c59841dc0"
     },
     {
      "url": "/act512/s/00-853ce5da85.js",
@@ -474,9 +474,9 @@
      "hash": "853ce5da857ab5e0"
     },
     {
-     "url": "/act512/s/01-a919f91336.js",
-     "bytes": 12773893,
-     "hash": "a919f913363a353c"
+     "url": "/act512/s/01-97a4ccc30d.js",
+     "bytes": 12320458,
+     "hash": "97a4ccc30d9a3b7a"
     },
     {
      "url": "/act512/s/02-ec7a648bff.js",
@@ -489,9 +489,9 @@
      "hash": "4a5b49b28278d6f5"
     },
     {
-     "url": "/act512/s/04-dc314377f2.js",
-     "bytes": 981385,
-     "hash": "dc314377f2c12725"
+     "url": "/act512/s/04-985a4d6592.js",
+     "bytes": 981602,
+     "hash": "985a4d659244b30c"
     },
     {
      "url": "/act512/m/p63dfc1d2a5c8d3ef.bin",
@@ -504,24 +504,24 @@
      "hash": "5dbcc792f734e2d8"
     },
     {
-     "url": "/act512/m/p8fb926966c9079a4.bin",
-     "bytes": 20625325,
-     "hash": "8fb926966c9079a4"
+     "url": "/act512/m/p377518e28e67d858.bin",
+     "bytes": 20844054,
+     "hash": "377518e28e67d858"
     },
     {
-     "url": "/act512/m/p266c172eadf7a48a.bin",
-     "bytes": 20615173,
-     "hash": "266c172eadf7a48a"
+     "url": "/act512/m/p57861ff3cbf4186d.bin",
+     "bytes": 20691878,
+     "hash": "57861ff3cbf4186d"
     },
     {
-     "url": "/act512/m/pa06a154c3e39f2b3.bin",
-     "bytes": 20678187,
-     "hash": "a06a154c3e39f2b3"
+     "url": "/act512/m/p6a2754d77da91835.bin",
+     "bytes": 20692980,
+     "hash": "6a2754d77da91835"
     },
     {
-     "url": "/act512/m/p38b14fa354b76b97.bin",
-     "bytes": 5160811,
-     "hash": "38b14fa354b76b97"
+     "url": "/act512/m/pe9230d7579680ff1.bin",
+     "bytes": 5540746,
+     "hash": "e9230d7579680ff1"
     }
    ]
   }
