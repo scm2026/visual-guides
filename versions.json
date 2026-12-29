@@ -3,15 +3,15 @@
   "act513": {
    "title": "ACT 513 \u00b7 Managerial Accounting",
    "short": "ACT 513",
-   "version": "803eab1fd02a",
-   "built": "2026-12-29 01:14",
-   "bytes": 127817069,
+   "version": "d520dfce01ee",
+   "built": "2026-12-29 03:03",
+   "bytes": 128176171,
    "clips": 236,
    "files": [
     {
      "url": "/act513/index.html",
-     "bytes": 2238083,
-     "hash": "0ac7320efe51b7ac"
+     "bytes": 1923814,
+     "hash": "74803eada539661e"
     },
     {
      "url": "/act513/clips.json",
@@ -19,37 +19,47 @@
      "hash": "4c907cd9789b3f73"
     },
     {
-     "url": "/act513/s/00-853ce5da85.js",
+     "url": "/act513/s/00-52c50e9811.js",
+     "bytes": 673371,
+     "hash": "52c50e9811379fd1"
+    },
+    {
+     "url": "/act513/s/01-853ce5da85.js",
      "bytes": 651416,
      "hash": "853ce5da857ab5e0"
     },
     {
-     "url": "/act513/s/01-8fc211f1c2.js",
-     "bytes": 19293207,
-     "hash": "8fc211f1c25143ff"
+     "url": "/act513/s/02-d1e8045406.js",
+     "bytes": 17883648,
+     "hash": "d1e8045406214a7e"
     },
     {
-     "url": "/act513/s/02-ec7a648bff.js",
+     "url": "/act513/s/03-2c45ea25c0.js",
+     "bytes": 1409559,
+     "hash": "2c45ea25c048d036"
+    },
+    {
+     "url": "/act513/s/04-ec7a648bff.js",
      "bytes": 958303,
      "hash": "ec7a648bff293a54"
     },
     {
-     "url": "/act513/s/03-4a5b49b282.js",
+     "url": "/act513/s/05-4a5b49b282.js",
      "bytes": 660161,
      "hash": "4a5b49b28278d6f5"
     },
     {
-     "url": "/act513/s/04-7d56842fbd.js",
+     "url": "/act513/s/06-7d56842fbd.js",
      "bytes": 5599402,
      "hash": "7d56842fbd0fbffe"
     },
     {
-     "url": "/act513/s/05-0e5a0e7723.js",
+     "url": "/act513/s/07-0e5a0e7723.js",
      "bytes": 595818,
      "hash": "0e5a0e7723c7fc46"
     },
     {
-     "url": "/act513/s/06-81719321cc.js",
+     "url": "/act513/s/08-81719321cc.js",
      "bytes": 2141714,
      "hash": "81719321cc86a9e7"
     },
