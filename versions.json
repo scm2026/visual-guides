@@ -453,20 +453,20 @@
   "act512": {
    "title": "ACT 512 \u00b7 Financial Statement Analysis",
    "short": "ACT 512",
-   "version": "afafb349a1f3",
-   "built": "2026-12-29 13:38",
-   "bytes": 128811022,
+   "version": "4e55c4b2e445",
+   "built": "2026-12-29 13:50",
+   "bytes": 129371381,
    "clips": 220,
    "files": [
     {
      "url": "/act512/index.html",
-     "bytes": 1793912,
-     "hash": "8b36108818970bc8"
+     "bytes": 1793543,
+     "hash": "1b5de1d79d88416a"
     },
     {
      "url": "/act512/clips.json",
      "bytes": 15030,
-     "hash": "2cb02e47cd4dd176"
+     "hash": "401842d00a0c76fb"
     },
     {
      "url": "/act512/s/00-853ce5da85.js",
@@ -474,9 +474,9 @@
      "hash": "853ce5da857ab5e0"
     },
     {
-     "url": "/act512/s/01-5ab26cfcf4.js",
-     "bytes": 10013254,
-     "hash": "5ab26cfcf412f02d"
+     "url": "/act512/s/01-9452143eed.js",
+     "bytes": 8817606,
+     "hash": "9452143eed801c88"
     },
     {
      "url": "/act512/s/02-ec7a648bff.js",
@@ -489,9 +489,9 @@
      "hash": "4a5b49b28278d6f5"
     },
     {
-     "url": "/act512/s/04-6ec56abb0e.js",
-     "bytes": 981404,
-     "hash": "6ec56abb0e8280a2"
+     "url": "/act512/s/04-99d7372484.js",
+     "bytes": 981240,
+     "hash": "99d7372484c84333"
     },
     {
      "url": "/act512/m/p63dfc1d2a5c8d3ef.bin",
@@ -509,19 +509,19 @@
      "hash": "3a97b3e925e350c5"
     },
     {
-     "url": "/act512/m/p8816b6baed45c3e6.bin",
-     "bytes": 20760282,
-     "hash": "8816b6baed45c3e6"
+     "url": "/act512/m/p86120bbbf02b0faa.bin",
+     "bytes": 20881803,
+     "hash": "86120bbbf02b0faa"
     },
     {
-     "url": "/act512/m/p14d99612e6013105.bin",
-     "bytes": 20797382,
-     "hash": "14d99612e6013105"
+     "url": "/act512/m/pd8373943be40b332.bin",
+     "bytes": 20915477,
+     "hash": "d8373943be40b332"
     },
     {
-     "url": "/act512/m/pc22c8571f438b5c2.bin",
-     "bytes": 9502606,
-     "hash": "c22c8571f438b5c2"
+     "url": "/act512/m/p440166a97dcb925f.bin",
+     "bytes": 11019530,
+     "hash": "440166a97dcb925f"
     }
    ]
   }
