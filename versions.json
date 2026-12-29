@@ -3,15 +3,15 @@
   "act513": {
    "title": "ACT 513 \u00b7 Managerial Accounting",
    "short": "ACT 513",
-   "version": "d520dfce01ee",
-   "built": "2026-12-29 03:03",
-   "bytes": 128176171,
+   "version": "8e55b6103c95",
+   "built": "2026-12-29 11:33",
+   "bytes": 128186666,
    "clips": 236,
    "files": [
     {
      "url": "/act513/index.html",
-     "bytes": 1923814,
-     "hash": "74803eada539661e"
+     "bytes": 1934309,
+     "hash": "16775d0d25ccdef9"
     },
     {
      "url": "/act513/clips.json",
@@ -93,15 +93,15 @@
   "cdd1": {
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
-   "version": "934cd1ae775b",
-   "built": "2026-12-29 01:14",
-   "bytes": 430381497,
+   "version": "5ad5a64a968a",
+   "built": "2026-12-29 11:33",
+   "bytes": 430391992,
    "clips": 699,
    "files": [
     {
      "url": "/cdd1/index.html",
-     "bytes": 11207504,
-     "hash": "e677762747cce641"
+     "bytes": 11217999,
+     "hash": "351304efbe281f46"
     },
     {
      "url": "/cdd1/clips.json",
@@ -253,15 +253,15 @@
   "cdd2": {
    "title": "CDD Playbook \u00b7 Volume 2",
    "short": "CDD 2",
-   "version": "2c5a674e8a0d",
-   "built": "2026-12-29 01:15",
-   "bytes": 595548806,
+   "version": "313781fc0a38",
+   "built": "2026-12-29 11:33",
+   "bytes": 595559301,
    "clips": 876,
    "files": [
     {
      "url": "/cdd2/index.html",
-     "bytes": 9863011,
-     "hash": "cb33139dbde03805"
+     "bytes": 9873506,
+     "hash": "f4c3012f85045104"
     },
     {
      "url": "/cdd2/clips.json",
@@ -453,15 +453,15 @@
   "act512": {
    "title": "ACT 512 \u00b7 Financial Statement Analysis",
    "short": "ACT 512",
-   "version": "bb9e90affab0",
-   "built": "2026-12-29 11:07",
-   "bytes": 126568969,
+   "version": "f6e6ebf3f0ad",
+   "built": "2026-12-29 11:33",
+   "bytes": 126579464,
    "clips": 220,
    "files": [
     {
      "url": "/act512/index.html",
-     "bytes": 1783249,
-     "hash": "6a50552d7d30e775"
+     "bytes": 1793744,
+     "hash": "b8ddbcfdf36018a7"
     },
     {
      "url": "/act512/clips.json",
