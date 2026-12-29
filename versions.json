@@ -3,15 +3,15 @@
   "act513": {
    "title": "ACT 513 \u00b7 Managerial Accounting",
    "short": "ACT 513",
-   "version": "8e55b6103c95",
-   "built": "2026-12-29 11:33",
-   "bytes": 128186666,
+   "version": "7583c868ed75",
+   "built": "2026-12-29 18:39",
+   "bytes": 128188856,
    "clips": 236,
    "files": [
     {
      "url": "/act513/index.html",
-     "bytes": 1934309,
-     "hash": "16775d0d25ccdef9"
+     "bytes": 1936456,
+     "hash": "cda9836e619c0ec2"
     },
     {
      "url": "/act513/clips.json",
@@ -54,9 +54,9 @@
      "hash": "7d56842fbd0fbffe"
     },
     {
-     "url": "/act513/s/07-0e5a0e7723.js",
-     "bytes": 595818,
-     "hash": "0e5a0e7723c7fc46"
+     "url": "/act513/s/07-61fea921aa.js",
+     "bytes": 595861,
+     "hash": "61fea921aa4cdb7a"
     },
     {
      "url": "/act513/s/08-81719321cc.js",
@@ -93,15 +93,15 @@
   "cdd1": {
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
-   "version": "5ad5a64a968a",
-   "built": "2026-12-29 11:33",
-   "bytes": 430391992,
+   "version": "5d8fdd79f6c1",
+   "built": "2026-12-29 18:39",
+   "bytes": 430402067,
    "clips": 699,
    "files": [
     {
      "url": "/cdd1/index.html",
-     "bytes": 11217999,
-     "hash": "351304efbe281f46"
+     "bytes": 11228031,
+     "hash": "76189d69a8b40ed9"
     },
     {
      "url": "/cdd1/clips.json",
@@ -154,9 +154,9 @@
      "hash": "4ac88b33e558f289"
     },
     {
-     "url": "/cdd1/s/09-c60c8596ab.js",
-     "bytes": 1493091,
-     "hash": "c60c8596aba4eb4e"
+     "url": "/cdd1/s/09-7b9623d208.js",
+     "bytes": 1493134,
+     "hash": "7b9623d208c1219a"
     },
     {
      "url": "/cdd1/m/p14c6945534e5e855.bin",
@@ -253,15 +253,15 @@
   "cdd2": {
    "title": "CDD Playbook \u00b7 Volume 2",
    "short": "CDD 2",
-   "version": "313781fc0a38",
-   "built": "2026-12-29 11:33",
-   "bytes": 595559301,
+   "version": "57a3e3777a42",
+   "built": "2026-12-29 18:39",
+   "bytes": 595569333,
    "clips": 876,
    "files": [
     {
      "url": "/cdd2/index.html",
-     "bytes": 9873506,
-     "hash": "f4c3012f85045104"
+     "bytes": 9883538,
+     "hash": "aa13f4fd6ed6b182"
     },
     {
      "url": "/cdd2/clips.json",
@@ -453,15 +453,15 @@
   "act512": {
    "title": "ACT 512 \u00b7 Financial Statement Analysis",
    "short": "ACT 512",
-   "version": "ecb2249cc01d",
-   "built": "2026-12-29 17:47",
-   "bytes": 140408058,
+   "version": "de214b031bdd",
+   "built": "2026-12-29 18:39",
+   "bytes": 140410205,
    "clips": 220,
    "files": [
     {
      "url": "/act512/index.html",
-     "bytes": 2049952,
-     "hash": "ad3bd95f285d455d"
+     "bytes": 2052099,
+     "hash": "4a532d7fd219dd12"
     },
     {
      "url": "/act512/clips.json",
@@ -538,15 +538,15 @@
   "stats": {
    "title": "Statistics in Plain English",
    "short": "Statistics",
-   "version": "5b69a4ea0e70",
-   "built": "2026-12-29 18:08",
-   "bytes": 74684691,
+   "version": "719e9c9c8b36",
+   "built": "2026-12-29 18:39",
+   "bytes": 74694723,
    "clips": 166,
    "files": [
     {
      "url": "/stats/index.html",
-     "bytes": 1534924,
-     "hash": "6343887decdc3fdb"
+     "bytes": 1544956,
+     "hash": "211cce03b3b03e90"
     },
     {
      "url": "/stats/clips.json",
@@ -593,15 +593,15 @@
   "fpa": {
    "title": "FP&A and Performance Management",
    "short": "FP&A",
-   "version": "b46637617644",
-   "built": "2026-12-29 18:12",
-   "bytes": 447029605,
+   "version": "5b34ebb39bd2",
+   "built": "2026-12-29 18:39",
+   "bytes": 447031752,
    "clips": 572,
    "files": [
     {
      "url": "/fpa/index.html",
-     "bytes": 2633056,
-     "hash": "8053e6e4c88ede3f"
+     "bytes": 2635203,
+     "hash": "7421de14ab826678"
     },
     {
      "url": "/fpa/clips.json",

@@ -7100,28 +7100,83 @@ window.SHP={analyze,html:(s)=>html(s,null),show:(s,e)=>{filmOn=true;pinned=false
 })();
 </script><script>/* Guide search: a magnifier in the top right that opens into a search box.
    Indexes sessions, visuals (title, question, every label and note), glossary terms, deck slides and the
-   "from class" notes, all read from the page itself so it works the same in every guide. */
+   "from class" notes, all read from the page itself so it works the same in every guide.
+   Films first (2026-12-28, Sid: "I need to see which film first explains this"): what is SAID in each film is searched word by word. The
+   film that is first in course order to define the term ("X, which is ..") comes on top, then the film that explains it most fully, then the
+   others. A click plays the film from that sentence; "Slides" opens its slide of the same step. The glossary comes after the films.
+   Every deck (2026-12-29, Sid: "The search feature on the other decks does not work like the one for managerial accounting"): a deck without
+   slides is searched by the captions of its film steps, a film without word times by those captions, and "An API is the .." counts as a
+   definition where no film says ", which is ..". py/apppatch.py puts this file into every guide that goes to the iPad app. */
 (function(){
 const MAG='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 L21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
 const box=document.createElement('div');box.id='vsrch';box.className='vs-c';
 box.innerHTML=`<button type="button" class="vs-btn" aria-label="Search this guide" title="Search this guide (press /)">${MAG}</button>`+
- `<div class="vs-field"><span class="vs-ico">${MAG}</span><input id="vsq" type="search" autocomplete="off" spellcheck="false" placeholder="Search visuals, terms, slides…" aria-label="Search this guide"><span class="vs-n"></span><button type="button" class="vs-x" aria-label="Close search" title="Close (Esc)">×</button></div>`+
+ `<div class="vs-field"><span class="vs-ico">${MAG}</span><input id="vsq" type="search" autocomplete="off" spellcheck="false" placeholder="Search a term to see the film that explains it" aria-label="Search this guide"><span class="vs-n"></span><button type="button" class="vs-x" aria-label="Close search" title="Close (Esc)">×</button></div>`+
  `<div class="vs-res" role="listbox" hidden></div>`;
 document.body.appendChild(box);
 const btn=box.querySelector('.vs-btn'),q=box.querySelector('#vsq'),res=box.querySelector('.vs-res'),cnt=box.querySelector('.vs-n');
 const norm=s=>(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[‘’]/g,"'").replace(/[–—]/g,'-');
 const clean=s=>(s||'').replace(/\s+/g,' ').trim();
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-let IDX=null,hits=[],sel=-1,open=false;
+let IDX=null,hits=[],sel=-1,open=false,FILMS=null;
+const css=document.createElement('style');css.textContent=`#vsrch .vs-g.vs-f{background:#FFFDF6}#vsrch .vs-r.vs-fr{padding-right:92px;position:relative}#vsrch .vs-tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:#1F7A6D;border-radius:5px;padding:2px 7px;margin:0 6px 3px 0}#vsrch .vs-tag.b{background:#8A6622}#vsrch .vs-r .vs-play{color:#1F7A6D;font-weight:700}#vsrch .vs-sl{position:absolute;right:12px;top:50%;transform:translateY(-50%);border:1px solid #C9D0DE;background:#fff;border-radius:8px;font:700 12px/1 Inter,Segoe UI,Arial,sans-serif;color:#1B2C5C;padding:9px 10px;cursor:pointer}#vsrch .vs-sl:hover{border-color:#B8913A;color:#8A6622}#vsrch .vs-sh{padding:6px 14px 2px;font-size:12px;color:#6E7380;font-weight:700}`;document.head.appendChild(css);
+// ---- films ----
+const ABBR={abc:'activity based costing',tdabc:'time driven costing',roi:'return on investment',roe:'return on equity',ros:'return on sales',eva:'economic value added',ri:'residual income',cm:'contribution margin',cogs:'cost of goods sold',dol:'degree of operating leverage',mos:'margin of safety',bep:'breakeven'};
+const toks=x=>norm(x).replace(/-/g,' ').replace(/[^a-z0-9$%.' ]/g,' ').split(/\s+/).map(w=>w.replace(/^[.']+|[.']+$/g,'')).filter(Boolean);
+const STOP=new Set('the a an of to is are and or in on for what how why does do it that this with vs versus between difference'.split(' '));
+const steps=c=>(c.beats||[]).map((b,i,B)=>({t:B[i+1]?B[i+1].t-.05:c.dur,n:[clean(b.name&&!/^sc\d+$/.test(b.name)?b.name:b.cap)],x:clean(b.cap)}));   // a deck without slides
+function films(){const C=window.CONCEPTS||{},SL=window.FILMSLIDES||{},out=[],seen=new Set();
+ document.querySelectorAll('main section.session .cwatch[data-concept]').forEach(box=>{const f=box.dataset.concept,c=C[f];if(!c||!(c.words||c.beats)||seen.has(f))return;seen.add(f);
+  const w=[],t=[],raw=[],cut=new Set();const put=(x,at)=>toks(x).forEach((y,k)=>{w.push(y);t.push(at);raw.push(k?null:x);});
+  if(c.words)c.words.w.split('|').forEach((x,i)=>put(x,c.words.t[i]));
+  else (c.beats||[]).forEach((b,i)=>{const z=((c.beats[i+1]||{}).t||c.dur||b.t+20)-b.t,A=clean(b.cap).split(' ');A.forEach((x,k)=>{put(x,b.t+.3+z*.8*k/A.length);if(/[.?!:;]$/.test(x)||k===A.length-1)cut.add(w.length-1);});});
+  const len=i=>.075*w[i].length+.1,end=i=>i>=w.length-1||(c.words?t[i+1]-t[i]-len(i)>.42:cut.has(i));   // a pause: the sentence ends here
+  const b=box.closest('.board'),h=b&&b.querySelector('.bhead h3'),m=h&&h.textContent.match(/^\s*(\d+\.\d+)/),L=SL[f]||steps(c);
+  out.push({f,box,n:out.length,no:m?m[1]:String(window.MAPNUM&&MAPNUM(f)||''),bn:!!m,t:clean((box.querySelector('.cwl')||{}).textContent),w,at:t,raw,end,L,lt:L.map(r=>toks(r.n.join(' ')).join(' ')),lx:L.map(r=>toks((r.x||'')).join(' ')),tt:toks(((box.querySelector('.cwl')||{}).textContent||'')+' '+((L[0]||{}).q||'')).join(' ')});});
+ return out.length?out:false;}
+function filmHits(){let T=toks(q.value);if(!T.length)return null;if(T.length===1&&ABBR[T[0]])T=ABBR[T[0]].split(' ');
+ if(T.length>1){const J=T.join('').replace(/s$/,'');if(FILMS.some(F=>F.w.includes(J)))T=[J];}   // break-even = breakeven
+ const last=T.length-1,stem=T.map((x,i)=>i===last&&x.length>3?x.replace(/s$/,''):x),same=(a,i)=>i===last?a.startsWith(stem[i]):a===T[i],ph=T.join(' '),phs=stem.join(' '),has=x=>(' '+x).includes(' '+phs);
+ let R=FILMS.map(F=>{const W=F.w,hit=[];let def=-1,di=-1,d2=-1;for(let i=0;i+last<W.length;i++){let ok=true;for(let k=0;k<=last&&ok;k++)ok=same(W[i+k],k);if(!ok)continue;hit.push(i);
+   if(def<0){let j=i+last+1,x=0;while(x<3&&j<W.length&&W[j]!=='which'&&!F.end(j-1)){j++;x++;}
+    if(W[j]==='which'&&/^(is|are|means|mean|refers|refer|was)$/.test(W[j+1]||''))def=i,di=j;
+    else if(/^(called|named)$/.test(W[i-1]||'')||(/^(the|a|an)$/.test(W[i-1]||'')&&/^(called|named)$/.test(W[i-2]||'')))def=i;}
+   if(d2<0&&/^(is|are|means|refers)$/.test(W[i+last+1]||'')&&/^(a|an|the|what|how|when|to|any|one|all|money|profit|cash|every|each|customers|people|buyers|companies|costs)$/.test(W[i+last+2]||'')&&!/^(same|only|first|second|third|next|other|last|reason|problem|question|answer|one)$/.test(W[i+last+3]||'')&&(!i||F.end(i-1)||/^(a|an|the)$/.test(W[i-1])&&(i<2||F.end(i-2))))d2=i;}
+  const nt=F.lt.filter(has).length,nx=F.lx.filter(has).length,ti=has(F.tt);
+  return {F,hit,def,di,d2,nt,nx,ti,s:(ti?8:0)+4*Math.min(nt,4)+Math.min(nx,4)+Math.min(hit.length,8)+(def>=0?3:0)};}).filter(r=>r.hit.length||r.nt||r.nx||r.ti);
+ if(!R.length&&T.length>1){const K=T.filter(x=>!STOP.has(x)).map(x=>x.length>5?x.replace(/(ing|ed|es|s|e)$/,''):x.length>3?x.replace(/s$/,''):x);   // no such phrase: films whose slides hold all the words
+  R=K.length?FILMS.map(F=>{const S=F.lt.map((a,i)=>' '+a+' '+F.lx[i]),g=K.map(k=>S.map((a,i)=>a.includes(' '+k)?i:-1).filter(i=>i>=0)),one=S.findIndex(a=>K.every(k=>a.includes(' '+k))),all=g.every(x=>x.length);
+   return {F,hit:[],def:-1,di:-1,nt:0,nx:0,ti:false,sl:one,s:(one>=0?10:0)+(all?3:0)+K.filter(k=>(' '+F.tt).includes(' '+k)).length*3,ok:one>=0||all};}).filter(r=>r.ok).sort((a,b)=>b.s-a.s).slice(0,12):[];
+  return R.length?{loose:true,R:R.map(r=>Object.assign(r,{time:r.sl>=0?(r.sl?r.F.L[r.sl-1].t+.2:0):0,i:Math.max(0,r.sl),say:r.sl>=0?r.F.L[r.sl].n[0]:''}))}:null;}
+ if(!R.length)return null;
+ if(!window.FILMSLIDES||!R.some(r=>r.def>=0))R.forEach(r=>{if(r.def<0&&r.d2>=0){r.def=r.d2;r.di=r.d2+last+1;r.s+=3;}});
+ R.forEach(r=>{const F=r.F,W=F.w,i=r.def>=0?r.def:r.hit.length?r.hit[0]:-1;
+  if(i>=0){let a=i;while(a>0&&!F.end(a-1)&&i-a<30)a--;r.time=Math.max(0,F.at[a]-.25);let z=i;while(z<W.length-1&&(!F.end(z)||z<(r.di>0?r.di+4:i+3))&&z-i<24)z++;
+   const from=r.def>=0&&r.di>0?i:a,txt=[];for(let k=from;k<=z;k++)if(F.raw[k]!=null)txt.push((/^(is|are|means|refers)$/.test(W[k+1]||'')&&W[k]==='which'&&txt.length?',':'')+' '+F.raw[k]);r.say=clean(txt.join('').replace(/ ,/g,','));
+   let k=F.L.findIndex(x=>x.t>=F.at[i]-.05);r.i=k<0?Math.max(0,F.L.length-1):k;}
+  else{const k=Math.max(0,F.lt.findIndex(has)>=0?F.lt.findIndex(has):F.lx.findIndex(has));r.i=k;r.time=k&&F.L[k-1]?F.L[k-1].t+.2:0;r.say=F.L[k]?F.L[k].n[0]:'';}});
+ const D=R.filter(r=>r.def>=0),first=D[0]||R.slice().sort((a,b)=>a.F.n-b.F.n)[0],full=R.slice().sort((a,b)=>b.s-a.s||a.F.n-b.F.n)[0];
+ return {first,full,isDef:!!D.length,rest:R.filter(r=>r!==first&&r!==full).sort((a,b)=>(b.nt>0||b.ti)-(a.nt>0||a.ti)||a.F.n-b.F.n)};}
+const mmss=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const brief=t=>{if(t.length<=95)return t;const m=t.match(/^.{12,95}?(?=[:;]\s|\.\s)/);if(m)return m[0];return t.slice(0,92).replace(/\s+\S*$/,'')+' …';};   // some decks have whole paragraphs as film titles
+const place=F=>{if(F.bn)return '';const b=F.box.closest('.board'),h=b&&b.querySelector('.bhead h3'),w=where(F.box).replace(/^\s*(\d+)\b/,'Chapter $1');return [w,h?clean(h.textContent):''].filter(Boolean).join(' · ');};
+function filmRow(r,tag,cls,tk,more){const k=hits.length;hits.push({film:r});return `<a class="vs-r vs-fr${more?' vs-more':''}" role="option" data-k="${k}" href="#">${tag?`<span class="vs-tag ${cls}">${tag}</span>`:''}<b>${esc(r.F.no?r.F.no+' ':'')}${mark(brief(r.F.t),tk)}</b>${r.say?`<span class="vs-s">${mark(r.say.length>170?r.say.slice(0,168)+'…':r.say,tk)}</span>`:''}<small><span class="vs-play">▶ plays from ${mmss(r.time)}</span>${place(r.F)?' · '+esc(place(r.F)):''}</small>${r.F.L.length&&window.FILMSL?`<button type="button" class="vs-sl" data-sl="${k}" title="Open the slide of this step">Slides</button>`:''}</a>`;}
+function filmHtml(tk){const H=filmHits();if(!H)return '<div class="vs-g vs-f" data-g="f"><div class="vs-gh">Films<span>0</span></div><div class="vs-sh" style="padding-bottom:8px">No film in this guide uses this word.</div></div>';const n=H.loose?H.R.length:1+(H.full!==H.first?1:0)+H.rest.length;let h=`<div class="vs-g vs-f" data-g="f"><div class="vs-gh">Films<span>${n}</span></div>`;
+ if(H.loose)h+='<div class="vs-sh">No film uses exactly these words. These come closest:</div>'+H.R.map((r,j)=>filmRow(r,'','',tk,j>=5)).join('')+(H.R.length>5?`<button type="button" class="vs-mb">Show all ${H.R.length}</button>`:'');
+ else{h+=filmRow(H.first,(H.isDef?'First explained here':'First mentioned here')+(H.full===H.first?' · and most fully':''),'',tk);if(H.full!==H.first)h+=filmRow(H.full,'Explained most fully','b',tk);
+  if(H.rest.length)h+=`<div class="vs-sh">Also in</div>`+H.rest.map((r,j)=>filmRow(r,'','',tk,j>=4)).join('')+(H.rest.length>4?`<button type="button" class="vs-mb">Show all ${H.rest.length}</button>`:'');}
+ return h+'</div>';}
+function playAt(r,slides){const box=r.F.box;res.hidden=true;q.blur();if(slides&&window.FILMSL){FILMSL.open(box,r.i);return;}
+ if(window.FILMSL&&FILMSL.watchAt)FILMSL.watchAt(box,r.time);else{box.scrollIntoView({block:'start',behavior:'instant'});box._jump(r.time);if(!box._playing||!box._playing())box._toggle();}}
 function where(el){const s=el.closest('section.session');if(!s)return '';const c=s.querySelector('.vcode'),h=s.querySelector('h2');
  return clean((c?c.textContent+' · ':'')+(h?h.textContent:''));}
 const SKIP=new Set(['DEFS','SCRIPT','STYLE','BUTTON','defs','script','style']),SEP=/^(text|tspan|title|LI|P|DIV|BR|H[1-6]|TD|TH|TR|FIGCAPTION|SECTION|LABEL|OPTION)$/;
 function bodyText(el){const out=[];(function w(n){if(n.nodeType===3){out.push(n.data);return;}if(n.nodeType!==1||SKIP.has(n.tagName)||(n.classList&&n.classList.contains('strip')))return;
  const sp=SEP.test(n.tagName);if(sp)out.push(' ');for(const c of n.childNodes)w(c);if(sp)out.push(' ');})(el);return clean(out.join('')).replace(/\s+([,.;:!?)%])/g,'$1').replace(/([(])\s+/g,'$1');}
-function build(){IDX=[];
+function build(){FILMS=films();IDX=[];
  document.querySelectorAll('section.session').forEach(s=>{const h=s.querySelector('h2');if(!h||!s.id)return;const p=s.querySelector('.vpart'),c=s.querySelector('.vcode');
   IDX.push({g:0,t:clean(h.textContent),sub:clean((c?c.textContent+' · ':'')+(p?p.textContent:'')),b:'',el:s});});
- document.querySelectorAll('figure.board').forEach(f=>{const h=f.querySelector('.bhead h3,h3');if(!h)return;const bq=f.querySelector('.bq');
+ document.querySelectorAll('figure.board').forEach(f=>{if(FILMS&&f.querySelector('.cwatch[data-concept]'))return;const h=f.querySelector('.bhead h3,h3');if(!h)return;const bq=f.querySelector('.bq');
   IDX.push({g:1,t:clean(h.textContent),sub:where(f),q:clean(bq?bq.textContent:''),b:bodyText(f),el:f});});
  document.querySelectorAll('.gitem').forEach(i=>{const b=i.querySelector('b'),d=i.querySelector('div'),sm=i.querySelector('small');if(!b)return;
   IDX.push({g:2,t:clean(b.textContent),sub:clean(sm?sm.textContent:''),q:clean(d?d.textContent:''),b:clean(i.textContent),el:i});});
@@ -7144,7 +7199,7 @@ function run(){const qq=norm(clean(q.value));res.innerHTML='';hits=[];sel=-1;
  if(!IDX)build();const tk=qq.split(/\s+/).filter(Boolean);
  const by=[[],[],[],[],[]];IDX.forEach(r=>{const s=score(r,qq,tk);if(s)by[r.g].push([s,r]);});
  by.forEach(L=>L.sort((a,b)=>b[0]-a[0]||a[1].i-b[1].i));const ord=[0,1,2,3,4].filter(g=>by[g].length).sort((x,y)=>(by[y][0][0]>=100?by[y][0][0]:0)-(by[x][0][0]>=100?by[x][0][0]:0)||x-y);
- let total=0,html='';ord.forEach(g=>{const L=by[g];total+=L.length;
+ let total=0,html=FILMS?filmHtml(tk):'';total+=hits.length;ord.forEach(g=>{const L=by[g];total+=L.length;
   html+=`<div class="vs-g" data-g="${g}"><div class="vs-gh">${GN[g]}<span>${L.length}</span></div>`;
   L.forEach(([s,r],j)=>{const k=hits.length;hits.push(r);
    const inner=r.g===4?'':(s<45&&r.b?snip(r.b,tk):(r.q||''));
@@ -7155,7 +7210,7 @@ function run(){const qq=norm(clean(q.value));res.innerHTML='';hits=[];sel=-1;
   if(L.length>GMAX[g])html+=`<button type="button" class="vs-mb">Show all ${L.length}</button>`;html+='</div>';});
  res.innerHTML=html||`<div class="vs-none">Nothing matches “${esc(clean(q.value))}”. Try fewer words or a shorter form.</div>`;
  cnt.textContent=total?String(total):'0';res.hidden=false;res.scrollTop=0;}
-function go(r){if(!r)return;const el=r.el;
+function go(r){if(!r)return;if(r.film){playAt(r.film);return;}const el=r.el;
  let d=el.parentElement;while(d){if(d.tagName==='DETAILS')d.open=true;d=d.parentElement;}
  if(r.g===2){const gs=document.getElementById('gsearch');if(gs&&gs.value){gs.value='';gs.dispatchEvent(new Event('input'));}}
  const tall=el.getBoundingClientRect().height>innerHeight*.8;el.scrollIntoView({block:(r.g===0||tall)?'start':'center',behavior:'instant'});if(tall)scrollBy({top:-12,behavior:'instant'});
@@ -7168,6 +7223,7 @@ function hide(){open=false;box.classList.remove('vs-open');box.classList.add('vs
 btn.addEventListener('click',show);box.querySelector('.vs-x').addEventListener('click',()=>{q.value='';run();hide();});
 q.addEventListener('input',run);q.addEventListener('focus',()=>{if(clean(q.value).length>1){if(!res.innerHTML)run();res.hidden=false;}});
 res.addEventListener('click',e=>{const mb=e.target.closest('.vs-mb');if(mb){mb.parentElement.classList.add('all');mb.remove();return;}
+ const sb=e.target.closest('.vs-sl');if(sb){e.preventDefault();playAt(hits[+sb.dataset.sl].film,true);return;}
  const a=e.target.closest('.vs-r');if(a){e.preventDefault();go(hits[+a.dataset.k]);}});
 q.addEventListener('keydown',e=>{const vis=[...res.querySelectorAll('.vs-r')].filter(a=>a.offsetParent).map(a=>+a.dataset.k);
  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!vis.length)return;let p=vis.indexOf(sel);

@@ -7103,7 +7103,10 @@ window.SHP={analyze,html:(s)=>html(s,null),show:(s,e)=>{filmOn=true;pinned=false
    "from class" notes, all read from the page itself so it works the same in every guide.
    Films first (2026-12-28, Sid: "I need to see which film first explains this"): what is SAID in each film is searched word by word. The
    film that is first in course order to define the term ("X, which is ..") comes on top, then the film that explains it most fully, then the
-   others. A click plays the film from that sentence; "Slides" opens its slide of the same step. The glossary comes after the films. */
+   others. A click plays the film from that sentence; "Slides" opens its slide of the same step. The glossary comes after the films.
+   Every deck (2026-12-29, Sid: "The search feature on the other decks does not work like the one for managerial accounting"): a deck without
+   slides is searched by the captions of its film steps, a film without word times by those captions, and "An API is the .." counts as a
+   definition where no film says ", which is ..". py/apppatch.py puts this file into every guide that goes to the iPad app. */
 (function(){
 const MAG='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 L21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
 const box=document.createElement('div');box.id='vsrch';box.className='vs-c';
@@ -7121,27 +7124,32 @@ const css=document.createElement('style');css.textContent=`#vsrch .vs-g.vs-f{bac
 const ABBR={abc:'activity based costing',tdabc:'time driven costing',roi:'return on investment',roe:'return on equity',ros:'return on sales',eva:'economic value added',ri:'residual income',cm:'contribution margin',cogs:'cost of goods sold',dol:'degree of operating leverage',mos:'margin of safety',bep:'breakeven'};
 const toks=x=>norm(x).replace(/-/g,' ').replace(/[^a-z0-9$%.' ]/g,' ').split(/\s+/).map(w=>w.replace(/^[.']+|[.']+$/g,'')).filter(Boolean);
 const STOP=new Set('the a an of to is are and or in on for what how why does do it that this with vs versus between difference'.split(' '));
-function films(){const C=window.CONCEPTS||{},SL=window.FILMSLIDES||{},out=[];
- document.querySelectorAll('main section.session .cwatch[data-concept]').forEach(box=>{const f=box.dataset.concept,c=C[f];if(!c||!c.words||out.some(x=>x.f===f))return;
-  const w=[],t=[],raw=[];const A=c.words.w.split('|');A.forEach((x,i)=>{const p=toks(x);p.forEach((y,k)=>{w.push(y);t.push(c.words.t[i]);raw.push(k?null:x);});});
-  const len=i=>.075*w[i].length+.1,end=i=>i>=w.length-1||t[i+1]-t[i]-len(i)>.42;   // a pause: the sentence ends here
-  const b=box.closest('.board'),h=b&&b.querySelector('.bhead h3'),m=h&&h.textContent.match(/^\s*(\d+\.\d+)/),L=SL[f]||[];
-  out.push({f,box,n:out.length,no:m?m[1]:'',t:clean((box.querySelector('.cwl')||{}).textContent),w,at:t,raw,end,L,lt:L.map(r=>toks(r.n.join(' ')).join(' ')),lx:L.map(r=>toks((r.x||'')).join(' ')),tt:toks(((box.querySelector('.cwl')||{}).textContent||'')+' '+((L[0]||{}).q||'')).join(' ')});});
+const steps=c=>(c.beats||[]).map((b,i,B)=>({t:B[i+1]?B[i+1].t-.05:c.dur,n:[clean(b.name&&!/^sc\d+$/.test(b.name)?b.name:b.cap)],x:clean(b.cap)}));   // a deck without slides
+function films(){const C=window.CONCEPTS||{},SL=window.FILMSLIDES||{},out=[],seen=new Set();
+ document.querySelectorAll('main section.session .cwatch[data-concept]').forEach(box=>{const f=box.dataset.concept,c=C[f];if(!c||!(c.words||c.beats)||seen.has(f))return;seen.add(f);
+  const w=[],t=[],raw=[],cut=new Set();const put=(x,at)=>toks(x).forEach((y,k)=>{w.push(y);t.push(at);raw.push(k?null:x);});
+  if(c.words)c.words.w.split('|').forEach((x,i)=>put(x,c.words.t[i]));
+  else (c.beats||[]).forEach((b,i)=>{const z=((c.beats[i+1]||{}).t||c.dur||b.t+20)-b.t,A=clean(b.cap).split(' ');A.forEach((x,k)=>{put(x,b.t+.3+z*.8*k/A.length);if(/[.?!:;]$/.test(x)||k===A.length-1)cut.add(w.length-1);});});
+  const len=i=>.075*w[i].length+.1,end=i=>i>=w.length-1||(c.words?t[i+1]-t[i]-len(i)>.42:cut.has(i));   // a pause: the sentence ends here
+  const b=box.closest('.board'),h=b&&b.querySelector('.bhead h3'),m=h&&h.textContent.match(/^\s*(\d+\.\d+)/),L=SL[f]||steps(c);
+  out.push({f,box,n:out.length,no:m?m[1]:String(window.MAPNUM&&MAPNUM(f)||''),bn:!!m,t:clean((box.querySelector('.cwl')||{}).textContent),w,at:t,raw,end,L,lt:L.map(r=>toks(r.n.join(' ')).join(' ')),lx:L.map(r=>toks((r.x||'')).join(' ')),tt:toks(((box.querySelector('.cwl')||{}).textContent||'')+' '+((L[0]||{}).q||'')).join(' ')});});
  return out.length?out:false;}
 function filmHits(){let T=toks(q.value);if(!T.length)return null;if(T.length===1&&ABBR[T[0]])T=ABBR[T[0]].split(' ');
  if(T.length>1){const J=T.join('').replace(/s$/,'');if(FILMS.some(F=>F.w.includes(J)))T=[J];}   // break-even = breakeven
  const last=T.length-1,stem=T.map((x,i)=>i===last&&x.length>3?x.replace(/s$/,''):x),same=(a,i)=>i===last?a.startsWith(stem[i]):a===T[i],ph=T.join(' '),phs=stem.join(' '),has=x=>(' '+x).includes(' '+phs);
- let R=FILMS.map(F=>{const W=F.w,hit=[];let def=-1,di=-1;for(let i=0;i+last<W.length;i++){let ok=true;for(let k=0;k<=last&&ok;k++)ok=same(W[i+k],k);if(!ok)continue;hit.push(i);
+ let R=FILMS.map(F=>{const W=F.w,hit=[];let def=-1,di=-1,d2=-1;for(let i=0;i+last<W.length;i++){let ok=true;for(let k=0;k<=last&&ok;k++)ok=same(W[i+k],k);if(!ok)continue;hit.push(i);
    if(def<0){let j=i+last+1,x=0;while(x<3&&j<W.length&&W[j]!=='which'&&!F.end(j-1)){j++;x++;}
     if(W[j]==='which'&&/^(is|are|means|mean|refers|refer|was)$/.test(W[j+1]||''))def=i,di=j;
-    else if(/^(called|named)$/.test(W[i-1]||'')||(/^(the|a|an)$/.test(W[i-1]||'')&&/^(called|named)$/.test(W[i-2]||'')))def=i;}}
+    else if(/^(called|named)$/.test(W[i-1]||'')||(/^(the|a|an)$/.test(W[i-1]||'')&&/^(called|named)$/.test(W[i-2]||'')))def=i;}
+   if(d2<0&&/^(is|are|means|refers)$/.test(W[i+last+1]||'')&&/^(a|an|the|what|how|when|to|any|one|all|money|profit|cash|every|each|customers|people|buyers|companies|costs)$/.test(W[i+last+2]||'')&&!/^(same|only|first|second|third|next|other|last|reason|problem|question|answer|one)$/.test(W[i+last+3]||'')&&(!i||F.end(i-1)||/^(a|an|the)$/.test(W[i-1])&&(i<2||F.end(i-2))))d2=i;}
   const nt=F.lt.filter(has).length,nx=F.lx.filter(has).length,ti=has(F.tt);
-  return {F,hit,def,di,nt,nx,ti,s:(ti?8:0)+4*Math.min(nt,4)+Math.min(nx,4)+Math.min(hit.length,8)+(def>=0?3:0)};}).filter(r=>r.hit.length||r.nt||r.nx||r.ti);
- if(!R.length&&T.length>1){const K=T.filter(x=>!STOP.has(x)).map(x=>x.length>3?x.replace(/s$/,''):x);   // no such phrase: films whose slides hold all the words
+  return {F,hit,def,di,d2,nt,nx,ti,s:(ti?8:0)+4*Math.min(nt,4)+Math.min(nx,4)+Math.min(hit.length,8)+(def>=0?3:0)};}).filter(r=>r.hit.length||r.nt||r.nx||r.ti);
+ if(!R.length&&T.length>1){const K=T.filter(x=>!STOP.has(x)).map(x=>x.length>5?x.replace(/(ing|ed|es|s|e)$/,''):x.length>3?x.replace(/s$/,''):x);   // no such phrase: films whose slides hold all the words
   R=K.length?FILMS.map(F=>{const S=F.lt.map((a,i)=>' '+a+' '+F.lx[i]),g=K.map(k=>S.map((a,i)=>a.includes(' '+k)?i:-1).filter(i=>i>=0)),one=S.findIndex(a=>K.every(k=>a.includes(' '+k))),all=g.every(x=>x.length);
    return {F,hit:[],def:-1,di:-1,nt:0,nx:0,ti:false,sl:one,s:(one>=0?10:0)+(all?3:0)+K.filter(k=>(' '+F.tt).includes(' '+k)).length*3,ok:one>=0||all};}).filter(r=>r.ok).sort((a,b)=>b.s-a.s).slice(0,12):[];
   return R.length?{loose:true,R:R.map(r=>Object.assign(r,{time:r.sl>=0?(r.sl?r.F.L[r.sl-1].t+.2:0):0,i:Math.max(0,r.sl),say:r.sl>=0?r.F.L[r.sl].n[0]:''}))}:null;}
  if(!R.length)return null;
+ if(!window.FILMSLIDES||!R.some(r=>r.def>=0))R.forEach(r=>{if(r.def<0&&r.d2>=0){r.def=r.d2;r.di=r.d2+last+1;r.s+=3;}});
  R.forEach(r=>{const F=r.F,W=F.w,i=r.def>=0?r.def:r.hit.length?r.hit[0]:-1;
   if(i>=0){let a=i;while(a>0&&!F.end(a-1)&&i-a<30)a--;r.time=Math.max(0,F.at[a]-.25);let z=i;while(z<W.length-1&&(!F.end(z)||z<(r.di>0?r.di+4:i+3))&&z-i<24)z++;
    const from=r.def>=0&&r.di>0?i:a,txt=[];for(let k=from;k<=z;k++)if(F.raw[k]!=null)txt.push((/^(is|are|means|refers)$/.test(W[k+1]||'')&&W[k]==='which'&&txt.length?',':'')+' '+F.raw[k]);r.say=clean(txt.join('').replace(/ ,/g,','));
@@ -7150,8 +7158,10 @@ function filmHits(){let T=toks(q.value);if(!T.length)return null;if(T.length===1
  const D=R.filter(r=>r.def>=0),first=D[0]||R.slice().sort((a,b)=>a.F.n-b.F.n)[0],full=R.slice().sort((a,b)=>b.s-a.s||a.F.n-b.F.n)[0];
  return {first,full,isDef:!!D.length,rest:R.filter(r=>r!==first&&r!==full).sort((a,b)=>(b.nt>0||b.ti)-(a.nt>0||a.ti)||a.F.n-b.F.n)};}
 const mmss=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
-function filmRow(r,tag,cls,tk,more){const k=hits.length;hits.push({film:r});return `<a class="vs-r vs-fr${more?' vs-more':''}" role="option" data-k="${k}" href="#">${tag?`<span class="vs-tag ${cls}">${tag}</span>`:''}<b>${esc(r.F.no?r.F.no+' ':'')}${mark(r.F.t,tk)}</b>${r.say?`<span class="vs-s">${mark(r.say.length>170?r.say.slice(0,168)+'…':r.say,tk)}</span>`:''}<small><span class="vs-play">▶ plays from ${mmss(r.time)}</span></small>${r.F.L.length?`<button type="button" class="vs-sl" data-sl="${k}" title="Open the slide of this step">Slides</button>`:''}</a>`;}
-function filmHtml(tk){const H=filmHits();if(!H)return '';const n=H.loose?H.R.length:1+(H.full!==H.first?1:0)+H.rest.length;let h=`<div class="vs-g vs-f" data-g="f"><div class="vs-gh">Films<span>${n}</span></div>`;
+const brief=t=>{if(t.length<=95)return t;const m=t.match(/^.{12,95}?(?=[:;]\s|\.\s)/);if(m)return m[0];return t.slice(0,92).replace(/\s+\S*$/,'')+' …';};   // some decks have whole paragraphs as film titles
+const place=F=>{if(F.bn)return '';const b=F.box.closest('.board'),h=b&&b.querySelector('.bhead h3'),w=where(F.box).replace(/^\s*(\d+)\b/,'Chapter $1');return [w,h?clean(h.textContent):''].filter(Boolean).join(' · ');};
+function filmRow(r,tag,cls,tk,more){const k=hits.length;hits.push({film:r});return `<a class="vs-r vs-fr${more?' vs-more':''}" role="option" data-k="${k}" href="#">${tag?`<span class="vs-tag ${cls}">${tag}</span>`:''}<b>${esc(r.F.no?r.F.no+' ':'')}${mark(brief(r.F.t),tk)}</b>${r.say?`<span class="vs-s">${mark(r.say.length>170?r.say.slice(0,168)+'…':r.say,tk)}</span>`:''}<small><span class="vs-play">▶ plays from ${mmss(r.time)}</span>${place(r.F)?' · '+esc(place(r.F)):''}</small>${r.F.L.length&&window.FILMSL?`<button type="button" class="vs-sl" data-sl="${k}" title="Open the slide of this step">Slides</button>`:''}</a>`;}
+function filmHtml(tk){const H=filmHits();if(!H)return '<div class="vs-g vs-f" data-g="f"><div class="vs-gh">Films<span>0</span></div><div class="vs-sh" style="padding-bottom:8px">No film in this guide uses this word.</div></div>';const n=H.loose?H.R.length:1+(H.full!==H.first?1:0)+H.rest.length;let h=`<div class="vs-g vs-f" data-g="f"><div class="vs-gh">Films<span>${n}</span></div>`;
  if(H.loose)h+='<div class="vs-sh">No film uses exactly these words. These come closest:</div>'+H.R.map((r,j)=>filmRow(r,'','',tk,j>=5)).join('')+(H.R.length>5?`<button type="button" class="vs-mb">Show all ${H.R.length}</button>`:'');
  else{h+=filmRow(H.first,(H.isDef?'First explained here':'First mentioned here')+(H.full===H.first?' · and most fully':''),'',tk);if(H.full!==H.first)h+=filmRow(H.full,'Explained most fully','b',tk);
   if(H.rest.length)h+=`<div class="vs-sh">Also in</div>`+H.rest.map((r,j)=>filmRow(r,'','',tk,j>=4)).join('')+(H.rest.length>4?`<button type="button" class="vs-mb">Show all ${H.rest.length}</button>`:'');}
@@ -9108,7 +9118,7 @@ body.cwstaged #mapgrip,body.fsmode #mapgrip{z-index:9651}body.mapfull #mapgrip{l
 .tree .mh{gap:6px}.tree .mh button{padding:5px 8px;white-space:nowrap}.tree .mh .ob:hover{border-color:#8E3B6D}.tree .mh .ob.on{background:#8E3B6D;border-color:#8E3B6D;color:#fff}
 .tree .orp{pointer-events:none}.tree .orp path{fill:none;stroke:#8E3B6D;stroke-width:1.8;stroke-dasharray:1 5;stroke-linecap:round;opacity:.5}.tree .orb{pointer-events:none}.tree .orb circle{fill:#8E3B6D;stroke:#fbf7ec;stroke-width:1.6}.tree .orb text{fill:#fff;font-size:10px;font-weight:800;text-anchor:middle}
 .tree .tl h6{margin:8px 2px 4px;font-size:12.5px;color:#8E3B6D;font-weight:700}
-</style><script src="/act513/s/07-0e5a0e7723.js"></script><script>/* Subtitles (2026-12-27, Sid): a CC button beside the volume of every film, the S key, one setting for the whole deck, remembered.
+</style><script src="/act513/s/07-61fea921aa.js"></script><script>/* Subtitles (2026-12-27, Sid): a CC button beside the volume of every film, the S key, one setting for the whole deck, remembered.
    The words come from the film itself: C.say = the narration as written (with punctuation), C.words = when the voice starts each word.
    A film without C.say still gets subtitles, with full stops guessed from the pauses. Line breaks: at most 84 characters, cut at a
    sentence, else at a comma, else at a space. The strip lies UNDER the picture, never on it: in full screen the picture gives it room.
