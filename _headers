@@ -1,0 +1,8 @@
+/sw.js
+  Cache-Control: no-cache
+/versions.json
+  Cache-Control: no-store
+/index.html
+  Cache-Control: no-cache
+/*
+  X-Robots-Tag: noindex, nofollow
