@@ -42,45 +42,53 @@ button:disabled,a.btn.dis{opacity:.45;pointer-events:none}
   if (ios && !standalone) $('#hint').hidden = false;
   if ('serviceWorker' in navigator) { navigator.serviceWorker.register('/sw.js').then(r => r.update()).catch(() => {}); let had = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) { tried = {}; if (!Object.values(busy).some(Boolean)) load(); } had = true; }); }   // a new offline layer took over: look for updates again
-  function net() { const on = navigator.onLine; $('#net').classList.toggle('off', !on); $('#net span').textContent = on ? 'Online' : 'Offline: downloaded guides still work'; }
+  let reach = true;   // did the site really answer? The iPad says "online" on a Wi-Fi without internet too
+  function net() { const on = navigator.onLine && reach; $('#net').classList.toggle('off', !on); $('#net span').textContent = on ? 'Online' : 'Offline: downloaded guides still work'; }
   addEventListener('online', () => { net(); load(); }); addEventListener('offline', net); net();
   let V = null, busy = {}, signin = false;
   const typeOf = u => u.endsWith('.html') ? 'text/html; charset=utf-8' : u.endsWith('.json') ? 'application/json' : 'application/octet-stream';
   const have = s => { try { return JSON.parse(ls.get('vg:files:' + s) || '{}'); } catch (e) { return {}; } };
   async function missing(s, g) { const c = await caches.open('vg-g-' + s), h = have(s), out = [];
     for (const f of g.files) { if (h[f.url] !== f.hash || !(await c.match(f.url))) out.push(f); } return out; }
+  const late = (p, ms) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error('no answer from the site')), ms))]);
+  let turn = 0, stopped = false; const idle = () => !Object.values(busy).some(Boolean);
   async function load() {
-    signin = false;
-    try { const r = await fetch('/versions.json', {cache: 'no-store'}); if (!r.ok || r.redirected && new URL(r.url).origin !== location.origin) throw new Error('auth');
-      const j = await r.json(); V = j; ls.set('vg:versions', JSON.stringify(j)); }
-    catch (e) { if (navigator.onLine) signin = true; try { V = JSON.parse(ls.get('vg:versions') || 'null'); } catch (x) { V = null; } }
-    await render(); auto();
+    const me = ++turn; signin = false;
+    if (!V) { try { V = JSON.parse(ls.get('vg:versions') || 'null'); } catch (x) { V = null; } if (V) await render(); }   // the saved list at once; the site is asked behind it (29 Dec 2026)
+    try { const j = await late((async () => { const r = await fetch('/versions.json', {cache: 'no-store'}); if (!r.ok || r.redirected && new URL(r.url).origin !== location.origin) throw new Error('auth'); return r.json(); })(), 10000);
+      if (me !== turn) return; V = j; reach = true; ls.set('vg:versions', JSON.stringify(j)); }
+    catch (e) { if (me !== turn) return; reach = false; signin = e.message === 'auth'; }
+    net(); if (idle()) await render(); auto();
   }
   // Guides already on this device update by themselves when the library is open and online (2026-12-28, Sid). Only the files that
   // changed are fetched, the page itself last, so an interrupted update leaves the old guide whole and goes on next time.
   const autoOn = () => ls.get('vg:auto') !== '0'; let tried = {};
   async function auto() {
-    if (!V || !navigator.onLine || signin || !autoOn()) return;
+    if (!V || !navigator.onLine || !reach || signin || !autoOn()) return;
     for (const [s, g] of Object.entries(V.guides)) { const mine = ls.get('vg:ver:' + s);
       if (!mine || mine === g.version || busy[s] || tried[s + g.version] > 2) continue; tried[s + g.version] = (tried[s + g.version] || 0) + 1;
       const card = document.querySelector(`.card[data-s="${s}"]`); if (card) await download(s, card); }
   }
   let last = Date.now(); document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - last > 60000 && !Object.values(busy).some(Boolean)) { last = Date.now(); load(); } });
   async function render() {
-    const L = $('#list'); if (!V) { L.innerHTML = '<div class="card"><div class="meta">' + (navigator.onLine ? 'Could not reach the site. <a href="/">Tap to sign in again</a>.' : 'Offline, and no guide is saved on this device yet.') + '</div></div>'; return; }
-    const cards = [];
+    const L = $('#list'); if (!V) { L.innerHTML = '<div class="card"><div class="meta">' + (navigator.onLine ? 'Could not reach the site. <a href="/">Tap to try again</a>.' : 'Offline, and no guide is saved on this device yet.') + '</div></div>'; return; }
+    const cards = []; let left = [], bytes = 0;
     for (const [s, g] of Object.entries(V.guides)) {
       const mine = ls.get('vg:ver:' + s), miss = await missing(s, g), need = miss.reduce((a, f) => a + f.bytes, 0);
       const st = !mine ? ['', 'Not downloaded · needs internet to open'] : !miss.length ? ['ok', '✓ On this device · works offline'] : mine !== g.version ? ['up', 'Update available · ' + MB(need)] : ['up', 'Download incomplete · ' + MB(need) + ' to go'];
+      if (miss.length) { left.push(s); bytes += need; }
       cards.push(`<div class="card" data-s="${s}"><div class="top"><div class="badge">${g.short}</div><div><h2>${g.title}</h2>
         <div class="meta">${MB(g.bytes)} · ${g.clips} narrated films · built ${g.built}</div><span class="st ${st[0]}">${st[1]}</span></div></div>
         <div class="bar"><i></i></div><div class="prog"></div>
-        <div class="btns"><a class="btn open${!mine && !navigator.onLine ? ' dis' : ''}" href="/${s}/">Open</a>
-        ${miss.length ? `<button class="dl" data-a="dl" ${navigator.onLine ? '' : 'disabled'}>${mine && mine !== g.version ? 'Update' : 'Download for offline'} · ${MB(need)}</button>` : ''}
+        <div class="btns"><a class="btn open${!mine && !(navigator.onLine && reach) ? ' dis' : ''}" href="/${s}/">Open</a>
+        ${miss.length ? `<button class="dl" data-a="dl" ${navigator.onLine && reach ? '' : 'disabled'}>${mine && mine !== g.version ? 'Update' : 'Download for offline'} · ${MB(need)}</button>` : ''}
         ${mine ? '<button class="ghost" data-a="rm">Remove download</button>' : ''}</div></div>`);
     }
+    const all = Object.keys(V.guides).length;
+    cards.unshift(`<div class="card" id="allc"><h2>${all - left.length} of ${all} guides are on this device</h2><div class="meta">${left.length ? 'Offline, only downloaded guides open.' : 'All of them work offline.'}</div>${left.length ? `<div class="btns"><button class="dl" id="alld" ${navigator.onLine && reach ? '' : 'disabled'}>Download all · ${MB(bytes)}</button></div>` : ''}</div>`);
     if (signin) cards.unshift('<div class="hint">Could not check for updates. If you are online, <a href="/">tap here to sign in again</a>. Downloaded guides still open.</div>');
     L.innerHTML = cards.join('');
+    const ab = $('#alld'); if (ab) ab.onclick = async () => { ab.disabled = true; stopped = false; for (const s of left) { const c = document.querySelector(`.card[data-s="${s}"]`); if (c) await download(s, c); if (stopped) break; } };
     try { const e = await navigator.storage.estimate(), p = navigator.storage.persisted ? await navigator.storage.persisted() : false;
       $('#foot').innerHTML = `Using ${MB(e.usage || 0)} on this device${p ? ' · kept until you remove it' : ''}.<br><button class="ghost" id="au" style="margin-top:10px">Automatic updates: ${autoOn() ? 'on' : 'off'}</button>`; $('#au').onclick = () => { ls.set('vg:auto', autoOn() ? '0' : '1'); tried = {}; load(); }; } catch (e) {}
   }
@@ -95,7 +103,7 @@ button:disabled,a.btn.dis{opacity:.45;pointer-events:none}
       for (const f of miss) {
         const r = await fetch(f.url.replace(/index\.html$/, '') + '?fresh=' + f.hash, {cache: 'no-store'}); if (!r.ok || (r.redirected && new URL(r.url).origin !== location.origin)) throw new Error('Could not fetch ' + f.url + ' (' + r.status + ')');
         const rd = r.body.getReader(), parts = []; let n = 0;
-        for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); n += value.length; got += value.length; show(); }
+        for (;;) { const {done, value} = await late(rd.read(), 45000); if (done) break; parts.push(value); n += value.length; got += value.length; show(); }
         if (n !== f.bytes) throw new Error('Size mismatch for ' + f.url);
         await c.put(f.url, new Response(new Blob(parts, {type: typeOf(f.url)}), {headers: {'Content-Type': typeOf(f.url), 'Content-Length': String(n)}}));
         h[f.url] = f.hash; ls.set('vg:files:' + s, JSON.stringify(h));
@@ -104,7 +112,7 @@ button:disabled,a.btn.dis{opacity:.45;pointer-events:none}
       for (const k of await c.keys()) { const p = new URL(k.url).pathname; if (!keep.has(p)) { await c.delete(k); delete h[p]; } }
       ls.set('vg:files:' + s, JSON.stringify(h)); ls.set('vg:ver:' + s, g.version);
       if (navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage({forget: s});
-    } catch (e) { pg.textContent = 'Stopped: ' + e.message + '. Tap Download again to carry on from here.'; busy[s] = 0; card.querySelectorAll('button').forEach(b => b.disabled = false); return; }
+    } catch (e) { pg.textContent = 'Stopped: ' + e.message + '. Tap Download again to carry on from here.'; busy[s] = 0; stopped = true; card.querySelectorAll('button').forEach(b => b.disabled = false); return; }
     busy[s] = 0; render();
   }
   async function remove(s) { if (!confirm('Remove this guide from the device? You can download it again any time.')) return;
