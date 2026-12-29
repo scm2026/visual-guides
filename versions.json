@@ -453,20 +453,20 @@
   "act512": {
    "title": "ACT 512 \u00b7 Financial Statement Analysis",
    "short": "ACT 512",
-   "version": "0dff9d91ea02",
-   "built": "2026-12-29 13:33",
-   "bytes": 128282900,
+   "version": "afafb349a1f3",
+   "built": "2026-12-29 13:38",
+   "bytes": 128811022,
    "clips": 220,
    "files": [
     {
      "url": "/act512/index.html",
-     "bytes": 1794034,
-     "hash": "933876c59b4b9a0f"
+     "bytes": 1793912,
+     "hash": "8b36108818970bc8"
     },
     {
      "url": "/act512/clips.json",
-     "bytes": 15032,
-     "hash": "b3ad2dffe84a06e4"
+     "bytes": 15030,
+     "hash": "2cb02e47cd4dd176"
     },
     {
      "url": "/act512/s/00-853ce5da85.js",
@@ -474,9 +474,9 @@
      "hash": "853ce5da857ab5e0"
     },
     {
-     "url": "/act512/s/01-01f3ecb161.js",
-     "bytes": 10474167,
-     "hash": "01f3ecb1616ce963"
+     "url": "/act512/s/01-5ab26cfcf4.js",
+     "bytes": 10013254,
+     "hash": "5ab26cfcf412f02d"
     },
     {
      "url": "/act512/s/02-ec7a648bff.js",
@@ -509,19 +509,19 @@
      "hash": "3a97b3e925e350c5"
     },
     {
-     "url": "/act512/m/p6a087c9ffc60b339.bin",
-     "bytes": 20561726,
-     "hash": "6a087c9ffc60b339"
+     "url": "/act512/m/p8816b6baed45c3e6.bin",
+     "bytes": 20760282,
+     "hash": "8816b6baed45c3e6"
     },
     {
-     "url": "/act512/m/p8c605a8c133a27f6.bin",
-     "bytes": 20668918,
-     "hash": "8c605a8c133a27f6"
+     "url": "/act512/m/p14d99612e6013105.bin",
+     "bytes": 20797382,
+     "hash": "14d99612e6013105"
     },
     {
-     "url": "/act512/m/p91278774fcf1d60a.bin",
-     "bytes": 8840467,
-     "hash": "91278774fcf1d60a"
+     "url": "/act512/m/pc22c8571f438b5c2.bin",
+     "bytes": 9502606,
+     "hash": "c22c8571f438b5c2"
     }
    ]
   }
