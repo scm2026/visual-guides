@@ -534,6 +534,61 @@
      "hash": "efba1c1591dfabad"
     }
    ]
+  },
+  "stats": {
+   "title": "Statistics in Plain English",
+   "short": "Statistics",
+   "version": "5b69a4ea0e70",
+   "built": "2026-12-29 18:08",
+   "bytes": 74684691,
+   "clips": 166,
+   "files": [
+    {
+     "url": "/stats/index.html",
+     "bytes": 1534924,
+     "hash": "6343887decdc3fdb"
+    },
+    {
+     "url": "/stats/clips.json",
+     "bytes": 11357,
+     "hash": "4737a03b52f5b464"
+    },
+    {
+     "url": "/stats/s/00-853ce5da85.js",
+     "bytes": 651416,
+     "hash": "853ce5da857ab5e0"
+    },
+    {
+     "url": "/stats/s/01-525fe137a9.js",
+     "bytes": 8707419,
+     "hash": "525fe137a91e79ef"
+    },
+    {
+     "url": "/stats/s/02-ec7a648bff.js",
+     "bytes": 958303,
+     "hash": "ec7a648bff293a54"
+    },
+    {
+     "url": "/stats/s/03-4a5b49b282.js",
+     "bytes": 660161,
+     "hash": "4a5b49b28278d6f5"
+    },
+    {
+     "url": "/stats/m/p936fb253079e6251.bin",
+     "bytes": 20826176,
+     "hash": "936fb253079e6251"
+    },
+    {
+     "url": "/stats/m/p725da399ee46c37f.bin",
+     "bytes": 20871731,
+     "hash": "725da399ee46c37f"
+    },
+    {
+     "url": "/stats/m/p7649062cc5991402.bin",
+     "bytes": 20463204,
+     "hash": "7649062cc5991402"
+    }
+   ]
   }
  }
 }
