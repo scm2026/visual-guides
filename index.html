@@ -31,8 +31,9 @@ button:disabled,a.btn.dis{opacity:.45;pointer-events:none}
 <header><h1>Visual Guides</h1><p>Your course guides, on this device. They update by themselves when you open this page online.</p><div class="net" id="net"><i></i><span>Online</span></div></header>
 <main>
   <div class="hint" id="hint" hidden><b>Install it:</b> in Safari tap <b>Share</b> <span aria-hidden="true">⬆︎</span>, then <b>Add to Home Screen</b>. Open it from the icon, then download each guide once and it works offline.</div>
-  <div id="list"><div class="card"><div class="meta">Loading…</div></div></div>
+  <div id="list"><div class="card"><div class="meta">Your guides are coming…</div></div></div>
   <div class="foot" id="foot"></div>
+  <script>try { var _l = localStorage.getItem('vg:list'); if (_l) document.getElementById('list').innerHTML = _l; } catch (e) {}   // the list as it was last time, at once (29 Dec 2026, Sid: "a loading icon which kind of scares me")</script>
 </main>
 <script>
 (function () {
@@ -48,8 +49,8 @@ button:disabled,a.btn.dis{opacity:.45;pointer-events:none}
   let V = null, busy = {}, signin = false;
   const typeOf = u => u.endsWith('.html') ? 'text/html; charset=utf-8' : u.endsWith('.json') ? 'application/json' : 'application/octet-stream';
   const have = s => { try { return JSON.parse(ls.get('vg:files:' + s) || '{}'); } catch (e) { return {}; } };
-  async function missing(s, g) { const c = await caches.open('vg-g-' + s), h = have(s), out = [];
-    for (const f of g.files) { if (h[f.url] !== f.hash || !(await c.match(f.url))) out.push(f); } return out; }
+  async function missing(s, g) { const h = have(s); if (!Object.keys(h).length) return g.files.slice(); const c = await caches.open('vg-g-' + s), K = new Set((await c.keys()).map(k => new URL(k.url).pathname));   // names only: opening every saved file took seconds on the iPad
+    return g.files.filter(f => h[f.url] !== f.hash || !K.has(f.url)); }
   const late = (p, ms) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error('no answer from the site')), ms))]);
   let turn = 0, stopped = false; const idle = () => !Object.values(busy).some(Boolean);
   async function load() {
@@ -67,14 +68,15 @@ button:disabled,a.btn.dis{opacity:.45;pointer-events:none}
     if (!V || !navigator.onLine || !reach || signin || !autoOn()) return;
     for (const [s, g] of Object.entries(V.guides)) { const mine = ls.get('vg:ver:' + s);
       if (!mine || mine === g.version || busy[s] || tried[s + g.version] > 2) continue; tried[s + g.version] = (tried[s + g.version] || 0) + 1;
-      const card = document.querySelector(`.card[data-s="${s}"]`); if (card) await download(s, card); }
+      const card = document.querySelector(`.card[data-s="${s}"]`); if (card) await download(s, card, true); }
   }
   let last = Date.now(); document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - last > 60000 && !Object.values(busy).some(Boolean)) { last = Date.now(); load(); } });
   async function render() {
     const L = $('#list'); if (!V) { L.innerHTML = '<div class="card"><div class="meta">' + (navigator.onLine ? 'Could not reach the site. <a href="/">Tap to try again</a>.' : 'Offline, and no guide is saved on this device yet.') + '</div></div>'; return; }
     const cards = []; let left = [], bytes = 0;
+    const MS = Object.fromEntries(await Promise.all(Object.entries(V.guides).map(async ([s, g]) => [s, await missing(s, g)])));
     for (const [s, g] of Object.entries(V.guides)) {
-      const mine = ls.get('vg:ver:' + s), miss = await missing(s, g), need = miss.reduce((a, f) => a + f.bytes, 0);
+      const mine = ls.get('vg:ver:' + s), miss = MS[s], need = miss.reduce((a, f) => a + f.bytes, 0);
       const st = !mine ? ['', 'Not downloaded · needs internet to open'] : !miss.length ? ['ok', '✓ On this device · works offline'] : mine !== g.version ? ['up', 'Update available · ' + MB(need)] : ['up', 'Download incomplete · ' + MB(need) + ' to go'];
       if (miss.length) { left.push(s); bytes += need; }
       cards.push(`<div class="card" data-s="${s}"><div class="top"><div class="badge">${g.short}</div><div><h2>${g.title}</h2>
@@ -87,18 +89,18 @@ button:disabled,a.btn.dis{opacity:.45;pointer-events:none}
     const all = Object.keys(V.guides).length;
     cards.unshift(`<div class="card" id="allc"><h2>${all - left.length} of ${all} guides are on this device</h2><div class="meta">${left.length ? 'Offline, only downloaded guides open.' : 'All of them work offline.'}</div>${left.length ? `<div class="btns"><button class="dl" id="alld" ${navigator.onLine && reach ? '' : 'disabled'}>Download all · ${MB(bytes)}</button></div>` : ''}</div>`);
     if (signin) cards.unshift('<div class="hint">Could not check for updates. If you are online, <a href="/">tap here to sign in again</a>. Downloaded guides still open.</div>');
-    L.innerHTML = cards.join('');
+    const out = cards.join(''); if (L._h !== out) { L.innerHTML = L._h = out; if (!signin) ls.set('vg:list', out); }   // nothing changed: nothing moves
     const ab = $('#alld'); if (ab) ab.onclick = async () => { ab.disabled = true; stopped = false; for (const s of left) { const c = document.querySelector(`.card[data-s="${s}"]`); if (c) await download(s, c); if (stopped) break; } };
     try { const e = await navigator.storage.estimate(), p = navigator.storage.persisted ? await navigator.storage.persisted() : false;
       $('#foot').innerHTML = `Using ${MB(e.usage || 0)} on this device${p ? ' · kept until you remove it' : ''}.<br><button class="ghost" id="au" style="margin-top:10px">Automatic updates: ${autoOn() ? 'on' : 'off'}</button>`; $('#au').onclick = () => { ls.set('vg:auto', autoOn() ? '0' : '1'); tried = {}; load(); }; } catch (e) {}
   }
   const last2 = f => f.url.endsWith('/index.html') ? 2 : f.url.endsWith('/clips.json') ? 1 : 0;
-  async function download(s, card) {
+  async function download(s, card, quiet) {
     if (busy[s]) return; busy[s] = 1; const g = V.guides[s], bar = card.querySelector('.bar'), fill = bar.querySelector('i'), pg = card.querySelector('.prog');
     card.querySelectorAll('button').forEach(b => b.disabled = true); bar.style.display = pg.style.display = 'block';
     try { if (navigator.storage && navigator.storage.persist) await navigator.storage.persist(); } catch (e) {}
     const c = await caches.open('vg-g-' + s), h = have(s), miss = (await missing(s, g)).sort((a, b) => last2(a) - last2(b)), total = miss.reduce((a, f) => a + f.bytes, 0); let got = 0;
-    const show = () => { fill.style.width = (total ? 100 * got / total : 100).toFixed(1) + '%'; pg.textContent = `Downloading ${MB(got)} of ${MB(total)}. Keep the app open.`; }; show();
+    const show = () => { fill.style.width = (total ? 100 * got / total : 100).toFixed(1) + '%'; pg.textContent = quiet ? `A newer version is coming: ${MB(got)} of ${MB(total)}. You can open any guide now, the rest comes next time.` : `Downloading ${MB(got)} of ${MB(total)}. Keep the app open.`; }; show(); $('#list')._h = '';
     try {
       for (const f of miss) {
         const r = await fetch(f.url.replace(/index\.html$/, '') + '?fresh=' + f.hash, {cache: 'no-store'}); if (!r.ok || (r.redirected && new URL(r.url).origin !== location.origin)) throw new Error('Could not fetch ' + f.url + ' (' + r.status + ')');

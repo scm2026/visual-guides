@@ -5,7 +5,7 @@
      site). The audio player's own range requests get 206 answers, which iPhone Safari needs to play audio a worker serves.
    - The library page comes from the device at once, always; a newer one is fetched behind it and shows the next time. Never wait for the
      network first: on a Wi-Fi without internet a request gets no answer for a minute or more, and the app stood still (29 Dec 2026, Sid). */
-const SHELL = 'vg-shell-3', SHELL_FILES = ['/', '/index.html', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png'];
+const SHELL = 'vg-shell-4', SHELL_FILES = ['/', '/index.html', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png'];
 // Cloudflare Pages answers /index.html with a redirect to /, and a browser refuses a saved redirected answer when it opens a page
 // (28 Dec 2026: the app did not open offline after the first visit). So every saved page is stored as a plain copy.
 async function plain(r) { return r.redirected ? new Response(await r.blob(), {status: 200, headers: {'Content-Type': r.headers.get('Content-Type') || 'text/html; charset=utf-8'}}) : r; }
