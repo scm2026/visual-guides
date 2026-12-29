@@ -453,15 +453,15 @@
   "act512": {
    "title": "ACT 512 \u00b7 Financial Statement Analysis",
    "short": "ACT 512",
-   "version": "002c9bc42632",
-   "built": "2026-12-29 15:02",
-   "bytes": 133223858,
+   "version": "4489574defb0",
+   "built": "2026-12-29 15:51",
+   "bytes": 135219414,
    "clips": 220,
    "files": [
     {
      "url": "/act512/index.html",
-     "bytes": 1792011,
-     "hash": "6f067cc4d0fa6441"
+     "bytes": 1811797,
+     "hash": "9cfb3f540427de5b"
     },
     {
      "url": "/act512/clips.json",
@@ -489,9 +489,9 @@
      "hash": "4a5b49b28278d6f5"
     },
     {
-     "url": "/act512/s/04-7d98111f8b.js",
-     "bytes": 981595,
-     "hash": "7d98111f8b71b0d7"
+     "url": "/act512/s/04-4f32102ef4.js",
+     "bytes": 2957365,
+     "hash": "4f32102ef438796c"
     },
     {
      "url": "/act512/m/p63dfc1d2a5c8d3ef.bin",
