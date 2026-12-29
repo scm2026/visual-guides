@@ -3,15 +3,15 @@
   "act513": {
    "title": "ACT 513 \u00b7 Managerial Accounting",
    "short": "ACT 513",
-   "version": "312d93505abe",
-   "built": "2026-12-28 21:51",
-   "bytes": 127806296,
+   "version": "c612890d155e",
+   "built": "2026-12-29 00:11",
+   "bytes": 127814688,
    "clips": 236,
    "files": [
     {
      "url": "/act513/index.html",
-     "bytes": 2227337,
-     "hash": "35b6dcf3567453b9"
+     "bytes": 2235729,
+     "hash": "9a58619d1287adef"
     },
     {
      "url": "/act513/clips.json",
@@ -83,15 +83,15 @@
   "cdd1": {
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
-   "version": "7c36ed8af0d5",
-   "built": "2026-12-28 22:39",
-   "bytes": 430426079,
+   "version": "f87b1cb3907c",
+   "built": "2026-12-29 00:11",
+   "bytes": 430379116,
    "clips": 699,
    "files": [
     {
      "url": "/cdd1/index.html",
-     "bytes": 11252113,
-     "hash": "d415b932a678e569"
+     "bytes": 11205150,
+     "hash": "14953a19a32e9195"
     },
     {
      "url": "/cdd1/clips.json",
@@ -243,15 +243,15 @@
   "cdd2": {
    "title": "CDD Playbook \u00b7 Volume 2",
    "short": "CDD 2",
-   "version": "4f0f6873bbf2",
-   "built": "2026-12-28 22:39",
-   "bytes": 595603127,
+   "version": "00f5fd7fa5a4",
+   "built": "2026-12-29 00:11",
+   "bytes": 595546452,
    "clips": 876,
    "files": [
     {
      "url": "/cdd2/index.html",
-     "bytes": 9917332,
-     "hash": "7efca1e583fc61a5"
+     "bytes": 9860657,
+     "hash": "6875036b697b0575"
     },
     {
      "url": "/cdd2/clips.json",
