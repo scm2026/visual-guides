@@ -589,6 +589,151 @@
      "hash": "7649062cc5991402"
     }
    ]
+  },
+  "fpa": {
+   "title": "FP&A and Performance Management",
+   "short": "FP&A",
+   "version": "b46637617644",
+   "built": "2026-12-29 18:12",
+   "bytes": 447029605,
+   "clips": 572,
+   "files": [
+    {
+     "url": "/fpa/index.html",
+     "bytes": 2633056,
+     "hash": "8053e6e4c88ede3f"
+    },
+    {
+     "url": "/fpa/clips.json",
+     "bytes": 39036,
+     "hash": "ee8e6053f5c87fe8"
+    },
+    {
+     "url": "/fpa/s/00-853ce5da85.js",
+     "bytes": 651416,
+     "hash": "853ce5da857ab5e0"
+    },
+    {
+     "url": "/fpa/s/01-7a46002245.js",
+     "bytes": 14975501,
+     "hash": "7a46002245e5dc55"
+    },
+    {
+     "url": "/fpa/s/02-ec7a648bff.js",
+     "bytes": 958303,
+     "hash": "ec7a648bff293a54"
+    },
+    {
+     "url": "/fpa/s/03-4a5b49b282.js",
+     "bytes": 660161,
+     "hash": "4a5b49b28278d6f5"
+    },
+    {
+     "url": "/fpa/m/p7b356cd050d84a6f.bin",
+     "bytes": 20585773,
+     "hash": "7b356cd050d84a6f"
+    },
+    {
+     "url": "/fpa/m/p0a376e7bbfc8a4e6.bin",
+     "bytes": 20475879,
+     "hash": "0a376e7bbfc8a4e6"
+    },
+    {
+     "url": "/fpa/m/p0aabdfc383067287.bin",
+     "bytes": 20815193,
+     "hash": "0aabdfc383067287"
+    },
+    {
+     "url": "/fpa/m/pced1ac884462535a.bin",
+     "bytes": 20609505,
+     "hash": "ced1ac884462535a"
+    },
+    {
+     "url": "/fpa/m/p1675871084addc43.bin",
+     "bytes": 20825496,
+     "hash": "1675871084addc43"
+    },
+    {
+     "url": "/fpa/m/p53b311ce620a8338.bin",
+     "bytes": 20381267,
+     "hash": "53b311ce620a8338"
+    },
+    {
+     "url": "/fpa/m/pd5c1e0d9254446dc.bin",
+     "bytes": 20543409,
+     "hash": "d5c1e0d9254446dc"
+    },
+    {
+     "url": "/fpa/m/pe58845d87be2b717.bin",
+     "bytes": 20490685,
+     "hash": "e58845d87be2b717"
+    },
+    {
+     "url": "/fpa/m/pce31cbfb5fbce5bd.bin",
+     "bytes": 20762813,
+     "hash": "ce31cbfb5fbce5bd"
+    },
+    {
+     "url": "/fpa/m/p6bdd1f29ca6f0df9.bin",
+     "bytes": 20892995,
+     "hash": "6bdd1f29ca6f0df9"
+    },
+    {
+     "url": "/fpa/m/p2d3e0a0c15881af5.bin",
+     "bytes": 20455069,
+     "hash": "2d3e0a0c15881af5"
+    },
+    {
+     "url": "/fpa/m/p13edebee4d0f6bea.bin",
+     "bytes": 20434837,
+     "hash": "13edebee4d0f6bea"
+    },
+    {
+     "url": "/fpa/m/p3d852f5e732d9819.bin",
+     "bytes": 20507296,
+     "hash": "3d852f5e732d9819"
+    },
+    {
+     "url": "/fpa/m/p36a9187a0102718a.bin",
+     "bytes": 20497215,
+     "hash": "36a9187a0102718a"
+    },
+    {
+     "url": "/fpa/m/p525b011534f0f5ed.bin",
+     "bytes": 20947408,
+     "hash": "525b011534f0f5ed"
+    },
+    {
+     "url": "/fpa/m/p096680e6062989bc.bin",
+     "bytes": 20418681,
+     "hash": "096680e6062989bc"
+    },
+    {
+     "url": "/fpa/m/pbb2a88f4860fbb86.bin",
+     "bytes": 20222845,
+     "hash": "bb2a88f4860fbb86"
+    },
+    {
+     "url": "/fpa/m/pd3b48466c1feb048.bin",
+     "bytes": 20393640,
+     "hash": "d3b48466c1feb048"
+    },
+    {
+     "url": "/fpa/m/pb02d8996010258d0.bin",
+     "bytes": 20582383,
+     "hash": "b02d8996010258d0"
+    },
+    {
+     "url": "/fpa/m/p462e900398a3bb25.bin",
+     "bytes": 20411149,
+     "hash": "462e900398a3bb25"
+    },
+    {
+     "url": "/fpa/m/p038c886d7b30d14e.bin",
+     "bytes": 15858594,
+     "hash": "038c886d7b30d14e"
+    }
+   ]
   }
  }
 }
