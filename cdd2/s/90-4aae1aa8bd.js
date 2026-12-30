@@ -224,9 +224,9 @@ const sld=(x,y,h,v=0,c=BL,o=1)=>G(R(x-4,y,8,h,'#C9C2B4',{st:I,w:2,r:4})+[0,.25,.
  const hll=(x0,x1,y,sx,pos,S,o={})=>{const mix=(a,b,k)=>a+(b-a)*k,gap=o.gap||92,cap=30+S*gap,p=Math.min(pos,cap),n=p<30?0:Math.min(S,Math.floor((p-30)/gap)+1),stuck=pos>cap+1,k=o.cols||4,rows=Math.ceil((o.slots||S)/k),top=y-138-rows*30;let s=R(x0,y,x1-x0,12,'#5A6478',{st:I,w:3,r:6});
  for(let i=0;i*34<x1-x0-20;i++){const a=p*.12,cx=x0+18+i*34;s+=O(cx,y+22,9,'#C9D1DC',{st:I,w:3})+L(cx,y+22,cx+7*Math.cos(a),y+22+7*Math.sin(a),I,2.5)}
  for(let i=-8;i<12;i++){const X=sx-30-i*gap+p;if(X<x0+26||X>x1-26)continue;const has=i<n,e=Math.min(1,(X-x0-20)/30,(x1-20-X)/30);s+=G(fzr(X,y-22,.72)+R(X-24.5,y-23,49,23,'#fff',{st:I,w:3})+(has?mtr(X,y-2,.5):R(X-15,y-19,30,15,'none',{st:RD,w:stuck&&i===n?4:2.5,d:'4 3'})),Math.max(0,e))}
- const slots=o.slots||S,left=S-n+(o.add||0);s+=R(sx-k*22-8,top,k*44+16,rows*30+8,'#F3E9D6',{st:I,w:4});for(let i=0;i<slots;i++){const cx=sx-(k-1)*22+(i%k)*44,cy=top+30+((i/k)|0)*30;s+=(i<slots-left?R(cx-14,cy-20,28,16,'none',{st:'#C9B48C',w:2,d:'4 3'}):mtr(cx,cy,.56))}
+ const d=n<S?30+n*gap-p:0,g=n<S?Math.max(0,1-d/54):0,slots=o.slots||S,left=S-n-(g>.01?1:0);s+=R(sx-k*22-8,top,k*44+16,rows*30+8,'#F3E9D6',{st:I,w:4});for(let i=0;i<slots;i++){const cx=sx-(k-1)*22+(i%k)*44,cy=top+30+((i/k)|0)*30;s+=(i<slots-left?R(cx-14,cy-20,28,16,'none',{st:'#C9B48C',w:2,d:'4 3'}):mtr(cx,cy,.56))}
  for(let r=1;r<rows;r++)s+=L(sx-k*22-8,top+r*30+4,sx+k*22+8,top+r*30+4,'#8A5E0C',3);
- const d=n<S?30+n*gap-p:0,g=n<S?Math.max(0,1-d/54):0,hy=mix(y-128,y-20,g);s+=L(sx,y-130,sx,hy-14,I,4)+(n<S&&g>0?mtr(sx,hy+10,.5):D(`M${sx-9} ${hy-14}q0 14 9 14t9 -14`,'none',{st:I,w:4}));return s};
+ const hy=mix(y-128,y-20,g);s+=L(sx,y-130,sx,hy-14,I,4)+(n<S&&g>0?mtr(sx,hy+10,.5):D(`M${sx-9} ${hy-14}q0 14 9 14t9 -14`,'none',{st:I,w:4}));return s};
  const cbk=(x,y,q=1,o=1,c=TE)=>G(at2(O(-34,-18,17,'#fff',{st:I,w:4})+O(56,-14,13,'#fff',{st:I,w:4})+D('M-34 -18L-12 -48H8L-4 -18ZM-4 -18L56 -14M8 -48L22 -20','none',{st:RD,w:5,cap:1})+D('M-22 -55H-6M-14 -55V-48M8 -48V-64H-2','none',{st:I,w:4,cap:1})+R(14,-50,46,30,c,{st:I,w:3,r:3}),x,y,q),o);
  const vbr=(x,y,w,h,c,q=1)=>R(x,y-h*Math.max(q,.03),w,h*Math.max(q,.03),c,{o:Math.max(.25,q)});
  const hbr=(x,y,w,h,c,q=1)=>R(x,y,w*Math.max(q,.02),h,c,{o:Math.max(.25,q)});
