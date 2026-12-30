@@ -198,7 +198,7 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,PU,R,L,O,D,T,G,at2,tx,lab}=V3;
  const shp=(q=1)=>at2(R(-46,-58,92,58,'#FFF3D6',{st:I,w:3})+[0,1,2,3,4].map(i=>R(-50+i*20,-74,20,18,i%2?'#fff':TE,{st:I,w:2})).join('')+R(-36,-46,40,30,'#BFD9EE',{st:I,w:2})+R(14,-40,22,40,'#7A4E2A',{st:I,w:2}),0,0,q);
  const shi=(q=1,c='#7A4E2A')=>at2(D('M-80 -20H80L58 10H-58Z',c,{st:I,w:3})+[0,1,2].map(i=>R(-52+i*36,-44,32,24,[RD,GO,BL][i],{st:I,w:2})).join('')+D('M-94 14q15 -8 30 0t30 0t30 0t30 0t30 0t30 0','none',{st:'#8FC1DE',w:4}),0,0,q);
  /* chapter 13.4: Ines's tea. tin stands on y */
- const tin=(x,y,q=1,o=1,c='#2E7D6B')=>G(at2(R(-20,-56,40,56,c,{st:I,w:3,r:3})+R(-22,-66,44,12,'#D9B25A',{st:I,w:2.5,r:2})+R(-14,-42,28,22,'#FFF9EA',{st:I,w:1.5})+T(0,-26,'TEA',{s:15,b:800,a:'middle',c:I}),x,y,q),o);
+ const tin=(x,y,q=1,o=1,c='#2E7D6B')=>G(at2(R(-20,-56,40,56,c,{st:I,w:3,r:3})+R(-22,-66,44,12,'#D9B25A',{st:I,w:2.5,r:2})+R(-18,-42,36,22,'#FFF9EA',{st:I,w:1.5})+T(0,-26,'TEA',{s:15,b:800,a:'middle',c:I}),x,y,q),o);
  const pot=(q=1)=>at2(D('M-34 0Q-46 -44 0 -48Q46 -44 34 0Z','#C9784A',{st:I,w:3})+D('M34 -20Q58 -24 60 -44','none',{st:I,w:8,cap:1})+D('M-36 -12Q-62 -16 -50 -36Q-44 -42 -34 -34','none',{st:I,w:6})+O(0,-52,6,I),0,0,q);
  const par=(x,y,q=1,o=1,c='#C99A62')=>G(at2(R(-28,-40,56,40,c,{st:I,w:3})+R(-5,-40,10,40,'#E9D3AE',{st:I,w:1}),x,y,q),o);
  /* line of quarters with its corridor: SPK(x,y,w,h,values,min,max,[bandlow,bandhigh],shown 0..1,colour) */
