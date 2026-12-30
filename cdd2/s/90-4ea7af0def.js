@@ -186,9 +186,14 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,PU,R,L,O,D,T,G,at2,tx,lab}=V3;
  const cafe=(q=1)=>at2(R(-50,-64,100,64,'#F6E3B4',{st:I,w:3})+D('M-58 -64L-48 -84H48L58 -64Z',RD,{st:I,w:3})+R(-12,-36,24,36,'#7A4E2A',{st:I,w:2})+R(-42,-46,22,20,'#BFD9EE',{st:I,w:2})+R(20,-46,22,20,'#BFD9EE',{st:I,w:2})+D('M-9 -60h14v9a5 5 0 0 1 -5 5h-4a5 5 0 0 1 -5 -5Z','#fff',{st:I,w:2}),0,0,q);
  const frz=(q=1)=>at2(R(-46,-56,92,56,'#DCEBF5',{st:I,w:3,r:5})+R(-46,-66,92,14,'#8FB8D0',{st:I,w:3,r:4})+T(0,-20,'ICE',{s:22,b:800,a:'middle',c:BL}),0,0,q);
  const kid=(i,x,y,q=1,o=1,z={})=>G(at2(V3.pr({i,...z}),x,y,q*.62),o);
+ /* chapter 13.2: Nora's lamps. nl(x,y,q,on,o) stands on y */
+ const nl=(x,y,q=1,on=1,o=1,c='#C0504D')=>G(at2((on>0?D('M-30 -66L-58 -4H58L30 -66Z','#FFE9A8',{o:.55*on}):'')+R(-4,-66,8,56,'#B08A3C',{st:I,w:2})+R(-26,-12,52,12,'#B08A3C',{st:I,w:2.5,r:4})+D('M-20 -112H20L38 -64H-38Z',c,{st:I,w:3})+(on>0?O(0,-60,8,'#FFF3B0',{st:I,w:1.5,o:on}):''),x,y,q),o,);
+ const hous=(q=1,c='#E9D8C3')=>at2(R(-40,-56,80,56,c,{st:I,w:3})+D('M-50 -56L0 -94L50 -56Z',RD,{st:I,w:3})+R(-10,-30,20,30,'#7A4E2A',{st:I,w:2})+R(-32,-44,16,16,'#BFD9EE',{st:I,w:2})+R(16,-44,16,16,'#BFD9EE',{st:I,w:2}),0,0,q);
+ const hotl=(q=1)=>at2(R(-40,-110,80,110,'#D9E6F2',{st:I,w:3})+[0,1,2].map(r=>[0,1,2].map(i=>R(-30+i*22,-84+r*20,14,12,'#F6D77A',{st:I,w:1.5})).join('')).join('')+R(-10,-22,20,22,'#7A4E2A',{st:I,w:2})+T(0,-92,'HOTEL',{s:15,b:800,a:'middle',c:BL}),0,0,q);
+ const oven=(q=1,f=1)=>at2(D('M-56 0V-60Q-56 -100 0 -100Q56 -100 56 -60V0Z','#B5573F',{st:I,w:4})+R(14,-138,24,46,'#8E4331',{st:I,w:3})+D('M-32 0V-36Q-32 -60 0 -60Q32 -60 32 -36V0Z','#33211C',{st:I,w:3})+(f>0?D(`M-22 0Q-26 -22 -10 ${-30-6*Math.sin(t*9)}Q-6 -16 0 ${-44-5*Math.sin(t*11)}Q8 -18 12 -30Q26 -18 22 0Z`,'#F2A33A',{o:f}):''),0,0,q);
  /* row of steps, one scale: B(x,y,h,k,[[value,colour,label,shown]..]) */
  const STP=(x,y,h,k,A)=>{let p=x;return A.map(([v,c,l,o=1])=>{const w=v*k,s=R(p,y,Math.max(w*o-2,0),h,c,{o:o>0?1:0})+(l&&o>.5?lab(p+w/2,y+h/2+8,l,'#fff',o,w>60?22:17):'');p+=w;return s}).join('')};
- return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP}})());
+ return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
 window.CONCEPTS=window.CONCEPTS||{};
