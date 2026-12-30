@@ -1149,7 +1149,7 @@ EXAMS.F = {title: 'External forces and technology', qs: [
   {t: 'Use management\'s macro view.', why: 'It needs outside anchors.'},
   {t: 'Skip macro unless the business is cyclical.', why: 'Every business has rate, FX or input exposures.'}],
  why: () => 'Price the climates; anchor them (e.g. IMF baseline, supervisory stress paths) and translate them into volumes, price, costs and cash.',
- ladder: [{f: 'n11macwhy', b: 'price the climates', w: 'Price the climates'}, {f: 'n11macsuper', b: 'the crash test', w: 'Borrow supervisors\' discipline'}]},
+ ladder: [{f: 'n11macwhy', b: 'price the climates', w: 'Price the climates'}, {f: 'n11macsuper', b: 'the wall', w: 'Borrow supervisors\' discipline'}]},
 
 {id: 'F07', type: 'mc', topic: 'Policy as an operational feed',
  q: () => 'Which belongs on the policy watchlist?',
