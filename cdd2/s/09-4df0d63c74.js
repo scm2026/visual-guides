@@ -1206,7 +1206,7 @@ EXAMS.F = {title: 'External forces and technology', qs: [
   {t: 'The target\'s headcount.', why: 'Lagging and internal.'},
   {t: 'Annual audited margins.', why: 'Lagging.'}],
  why: () => 'Leading indicators tie scenarios to triggers, so management can act before lagging KPIs move.',
- ladder: [{f: 'n11maclead', b: 'mirror and headlights', w: 'Leading indicators'}, {f: 'n14scday', b: 'is it ready?', w: 'Triggers and actions'}]}
+ ladder: [{f: 'n11maclead', b: 'mirror and headlights', w: 'Leading indicators'}, {f: 'n14scday', b: 'awake', w: 'Triggers and actions'}]}
 ]};
 })();
 /* Part G exam: financials and the forecast (chapters 13–14). */
@@ -1304,7 +1304,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {h: 'Margin dollars, B', say: 'Same for B, then add.', keys: [String(p.r2), 'ENTER', String(p.m2), '×', {k: '+', d: hp(t, 2)}], disp: hp(t, 2), show: [`+ ${p.r2} × ${p.m2} = ${t.toFixed(2)}`]},
   {h: 'Over total revenue', say: 'Divide by combined revenue.', keys: [String(r), {k: '÷', d: hp(t / r, 4)}], disp: hp(t / r, 4), show: [`${t.toFixed(2)} ÷ ${r} = <b>${P(t / r, 1)}</b>`]}]; },
  steps: p => [{ask: 'Total CM2 dollars ($M)', ans: p.r1 * p.m1 + p.r2 * p.m2, tol: 0.001, rung: 0}, {ask: 'Portfolio CM2 %', ans: (p.r1 * p.m1 + p.r2 * p.m2) / (p.r1 + p.r2), unit: '%', abs: 0.0005, rung: 1}],
- ladder: [{f: 'n13kprules', b: 'whom, and how', w: 'Ratio of sums'}, {f: 'n14mqwhy', b: 'ten knocks', w: 'Never average ratios'}]},
+ ladder: [{f: 'n13kprules', b: 'whom, and how', w: 'Ratio of sums'}, {f: 'n14mqwhy', b: 'reliable', w: 'Never average ratios'}]},
 
 {id: 'G09', type: 'mc', topic: 'Driver-based',
  q: () => 'What makes a model "driver-based"?',
@@ -1324,7 +1324,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Ten scenarios covering every possibility.', why: 'Too many with tiny differences.'},
   {t: 'Management case only.', why: 'No downside world to run.'}],
  why: () => 'Choose structurally different cases, not louder versions; never bake the response into the weather.',
- ladder: [{f: 'n14scdiff', b: 'three shades of rain', w: 'Different, not louder'}, {f: 'n14scworld', b: 'a mood is not a weather', w: 'Worlds you can run'}]},
+ ladder: [{f: 'n14scdiff', b: 'more rain', w: 'Different, not louder'}, {f: 'n14scworld', b: 'a mood', w: 'Worlds you can run'}]},
 
 {id: 'G11', type: 'mc', topic: 'Weather vs response',
  q: () => 'In a recession scenario, demand falls 12% and the model also shows mix improving. What\'s wrong?',
@@ -1334,7 +1334,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Demand should fall more.', why: 'The issue is the conservation of effects.'},
   {t: 'Mix should be held at base.', why: 'Only the modeled action may change it.'}],
  why: () => 'Orthogonality and conservation checks keep the math honest.',
- ladder: [{f: 'n14scnot', b: 'nothing comes from nothing', w: 'The scenario card'}]},
+ ladder: [{f: 'n14scnot', b: 'dearer wine?', w: 'The scenario card'}]},
 
 {id: 'G12', type: 'num', unit: '$ per bp', topic: 'Central difference',
  gen: () => ({base: X.rnd(30, 60) * 1e6, up: X.rnd(4, 9) * 1e5, dn: X.rnd(3, 8) * 1e5}),
@@ -1346,7 +1346,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
  film: p => { const s = p.up + p.dn, v = s / 200; return [
   {h: 'The full swing', say: 'Up move plus down move spans 200 basis points.', keys: [String(p.up), 'ENTER', String(p.dn), {k: '+', d: hp(s, 0)}], disp: hp(s, 0), show: [`${$(p.up)} + ${$(p.dn)} = ${$(s)}`]},
   {h: 'Per basis point', say: 'Divide by the 200 bps between the two points.', keys: ['200', {k: '÷', d: hp(v, 0)}], disp: hp(v, 0), show: [`÷ 200 = <b>${$(v)}</b> per bp`]}]; },
- ladder: [{f: 'wm14snslope', b: 'one up, one down', w: 'Standard shocks, central difference'}, {f: 'wm14snslope', b: 'the slider with a bend', w: 'Curvature flags the cliffs'}]},
+ ladder: [{f: 'wm14snslope', b: 'up, and down', w: 'Standard shocks, central difference'}, {f: 'wm14snslope', b: 'five times', w: 'Curvature flags the cliffs'}]},
 
 {id: 'G13', type: 'mc', topic: 'Break-evens',
  q: () => 'What does a break-even analysis add to a tornado chart?',
@@ -1356,7 +1356,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'The base case.', why: 'Break-evens are measured from it.'},
   {t: 'A probability for each driver.', why: 'That is a VaR step, not a break-even.'}],
  why: () => 'Break-evens tell you what has to be true; publish them for cash-zero and headroom-zero.',
- ladder: [{f: 'n14snhowl', b: 'always to the middle', w: 'Break-evens: what has to be true'}]},
+ ladder: [{f: 'n14snhowl', b: 'turn it round', w: 'Break-evens: what has to be true'}]},
 
 {id: 'G14', type: 'mc', topic: 'The smoke test',
  q: () => 'What is the model QA "smoke test"?',
