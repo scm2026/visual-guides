@@ -191,9 +191,15 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,PU,R,L,O,D,T,G,at2,tx,lab}=V3;
  const hous=(q=1,c='#E9D8C3')=>at2(R(-40,-56,80,56,c,{st:I,w:3})+D('M-50 -56L0 -94L50 -56Z',RD,{st:I,w:3})+R(-10,-30,20,30,'#7A4E2A',{st:I,w:2})+R(-32,-44,16,16,'#BFD9EE',{st:I,w:2})+R(16,-44,16,16,'#BFD9EE',{st:I,w:2}),0,0,q);
  const hotl=(q=1)=>at2(R(-40,-110,80,110,'#D9E6F2',{st:I,w:3})+[0,1,2].map(r=>[0,1,2].map(i=>R(-30+i*22,-84+r*20,14,12,'#F6D77A',{st:I,w:1.5})).join('')).join('')+R(-10,-22,20,22,'#7A4E2A',{st:I,w:2})+T(0,-92,'HOTEL',{s:15,b:800,a:'middle',c:BL}),0,0,q);
  const oven=(q=1,f=1,t=0)=>at2(D('M-56 0V-60Q-56 -100 0 -100Q56 -100 56 -60V0Z','#B5573F',{st:I,w:4})+R(14,-138,24,46,'#8E4331',{st:I,w:3})+D('M-32 0V-36Q-32 -60 0 -60Q32 -60 32 -36V0Z','#33211C',{st:I,w:3})+(f>0?D(`M-22 0Q-26 -22 -10 ${-30-6*Math.sin(t*9)}Q-6 -16 0 ${-44-5*Math.sin(t*11)}Q8 -18 12 -30Q26 -18 22 0Z`,'#F2A33A',{o:f}):''),0,0,q);
- /* row of steps, one scale: B(x,y,h,k,[[value,colour,label,shown]..]) */
+ /* chapter 13.3: Kofi's bicycles. bik stands on y */
+ const bik=(x,y,q=1,c='#C0504D',o=1)=>G(at2(O(-30,-20,19,'none',{st:I,w:4})+O(30,-20,19,'none',{st:I,w:4})+D('M-30 -20L-14 -50L22 -50L4 -20ZM4 -20L-14 -50M22 -50L30 -20','none',{st:c,w:5,cap:1})+D('M-22 -56H-6M-14 -56V-50M22 -50L18 -62H30','none',{st:I,w:4,cap:1})+O(4,-20,4,I),x,y,q),o);
+ const whl=(x,y,q=1,o=1)=>G(at2(O(0,-20,19,'#fff',{st:I,w:4})+[0,1,2].map(i=>{const a=i*1.047;return L(-17*Math.cos(a),-20-17*Math.sin(a),17*Math.cos(a),-20+17*Math.sin(a),'#8A93A6',1.5)}).join('')+O(0,-20,3,I),x,y,q),o);
+ const hal=(q=1)=>at2(D('M-90 0V-70L0 -112L90 -70V0Z','#E3E9F0',{st:I,w:4})+R(-34,-56,68,56,'#fff',{st:I,w:3})+T(0,-70,'KOFI',{s:18,b:800,a:'middle',c:BL}),0,0,q);
+ const shp=(q=1)=>at2(R(-46,-58,92,58,'#FFF3D6',{st:I,w:3})+[0,1,2,3,4].map(i=>R(-50+i*20,-74,20,18,i%2?'#fff':TE,{st:I,w:2})).join('')+R(-36,-46,40,30,'#BFD9EE',{st:I,w:2})+R(14,-40,22,40,'#7A4E2A',{st:I,w:2}),0,0,q);
+ const shi=(q=1,c='#7A4E2A')=>at2(D('M-80 -20H80L58 10H-58Z',c,{st:I,w:3})+[0,1,2].map(i=>R(-52+i*36,-44,32,24,[RD,GO,BL][i],{st:I,w:2})).join('')+D('M-94 14q15 -8 30 0t30 0t30 0t30 0t30 0t30 0','none',{st:'#8FC1DE',w:4}),0,0,q);
+ /* row steps, one scale: B(x,y,h,k,[[value,colour,label,shown]..]) */
  const STP=(x,y,h,k,A)=>{let p=x;return A.map(([v,c,l,o=1])=>{const w=v*k,s=R(p,y,Math.max(w*o-2,0),h,c,{o:o>0?1:0})+(l&&o>.5?lab(p+w/2,y+h/2+8,l,'#fff',o,w>60?22:17):'');p+=w;return s}).join('')};
- return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven}})());
+ return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
 window.CONCEPTS=window.CONCEPTS||{};
