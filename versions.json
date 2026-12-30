@@ -94,7 +94,7 @@
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
    "version": "73606fff635c",
-   "built": "2026-12-30 15:54",
+   "built": "2026-12-30 15:57",
    "bytes": 517174350,
    "clips": 699,
    "files": [
@@ -283,20 +283,20 @@
   "cdd2": {
    "title": "CDD Playbook \u00b7 Volume 2",
    "short": "CDD 2",
-   "version": "b4d610987db4",
-   "built": "2026-12-30 15:55",
-   "bytes": 662590936,
+   "version": "79e9bd347b68",
+   "built": "2026-12-30 15:58",
+   "bytes": 664249583,
    "clips": 876,
    "files": [
     {
      "url": "/cdd2/index.html",
-     "bytes": 9835636,
-     "hash": "32a153ebdc8c44cb"
+     "bytes": 9834881,
+     "hash": "a3ba80c7246df930"
     },
     {
      "url": "/cdd2/clips.json",
-     "bytes": 60120,
-     "hash": "4d8827535c8237ba"
+     "bytes": 60132,
+     "hash": "271dadeb278a6e89"
     },
     {
      "url": "/cdd2/s/90-f6317d8477.js",
@@ -304,9 +304,9 @@
      "hash": "f6317d8477a16506"
     },
     {
-     "url": "/cdd2/s/00-f5605dbc09.js",
-     "bytes": 2164452,
-     "hash": "f5605dbc09908366"
+     "url": "/cdd2/s/00-0eb83d812f.js",
+     "bytes": 2163882,
+     "hash": "0eb83d812ff24586"
     },
     {
      "url": "/cdd2/s/01-853ce5da85.js",
@@ -319,9 +319,9 @@
      "hash": "2647544196092e0e"
     },
     {
-     "url": "/cdd2/s/03-d248e0b341.js",
-     "bytes": 10795704,
-     "hash": "d248e0b341729b88"
+     "url": "/cdd2/s/03-5e316d9020.js",
+     "bytes": 10586543,
+     "hash": "5e316d9020df4e37"
     },
     {
      "url": "/cdd2/s/04-d77a7e73b9.js",
@@ -349,9 +349,9 @@
      "hash": "4a5b49b28278d6f5"
     },
     {
-     "url": "/cdd2/s/09-2f6dc68c92.js",
-     "bytes": 5030938,
-     "hash": "2f6dc68c929a69b0"
+     "url": "/cdd2/s/09-ea9e7f8518.js",
+     "bytes": 5030839,
+     "hash": "ea9e7f8518d9268e"
     },
     {
      "url": "/cdd2/s/10-ec99d157fb.js",
@@ -499,9 +499,9 @@
      "hash": "27ef463ad1be5d87"
     },
     {
-     "url": "/cdd2/m/p938a877518912cd8.bin",
-     "bytes": 12115927,
-     "hash": "938a877518912cd8"
+     "url": "/cdd2/m/p57b92c1242bbab03.bin",
+     "bytes": 13985147,
+     "hash": "57b92c1242bbab03"
     }
    ]
   },
