@@ -52773,1223 +52773,173 @@ CONCEPTS['n8chan']=Object.assign({"W": 960, "H": 440, "dur": 97.15, "beats": [{"
   s += foot();
   return s;
 
-}});CONCEPTS['n10resil']=Object.assign({"W": 960, "H": 440, "dur": 84.21, "beats": [{"t": 0.5, "name": "resilience", "cap": "Resilience: keep selling at plan despite shocks."}, {"t": 32.57, "name": "three tasks", "cap": "Find the weak link, time the fall, pick the fixes."}, {"t": 61.79, "name": "three outputs", "cap": "A short sprint, three outputs the deal team uses."}], "cues": {"a0": 0.57, "a1": 9.13, "a2": 15.84, "a3": 22.82, "b0": 32.65, "b1": 37.73, "b2": 44.14, "b3": 48.54, "c0": 61.91, "c1": 66.54, "c2": 77.15}, "words": {"w": "Chapter|ten|starts|with|a|plant|Kelvane|builds|refrigerated|display|cases|for|grocers|and|a|fund|is|buying|it|Its|thirty-eight|million|dollar|plan|rests|on|fitting|out|four|hundred|Northfield|Markets|stores|Resilience|is|its|ability|to|keep|selling|at|planned|service|levels|and|margin|despite|shocks|On|a|sales|line|at|plan|a|shock|knocks|the|line|down|and|resilience|is|how|shallow|the|dip|is|and|how|fast|the|line|comes|back|To|measure|how|fast|the|line|comes|back|diligence|has|three|tasks|First|locate|the|single|points|of|failure|which|are|the|sources|whose|loss|stops|supply|Second|measure|how|fast|the|system|fails|when|it|is|stressed|Third|specify|the|few|actions|that|lengthen|the|time|to|survive|which|is|how|long|supply|lasts|after|a|shock||and|shorten|the|time|to|recover|which|is|how|long|until|supply|is|back|Finding|those|few|actions|takes|a|sprint|of|two|to|four|weeks|It|yields|three|outputs|the|deal|team|can|use|at|once|a|revenue-at-risk|map|a|margin-at-risk|map|and|a|readiness|plan|with|costed|actions|and|owners|Kelvane's|compressor|made|by|one|overseas|supplier|will|run|through|all|three", "t": [0.57, 0.97, 1.54, 1.87, 1.94, 2.07, 2.97, 3.47, 3.82, 4.62, 5.07, 5.54, 5.69, 6.62, 6.67, 6.87, 7.14, 7.29, 7.69, 9.13, 9.38, 9.98, 10.38, 10.71, 11.48, 11.73, 12.01, 12.23, 12.53, 12.78, 13.18, 13.68, 14.06, 15.84, 16.66, 16.79, 16.96, 17.46, 17.59, 17.86, 18.24, 18.34, 18.66, 19.04, 19.64, 19.76, 20.54, 21.04, 22.82, 22.85, 23.02, 23.4, 23.62, 23.72, 24.05, 24.62, 25.05, 25.4, 25.5, 25.75, 26.5, 26.62, 27.3, 27.42, 27.7, 28.02, 28.12, 28.4, 28.9, 29.02, 29.27, 29.6, 29.7, 29.97, 30.22, 32.65, 32.77, 33.07, 33.32, 33.62, 33.72, 33.97, 34.22, 34.87, 35.4, 35.65, 35.87, 37.73, 38.31, 38.78, 38.93, 39.31, 39.58, 39.68, 40.51, 40.66, 40.76, 40.88, 41.36, 41.58, 41.91, 42.28, 44.14, 44.74, 45.04, 45.29, 45.59, 45.69, 46.04, 46.44, 46.54, 46.61, 46.74, 48.54, 49.09, 49.66, 49.79, 50.04, 50.59, 50.81, 51.16, 51.27, 51.59, 51.72, 52.69, 52.84, 52.97, 53.22, 53.54, 53.97, 54.41, 54.59, 54.79, 55.44, 55.62, 55.81, 56.12, 56.22, 56.54, 56.64, 57.49, 57.64, 57.81, 58.06, 58.47, 58.77, 59.27, 59.41, 61.91, 62.38, 62.66, 62.86, 63.66, 63.86, 63.98, 64.26, 64.41, 64.56, 64.69, 64.89, 66.54, 66.67, 67.09, 67.37, 67.89, 68.04, 68.29, 68.59, 68.72, 68.97, 69.04, 69.32, 70.09, 70.89, 71.12, 71.62, 72.47, 73.09, 73.14, 73.29, 73.72, 74.14, 74.34, 74.74, 75.27, 75.39, 77.15, 77.67, 78.5, 78.75, 78.95, 79.17, 79.67, 80.5, 80.67, 80.95, 81.22, 81.47]}, "mime": "audio/webm", "audio": "cae307381856", "thumb": {"beat": 0}},{draw:function (t, C) {
-  CK.peppy(t);
-  try {
-  const HV = {"res": "Kelvane's plant sends refrigerated display cases down the road to a grid of four hundred dots, the Northfield Markets stores, and the gold bar above is the thirty-eight million dollar plan that rests on them. The line on the right is sales at plan. A shock, the lightning, knocks it down; the arrow marks how deep the dip goes and the span marks how long the line takes to come back. Resilience is both at once: keep selling at planned service and margin, with a shallow dip and a fast return.", "tasks": "The three tasks of resilience diligence. The lens slides along a chain and stops on the one red link: a single point of failure. The gauge is the system under stress, and its needle falls fast: how quickly it fails. The two clocks are time to survive, stretching, and time to recover, shrinking, under the three chips that stand for the few actions that move them.", "outs": "The ruler spans the two to four week sprint. Out of it come three outputs the deal team can use at once: a map of the stores with red zones where revenue is at risk, a margin bar with a bite taken out of it, and a readiness plan page with owners and coins for costed actions. The compressor, drawn beneath, is the single overseas-sourced part that the rest of the section keeps returning to."};
-
-  const K = CK, n = C.beats.length, B = k => K.beat(C, k), Q = (nm, d) => K.cue(C, nm, d), S = (a, b) => K.S(t, a, b), L = K.lerp;
-  const NAVY = '#0E1D45', GOLD = '#B8892B', GOLDL = '#F4E3B5', RED = '#A33A2B', REDL = '#F6DCD7', GREEN = '#2E6B4A', GREENL = '#DCEFE3', TEAL = '#2F6F73', TEALL = '#D9EEEE',
-        SLATE = '#4A5674', GREY = '#9AA3B5', LIGHT = '#EEF2F8', MID = '#2F4B8A', SKY = '#DCE6F5', EARTH = '#B9A27A', INK = '#3D4A66';
-  const on = k => t >= B(k) - .02 && (k === n - 1 || t < B(k + 1));
-  const G = (s, op, tr) => (op != null && op <= .001) ? '' : K.g(s, tr || '', op == null ? 1 : Math.min(1, op));
-  // 2026-12-15 (deep audit, F1, engine level): every label fades in when the voice names it (K.named: the F1 check's own rule),
-  // so nothing is on screen before it is said, whatever the scene's own timing. A label never named stays as drawn and the
-  // check reports it (F1u): say it, or draw an axis mark with axl().
-  const lab = (x, y, s, c = NAVY, z = 13, a = 'middle', w = 700) => { const o = K.nameop(C, s, t); return o <= .001 ? '' : K.t(x, y, s, z, c, {a, w, op: o < 1 ? +o.toFixed(3) : null}); };
-  const num = (x, y, s, c = NAVY, z = 16, a = 'middle') => { const o = K.nameop(C, s, t); return o <= .001 ? '' : K.t(x, y, s, z, c, {a, w: 800, op: o < 1 ? +o.toFixed(3) : null}); };
-  const head = s => K.t(30, 38, s, 15, SLATE, {w: 800});
-  // 2026-12-15 (deep audit, F1): W(phrase, after) is the time the voice starts the phrase (first time at or after `after`);
-  // lw(...) is a label that fades in exactly when its words are spoken (ph: the spoken words, if they differ from the label);
-  // axl(...) is an axis tick or scale mark, the only text that may stand unspoken (data-axis, exempt in qa/filmaudit.py)
-  const W = (ph, after = 0, d) => K.word(C, ph, after, d);
-  const lw = (x, y, s, c = NAVY, z = 13, a = 'middle', ph = null, after = 0) => { const w0 = W(ph || s, after, 1e9); return w0 > 1e8 ? lab(x, y, s, c, z, a) : G(K.t(x, y, s, z, c, {a, w: 700}).replace('<text', '<text data-said="' + (ph || s).replace(/"/g, '') + '"'), S(w0 - .1, w0 + .4)); };
-  const axl = (x, y, s, c = SLATE, z = 11, a = 'middle') => K.t(x, y, s, z, c, {a, w: 700}).replace('<text', '<text data-axis="1"');
-  const divider = (x, y0 = 90, y1 = 410) => K.l(x, y0, x, y1, '#E1E6EF', 2).replace('<line', '<line data-panel="1"');
-  const ground = (x1, x2, y, c = EARTH) => K.r(x1, y, x2 - x1, 10, c, {rx: 2});
-  function bldg(x, yb, w, h, c = NAVY, win = SKY) { let s = K.r(x, yb - h, w, h, c, {rx: 3}); const cols = Math.max(1, Math.round((w - 14) / 20)), rows = Math.max(1, Math.floor((h - 16) / 24)), cw = (w - 16) / cols;
-    for (let r = 0; r < rows; r++) for (let q = 0; q < cols; q++) s += K.r(x + 8 + q * cw + 2, yb - h + 10 + r * 24, cw - 5, 12, win, {rx: 1.5});
-    return s; }
-  function house(x, yb, s = 1, c = NAVY, win = SKY) { return K.p(`M${x - 44 * s} ${yb - 52 * s} L${x} ${yb - 90 * s} L${x + 44 * s} ${yb - 52 * s} Z`, c) + K.r(x - 36 * s, yb - 54 * s, 72 * s, 54 * s, c) +
-    K.r(x - 9 * s, yb - 28 * s, 18 * s, 28 * s, win) + K.r(x + 14 * s, yb - 44 * s, 14 * s, 12 * s, win) + K.r(x - 28 * s, yb - 44 * s, 14 * s, 12 * s, win); }
-  function coin(x, y, r = 10, c = GOLD) { const u = r / 10; return K.c(x, y, r, c, {stroke: '#fff', sw: 1.6}) + K.p(`M${x + 3.6 * u} ${y - 3.6 * u} Q${x} ${y - 6.2 * u} ${x - 3.4 * u} ${y - 3.2 * u} Q${x - 4.6 * u} ${y - .4 * u} ${x} ${y} Q${x + 4.6 * u} ${y + .6 * u} ${x + 3.4 * u} ${y + 3.4 * u} Q${x} ${y + 6.4 * u} ${x - 3.8 * u} ${y + 3.6 * u} M${x} ${y - 7 * u} L${x} ${y + 7 * u}`, 'none', {stroke: '#fff', sw: 1.7 * u}); }
-  function coins(x, yb, k, c = GOLD) { let s = ''; for (let i = 0; i < k; i++) s += K.r(x - 14, yb - 7 - i * 7, 28, 7, c, {rx: 3, stroke: '#fff', sw: 1}); return s; }
-  function person(x, yb, c = SLATE, s = 1) { return K.c(x, yb - 64 * s, 12 * s, c) + K.p(`M${x - 19 * s} ${yb} L${x - 19 * s} ${yb - 30 * s} Q${x - 19 * s} ${yb - 48 * s} ${x} ${yb - 48 * s} Q${x + 19 * s} ${yb - 48 * s} ${x + 19 * s} ${yb - 30 * s} L${x + 19 * s} ${yb} Z`, c); }
-  function flyc(t0, t1, x0, y0, x1, y1, lift = 50, r = 10) { const u = S(t0, t1); if (u <= 0 || u >= 1) return ''; return coin(L(x0, x1, u), L(y0, y1, u) - Math.sin(u * Math.PI) * lift, r); }
-  const arrived = (t0, step, k) => { let c = 0; for (let i = 0; i < k; i++) if (t >= t0 + i * step + 1) c++; return c; };
-  function stick(x, ytop, len, c, w = 14) { return K.r(x - w / 2, ytop, w, len, c, {rx: w / 2}) + K.c(x, ytop + w / 2, w / 2 - 3, '#fff', {op: .35}); }
-  function band(x, y, w) { return K.r(x - w / 2, y - 9, w, 18, GOLD, {rx: 4}) + K.r(x - w / 2, y - 9, w, 5, '#fff', {op: .25, rx: 3}); }
-  function envelope(x, y, w, h, c = '#fff', open = 0) { return K.r(x - w / 2, y - h / 2, w, h, c, {rx: 4, stroke: INK, sw: 2}) + K.p(`M${x - w / 2} ${y - h / 2} L${x} ${y - h / 2 + h * .55 * (1 - 2 * open)} L${x + w / 2} ${y - h / 2}`, 'none', {stroke: INK, sw: 2}); }
-  function shield(x, y, s = 1, c = GREEN) { return K.p(`M${x} ${y - 22 * s} L${x + 18 * s} ${y - 14 * s} L${x + 16 * s} ${y + 6 * s} Q${x + 10 * s} ${y + 20 * s} ${x} ${y + 26 * s} Q${x - 10 * s} ${y + 20 * s} ${x - 16 * s} ${y + 6 * s} L${x - 18 * s} ${y - 14 * s} Z`, c) + K.p(`M${x - 7 * s} ${y + 1 * s} L${x - 1 * s} ${y + 8 * s} L${x + 9 * s} ${y - 6 * s}`, 'none', {stroke: '#fff', sw: 3 * s}); }
-  function cross(x, y, s = 10, c = RED, w = 4) { return K.l(x - s, y - s, x + s, y + s, c, w) + K.l(x - s, y + s, x + s, y - s, c, w); }
-  function tick(x, y, s = 10, c = GREEN, w = 4) { return K.p(`M${x - s} ${y} L${x - s * .3} ${y + s * .7} L${x + s} ${y - s * .7}`, 'none', {stroke: c, sw: w}); }
-  const bar = (x, yb, w, h, c, o = {}) => K.r(x, yb - h, w, h, c, Object.assign({rx: 3}, o));
-  const bankP = (x, yb, s = 1, c = NAVY) => K.p(`M${x - 46 * s} ${yb - 70 * s} L${x} ${yb - 100 * s} L${x + 46 * s} ${yb - 70 * s} Z`, c) + K.r(x - 42 * s, yb - 70 * s, 84 * s, 8 * s, c) +
-    [0, 1, 2, 3].map(i => K.r(x - 34 * s + i * 21 * s, yb - 60 * s, 10 * s, 50 * s, c)).join('') + K.r(x - 46 * s, yb - 10 * s, 92 * s, 10 * s, c);
-  const bondP = (x, y, s = 1, c = GOLD, bg = '#FBF3DD') => K.r(x - 34 * s, y - 24 * s, 68 * s, 48 * s, bg, {rx: 4, stroke: c, sw: 2.5}) + K.c(x + 16 * s, y + 6 * s, 9 * s, c) + K.r(x - 24 * s, y - 12 * s, 30 * s, 4 * s, c) + K.r(x - 24 * s, y - 2 * s, 22 * s, 4 * s, c);
-  const clockP = (x, y, r, a) => K.c(x, y, r, '#fff', {stroke: INK, sw: 3}) + K.l(x, y, x + r * .55 * Math.sin(a / 12), y - r * .55 * Math.cos(a / 12), INK, 4) + K.l(x, y, x + r * .8 * Math.sin(a), y - r * .8 * Math.cos(a), INK, 2.5) + K.c(x, y, 3, INK);
-  const lensP = (x, y) => K.c(x, y, 20, 'rgba(255,255,255,.4)', {stroke: INK, sw: 4}) + K.l(x + 14, y + 14, x + 32, y + 32, INK, 6);
-  const gaugeP = (gx, gy, R, u, c = GOLD) => { const ang = Math.PI * (1 - Math.max(0, Math.min(1, u))); return K.p(`M${gx - R} ${gy} A ${R} ${R} 0 0 1 ${gx + R} ${gy}`, 'none', {stroke: '#DCE1EB', sw: 14}) +
-    K.p(`M${gx - R} ${gy} A ${R} ${R} 0 0 1 ${gx + R * Math.cos(ang)} ${gy - R * Math.sin(ang)}`, 'none', {stroke: c, sw: 14}) + K.l(gx, gy, gx + (R - 18) * Math.cos(ang), gy - (R - 18) * Math.sin(ang), INK, 4) + K.c(gx, gy, 7, INK); };
-  const sun = (x, y, r = 18) => K.c(x, y, r, '#F2B33D') + [0, 1, 2, 3, 4, 5, 6, 7].map(i => K.l(x + (r + 5) * Math.cos(i * Math.PI / 4), y + (r + 5) * Math.sin(i * Math.PI / 4), x + (r + 13) * Math.cos(i * Math.PI / 4), y + (r + 13) * Math.sin(i * Math.PI / 4), '#F2B33D', 3)).join('');
-  const docP = (x, y, s = 1, c = INK, fill = '#fff', nl = 4) => K.p(`M${x - 24 * s} ${y - 32 * s} L${x + 12 * s} ${y - 32 * s} L${x + 24 * s} ${y - 20 * s} L${x + 24 * s} ${y + 32 * s} L${x - 24 * s} ${y + 32 * s} Z`, fill, {stroke: c, sw: 2}) +
-    [...Array(nl).keys()].map(i => K.r(x - 16 * s, y - 16 * s + i * 11 * s, (i % 2 ? 22 : 30) * s, 3.5 * s, c, {op: .45, rx: 1})).join('');
-  const calP = (x, y, s = 1, mark = -1, mc = RED) => { let o = K.r(x - 40 * s, y - 36 * s, 80 * s, 72 * s, '#fff', {rx: 5, stroke: INK, sw: 2}) + K.r(x - 40 * s, y - 36 * s, 80 * s, 16 * s, RED, {rx: 4});
-    for (let i = 0; i < 15; i++) { const cx = x - 28 * s + (i % 5) * 14 * s, cy = y - 8 * s + Math.floor(i / 5) * 14 * s; o += K.r(cx - 4 * s, cy - 4 * s, 8 * s, 8 * s, i === mark ? mc : '#D5DBE7', {rx: 1.5});
-      if (i === mark) o += K.c(cx, cy, 9 * s, 'none', {stroke: mc, sw: 2.5}); } return o; };
-  const gearP = (x, y, r, a = 0, c = SLATE, teeth = 9) => { let d = ''; for (let i = 0; i < teeth * 2; i++) { const an = a + i * Math.PI / teeth, rr = i % 2 ? r : r * 1.22; d += (i ? 'L' : 'M') + (x + rr * Math.cos(an)) + ' ' + (y + rr * Math.sin(an)) + ' ' + 'L' + (x + rr * Math.cos(an + Math.PI / teeth * .9)) + ' ' + (y + rr * Math.sin(an + Math.PI / teeth * .9)) + ' '; }
-    return K.p(d + 'Z', c) + K.c(x, y, r * .35, '#fff'); };
-  const lockP = (x, y, s = 1, c = INK, open = 0) => K.p(`M${x - 12 * s} ${y - 6 * s} L${x - 12 * s} ${y - 18 * s - 8 * open * s} Q${x - 12 * s} ${y - 32 * s - 8 * open * s} ${x} ${y - 32 * s - 8 * open * s} Q${x + 12 * s} ${y - 32 * s - 8 * open * s} ${x + 12 * s} ${y - 18 * s - 8 * open * s} L${x + 12 * s} ${y - 14 * s - 8 * open * s}`, 'none', {stroke: c, sw: 5 * s}) + K.r(x - 18 * s, y - 8 * s, 36 * s, 30 * s, c, {rx: 4}) + K.c(x, y + 5 * s, 4 * s, '#fff');
-  const flagP = (x, yb, c = RED, h = 54, wave = 0) => K.l(x, yb, x, yb - h, INK, 3) + K.p(`M${x} ${yb - h} Q${x + 14} ${yb - h - 6 + wave} ${x + 30} ${yb - h + 2} L${x + 30} ${yb - h + 22} Q${x + 14} ${yb - h + 14 + wave} ${x} ${yb - h + 20} Z`, c);
-  const scaleP = (x, y, tilt = 0, c = INK, arm = 90) => { const dx = arm * Math.cos(tilt), dy = arm * Math.sin(tilt); return K.p(`M${x - 22} ${y + 110} L${x} ${y} L${x + 22} ${y + 110} Z`, c) + K.l(x - dx, y - dy, x + dx, y + dy, c, 5) +
-    [[-1, 1], [1, 1]].map(([sg]) => { const px = x + sg * dx, py = y + sg * dy; return K.l(px, py, px - 22, py + 34, c, 1.5) + K.l(px, py, px + 22, py + 34, c, 1.5) + K.p(`M${px - 30} ${py + 34} Q${px} ${py + 52} ${px + 30} ${py + 34} Z`, c); }).join('') + K.c(x, y, 6, c); };
-  const panAt = (x, y, tilt, sg, arm = 90) => [x + sg * arm * Math.cos(tilt), y + sg * arm * Math.sin(tilt) + 34];
-  const sieveP = (x, y, w = 160, c = SLATE) => K.p(`M${x - w / 2} ${y} Q${x} ${y + w * .45} ${x + w / 2} ${y} Z`, 'none', {stroke: c, sw: 4}) + [...Array(7).keys()].map(i => K.c(x - w * .3 + i * w * .1, y + w * .12 + Math.sin(i / 6 * Math.PI) * w * .1, 3.5, c)).join('') + K.l(x + w / 2, y, x + w / 2 + 50, y - 16, c, 6);
-  const gateP = (x, yb, w = 120, open = 0, c = INK, bc = RED) => { const a = -open * 1.25; return K.r(x - w / 2 - 6, yb - 80, 12, 80, c, {rx: 2}) + K.r(x + w / 2 - 6, yb - 80, 12, 80, c, {rx: 2}) +
-    K.g(K.r(0, -6, w, 12, bc, {rx: 4}) + [1, 3, 5].map(i => K.r(i * w / 7, -6, w / 7, 12, '#fff', {op: .8})).join(''), `translate(${x - w / 2} ${yb - 56}) rotate(${a * 57.3})`); };
-  const umbP = (x, y, r = 50, c = TEAL) => K.p(`M${x - r} ${y} Q${x - r} ${y - r} ${x} ${y - r} Q${x + r} ${y - r} ${x + r} ${y} Q${x + r * .66} ${y - 10} ${x + r / 3} ${y} Q${x} ${y - 10} ${x - r / 3} ${y} Q${x - r * .66} ${y - 10} ${x - r} ${y} Z`, c) + K.p(`M${x} ${y} L${x} ${y + r * .9} Q${x} ${y + r * 1.1} ${x - r * .2} ${y + r * 1.05}`, 'none', {stroke: INK, sw: 3});
-  const talk = (x, y, s = 1, c = TEAL, flip = 0) => K.p(`M${x - 30 * s} ${y - 18 * s} Q${x - 30 * s} ${y - 30 * s} ${x - 18 * s} ${y - 30 * s} L${x + 18 * s} ${y - 30 * s} Q${x + 30 * s} ${y - 30 * s} ${x + 30 * s} ${y - 18 * s} L${x + 30 * s} ${y + 2 * s} Q${x + 30 * s} ${y + 14 * s} ${x + 18 * s} ${y + 14 * s} L${x + (flip ? 14 : -6) * s} ${y + 14 * s} L${x + (flip ? 4 : -16) * s} ${y + 26 * s} L${x + (flip ? 2 : -14) * s} ${y + 14 * s} L${x - 18 * s} ${y + 14 * s} Q${x - 30 * s} ${y + 14 * s} ${x - 30 * s} ${y + 2 * s} Z`, c) +
-    [0, 1].map(i => K.p(`M${x - 18 * s} ${y - 14 * s + i * 13 * s} q ${6 * s} -5 ${12 * s} 0 t ${12 * s} 0 t ${12 * s} 0`, 'none', {stroke: '#fff', sw: 2.4 * s})).join('');
-  const cloudP = (x, y, s = 1, c = '#8D97AD') => K.c(x - 26 * s, y, 20 * s, c) + K.c(x, y - 12 * s, 26 * s, c) + K.c(x + 28 * s, y, 20 * s, c) + K.r(x - 46 * s, y, 94 * s, 20 * s, c, {rx: 10 * s});
-  const rain = (x, y, w, k, tt, c = '#7B8DB5') => [...Array(k).keys()].map(i => { const ph = (tt * 1.6 + i * .37) % 1; return K.l(x - w / 2 + (i + .5) * w / k, y + ph * 60, x - w / 2 + (i + .5) * w / k - 4, y + ph * 60 + 10, c, 2, {op: 1 - ph}); }).join('');
-  const plantP = (x, yb, h, c = GREEN) => K.l(x, yb, x, yb - h, c, 5) + [...Array(Math.max(0, Math.floor(h / 30))).keys()].map(i => { const y = yb - 22 - i * 30, sg = i % 2 ? 1 : -1; return K.p(`M${x} ${y} Q${x + sg * 30} ${y - 16} ${x + sg * 40} ${y - 2} Q${x + sg * 22} ${y + 8} ${x} ${y}`, c); }).join('');
-  const tableP = (x, yb, w = 260, c = EARTH) => K.r(x - w / 2, yb - 70, w, 14, c, {rx: 5}) + K.r(x - w / 2 + 14, yb - 56, 10, 56, c) + K.r(x + w / 2 - 24, yb - 56, 10, 56, c);
-  const dots = (x, y, cols, k, sp, c, r = 7, op = 1) => [...Array(k).keys()].map(i => K.c(x + (i % cols) * sp, y + Math.floor(i / cols) * sp, r, c, {op})).join('');
-  const arrowL = (x1, y1, x2, y2, c = INK, w = 3) => { const a = Math.atan2(y2 - y1, x2 - x1), h = 11; return K.l(x1, y1, x2 - Math.cos(a) * h * .8, y2 - Math.sin(a) * h * .8, c, w) + K.p(`M${x2} ${y2} L${x2 - h * Math.cos(a - .45)} ${y2 - h * Math.sin(a - .45)} L${x2 - h * Math.cos(a + .45)} ${y2 - h * Math.sin(a + .45)} Z`, c); };
-  const fundP = (x, yb, s = 1, c = MID) => bldg(x - 50 * s, yb, 100 * s, 150 * s, c) + coins(x, yb - 150 * s - 2, 4, GOLD);
-  const moon = (x, y, r = 18) => K.c(x, y, r, '#C9D1E3') + K.c(x + r * .45, y - r * .25, r * .85, '#fff');
-
-  // 2026-12-15 (Sid: "we have so many libraries installed ... have we used those?"): the engine's bundled libraries (LIB, inlined in
-  // every deck from js/vendor.js) as film helpers. morph: flubber shape-to-shape; curve/areaP: d3-shape smooth lines and areas;
-  // flow: a d3-sankey layout whose band widths ARE the values (fix may pin nodes, then the bands re-route); bandD: a band's path.
-  const LX = globalThis.LIB, MC = K._mc || (K._mc = new Map());
-  const morph = (a, b, u, fill, o = {}) => { if (u <= 0) return K.p(a, fill, o); if (u >= 1) return K.p(b, fill, o); const key = a + '|' + b; let f = MC.get(key);
-    if (!f) { f = LX.flubber.interpolate(a, b, {maxSegmentLength: 4}); MC.set(key, f); } return K.p(f(u), fill, o); };
-  const curve = pts => LX.shape.line().curve(LX.shape.curveMonotoneX)(pts);
-  const areaP = (pts, y0) => LX.shape.area().x(p => p[0]).y0(y0).y1(p => p[1]).curve(LX.shape.curveMonotoneX)(pts);
-  const flow = (nodes, links, ext, fix, nw = 14) => { const sk = LX.sankey.sankey().nodeId(d => d.id).nodeWidth(nw).nodePadding(20).nodeSort(null).linkSort(null).extent(ext);
-    const g = sk({nodes: nodes.map(d => Object.assign({}, d)), links: links.map(d => Object.assign({}, d))}); if (fix) { fix(g.nodes); sk.update(g); } return g; };
-  const bandD = l => LX.sankey.sankeyLinkHorizontal()(l);
-  const fband = (l, c, op = 1) => l.width < .3 ? '' : `<path d="${bandD(l)}" fill="none" stroke="${c}" stroke-width="${l.width.toFixed(2)}" opacity="${op}"/>`;
-  // a point along a band (its centre line, a cubic from source to target), offset across its width: for particles that ride it
-  const onBand = (l, u, off = 0) => { const x0 = l.source.x1, x1 = l.target.x0, xm = (x0 + x1) / 2, a = 1 - u;
-    return [a * a * a * x0 + 3 * a * a * u * xm + 3 * a * u * u * xm + u * u * u * x1, a * a * a * l.y0 + 3 * a * a * u * l.y0 + 3 * a * u * u * l.y1 + u * u * u * l.y1 + off]; };
-  const h = (key, svg) => { if (!HV[key]) throw new Error('no card for ' + key); return svg ? K.tip(svg, HV[key]) : ''; };
-  const hvx = (key, svg) => (HV[key] ? K.tip(svg, HV[key]) : svg);   // a label's own card when the film has one (autocards)
-  const foot = () => K.foot(C, 'Figures are illustrative.');
-
-  const C01 = v => { v = v <= 0 ? 0 : v >= 1 ? 1 : v; return v * v * (3 - 2 * v); };
-  // 2026-12-18: a tick that draws in with progress v (0..1); 25 Ch13 films called tickB before it existed
-  const tickB = (x, y, s = 12, v = 1, c = GREEN) => G(tick(x, y, s, c, Math.max(2, s / 4)), C01(v));
-  // a software seat: a small screen on a stand
-  const seat = (x, y, s = 1, c = MID) => K.r(x - 9 * s, y - 14 * s, 18 * s, 12 * s, c, {rx: 2}) + K.r(x - 2 * s, y - 2 * s, 4 * s, 4 * s, c) + K.r(x - 6 * s, y + 2 * s, 12 * s, 2.5 * s, c, {rx: 1});
-  // a firm: a small office block
-  const firm = (x, yb, s = 1, c = NAVY) => K.r(x - 11 * s, yb - 26 * s, 22 * s, 26 * s, c, {rx: 2}) + [0, 1].map(r => [0, 1].map(q => K.r(x - 7 * s + q * 9 * s, yb - 21 * s + r * 9 * s, 5 * s, 5 * s, SKY)).join('')).join('');
-  // a source marker: a small numbered footnote tag hanging from a point
-  const fnote = (x, y, k, c = SLATE) => K.l(x, y, x + 8, y - 8, c, 1.5) + K.c(x, y, 2.5, c) + K.t(x + 10, y - 9, String(k), 11, c, {a: 'start', w: 800}).replace('<text', '<text data-axis="1"');
-  // an open book (the data book): two pages with ruled lines
-  const ledgerP = (x, y, s = 1) => K.p(`M${x} ${y - 14 * s} Q${x - 14 * s} ${y - 20 * s} ${x - 28 * s} ${y - 14 * s} L${x - 28 * s} ${y + 14 * s} Q${x - 14 * s} ${y + 8 * s} ${x} ${y + 14 * s} Q${x + 14 * s} ${y + 8 * s} ${x + 28 * s} ${y + 14 * s} L${x + 28 * s} ${y - 14 * s} Q${x + 14 * s} ${y - 20 * s} ${x} ${y - 14 * s} Z`, '#fff', {stroke: NAVY, sw: 1.8}) +
-    [0, 1, 2].map(i => K.l(x - 22 * s, y - 6 * s + i * 7 * s, x - 6 * s, y - 6 * s + i * 7 * s, GREY, 1.2) + K.l(x + 6 * s, y - 6 * s + i * 7 * s, x + 22 * s, y - 6 * s + i * 7 * s, GREY, 1.2)).join('') + K.l(x, y - 14 * s, x, y + 14 * s, NAVY, 1.5);
-  // 2026-12-18 sub-scenes (Sid, on the c12dig6 storyline pilot: a crowded scene should be "the culmination of sub-scenes, and the
-  // sub-scenes explain the components that these culminations carry"). Each part of a scene is drawn once in its own frame, at stage
-  // size: width pw, height ph, (0, 0) at its top left, labels at about 20 px. subs([[t0, t1, x, y, w], ...]) holds one row per part:
-  // the part is born at t0 on the stage (centred, full size) while the voice explains it; from t1 it docks over 0.9 s into its slot
-  // in the scene's final picture (top left x, y; width w, so its scale is w / pw). While any part is on the stage the docked parts step
-  // out, so the eye has one subject; when it docks they return with it, and the final picture grows by one part. The movement means
-  // "this piece takes its place in the whole". SB.z(i): how far part i is on the stage (1 on stage, 0 docked); stage-only detail
-  // fades with it, G(svg, SB.z(i)). SB.p(i, pw, ph, svg): part i, placed. The wrapper carries data-sub1 (its t1), so the frame checks
-  // (customlint C4/C6, filmaudit J1/J2) also judge the last frame of every sub-scene, not only of the scene.
-  const SUBST = {x: 40, y: 58, w: 880, h: 356};
-  const subs = (rows, ST = SUBST) => {   // ST: the stage box, smaller when a strip stays docked under it
-    const E = v => v < .5 ? 2 * v * v : 1 - Math.pow(-2 * v + 2, 2) / 2;
-    const z = i => { const [t0, t1] = rows[i]; return t < t0 ? 0 : t < t1 ? 1 : 1 - E(C01((t - t1) / .9)); };
-    // 2026-12-18 (Sid: continuity "one level more" between scenes and sub-scenes and among sub-scenes). at(): where point (X, Y) of
-    // part i's frame (pw x ph) is on the stage at time tt. baton(): an object carried from where the last unit ended (a stage point
-    // with its scale) into part i, moving over the part's first 0.9 s; the part draws its own copy only once arrived(i) is 1.
-    const zAt = (i, tt) => { const [t0, t1] = rows[i]; return tt < t0 ? 0 : tt < t1 ? 1 : 1 - E(C01((tt - t1) / .9)); };
-    const at = (i, X, Y, tt = t, pw = 840, ph = 240) => { const [t0, t1, x, y, w] = rows[i], zi = zAt(i, tt), d = w / pw, fs = Math.min(1, ST.w / pw, ST.h / ph),
-      fx = ST.x + (ST.w - pw * fs) / 2, fy = ST.y + (ST.h - ph * fs) / 2, sc = L(d, fs, zi); return [L(x, fx, zi) + X * sc, L(y, fy, zi) + Y * sc, sc]; };
-    const arrived = i => t >= rows[i][0] + .85 ? 1 : 0;
-    const baton = (i, from, X, Y, draw, pw = 840, ph = 240) => { const t0 = rows[i][0], u = E(C01((t - t0 + .1) / .9)); if (t < t0 - .1 || t >= t0 + .85) return '';
-      const [tx, ty, ts] = at(i, X, Y, t, pw, ph); return '<g data-baton="' + i + '">' + draw(L(from[0], tx, u), L(from[1], ty, u), L(from[2] || 1, ts, u)) + '</g>'; };
-    // land(): the opposite move, a part's result carried from its frame point down to a stage point (the film's spine) as it docks
-    const land = (i, X, Y, to, draw, pw = 840, ph = 240) => { const t1 = rows[i][1], u = E(C01((t - t1) / .9)); if (t < t1 || t > t1 + .9) return '';
-      const [fx2, fy2, fs2] = at(i, X, Y, t1, pw, ph); return '<g data-baton="land' + i + '">' + draw(L(fx2, to[0], u), L(fy2, to[1], u), L(fs2, to[2] || 1, u)) + '</g>'; };
-    return {z, rows, at, baton, land, arrived,
-      p: (i, pw, ph, svg) => { const [t0, t1, x, y, w] = rows[i]; if (t < t0 - .01) return '';
-        const zi = z(i), d = w / pw, fs = Math.min(1, ST.w / pw, ST.h / ph), fx = ST.x + (ST.w - pw * fs) / 2, fy = ST.y + (ST.h - ph * fs) / 2;
-        const sc = L(d, fs, zi), tx = L(x, fx, zi), ty = L(y, fy, zi);
-        const other = Math.max(0, ...rows.map((q, j) => j !== i && t >= q[0] ? z(j) * C01((t - q[0]) / .4) : 0));
-        const op = zi > .999 ? C01((t - t0) / .4) : zi > .001 ? 1 : 1 - other;
-        return '<g data-sub1="' + t1.toFixed(2) + '">' + G(svg, op, `translate(${tx.toFixed(1)} ${ty.toFixed(1)}) scale(${sc.toFixed(4)})`) + '</g>'; } };
-  };
-  // subChain(cues, slots, end): the usual rows for parts told one after another. Part i is born at its cue (after the first, 0.5 s
-  // later, once the part before has docked) and docks from 0.4 s before the next part's cue; the last docks at `end` (the cue of the
-  // scene's closing sentence). 2026-12-18: docking 1.4 s early cut off the last clause of sentences that ran on to the next cue.
-  // 2026-12-18 the film's spine: the one object the whole story hangs on, on the stage in every scene (qa/linkvis.py looks for it)
-  const spine = svg => '<g data-spine="1">' + svg + '</g>';
-  // 2026-12-18 keepSpine(): the Tallyfin films' shared spine (section 12.1), 'what Tallyfin keeps': $29m of revenue a year, $0-26m
-  // compressed (x 60-230), a break, $26-29m magnified (x 250-850, 200 px per $1m), on the stage at y 348-418 under every scene. One
-  // spine across the films keeps their marks in the same places: revenue leaks carved red from the right end (credits x 750-850,
-  // drift 670-730), costs hanging under the bar at y 388-400 (cloud 810-850), hollow rings for leaks the case cannot size (on the bar
-  // at y 371: x 616, 592, 568, 544; under it at y 394: x 790, 770). Marks: {k: 'rev'|'cost'|'ring'|'ringc'|'tick'|'sensor'|'cap'|
-  // 'split'|'bracket'|'flag'|'gain', t (appears), x, w, ts/w2 (shrinks to w2 from ts), tc (ring closes green), ta (sensor alerts)}.
-  // lbl: [[x, y, text, phrase, after, anchor]] labels (said words only).
-  const keepSpine = (tShow, ttl, marks, lbl = []) => { if (t < tShow - .2) return ''; const u = C01((t - tShow + .2) / .6), R2 = v => C01((t - v) / .4);
-    let o = K.r(60, 360, 170, 22, GOLD, {op: .55}) + K.p('M 236 356 L 242 366 L 236 376 L 242 386', 'none', {stroke: SLATE, sw: 2}) + K.r(250, 360, 600, 22, GOLD, {op: .55});
-    o += lw(380, 350, 'what Tallyfin keeps', NAVY, 15, 'start', ttl[0], ttl[1]) + lw(535, 350, '$29m a year', NAVY, 15, 'start', ttl[2], ttl[3]);
-    marks.forEach(m => { if (t < m.t) return; const v = R2(m.t), sh = m.ts != null ? C01((t - m.ts) / 1.2) : 0, w = L(m.w || 0, m.w2 == null ? (m.w || 0) : m.w2, sh) * v;
-      if (m.k === 'rev') o += K.r(m.x - w, 360, w, 22, RED, {op: m.op || 1});
-      else if (m.k === 'cost') o += K.r(m.x - w, 388, w, 12, RED, {op: m.op || 1});
-      else if (m.k === 'gain') o += K.r(m.x - w, 360, w, 22, GREEN, {op: m.op || 1});   // 2026-12-19 (wm12dig): margin won back, green on the bar
-      else if (m.k === 'ring' || m.k === 'ringc') { const cl = m.tc != null ? C01((t - m.tc) / .8) : 0; o += K.c(m.x, m.k === 'ring' ? 371 : 394, (m.k === 'ring' ? 8 : 6) * v, cl > .5 ? GREEN : 'none', {stroke: cl > .5 ? GREEN : RED, sw: 2.5, dash: cl > .5 ? null : '3 2'}); }
-      else if (m.k === 'tick') o += K.c(m.x, 408, 4 * v, NAVY);
-      else if (m.k === 'sensor') { const al = m.ta != null ? C01((t - m.ta) / .4) : 0; o += K.p(`M ${m.x - 6} 414 Q ${m.x - 6} 404 ${m.x} 404 Q ${m.x + 6} 404 ${m.x + 6} 414 Z`, al > 0 ? GOLD : SLATE, {op: v}) + K.c(m.x, 416, 2, al > 0 ? GOLD : SLATE); }
-      else if (m.k === 'cap') { const lift = Math.max(0, ...(m.steps || []).map(([ts, lv]) => lv * C01((t - ts) / 1.2))); o += K.r(850, 362, (m.w || 60) * v, 18, 'none', {stroke: GOLD, sw: 2, dash: '5 4'}) + K.l(850 + (m.w || 60) * L(.35, 1, lift) * v, 354, 850 + (m.w || 60) * L(.35, 1, lift) * v, 388, lift > .9 ? GREEN : RED, 3); }
-      else if (m.k === 'split') o += K.l(m.x, 356, m.x, 386, '#fff', 3 * v);
-      else if (m.k === 'bracket') o += K.p(`M ${m.x} 404 L ${m.x} 410 L ${m.x + m.w} 410 L ${m.x + m.w} 404`, 'none', {stroke: m.c || NAVY, sw: 2, op: v});
-      else if (m.k === 'flag') o += K.l(m.x, 404, m.x, 418, INK, 1.5) + K.p(`M ${m.x} 404 L ${m.x + 10} 407 L ${m.x} 410 Z`, RED, {op: v}); });
-    lbl.forEach(([x, y, tx, ph, af, an]) => { o += lw(x, y, tx, NAVY, 14, an || 'middle', ph, af); });
-    return spine(G(o, u)); };
-  // 2026-12-19 pelSpine(): section 8.4's spine, 'what buyers pay Pellora': $42m of revenue a year at 16.67 px per $1m (x 60-760:
-  // enterprise 60-360, mid-market 360-627, small shops 627-760), and the premium the deal pays for, magnified at 100 px per $1m in a
-  // dashed gold zone (x 780-884: enterprise $720k 780-852, mid-market $320k 852-884). On the stage at y 348-418 under every scene.
-  // Marks: {k: 'prem' (gold fill of the premium, x0, w, ts/w2 shrinks), 'cut' (red block in the premium, x, w), 'tick', 'ring'|'ringc'
-  // (hollow: unproven; tc closes it green), 'flag', 'bracket' (x, w, c), 'pin' (a small diamond under the bar: a control in place), t appears}. lbl: [[x, y, text, phrase, after, anchor]].
-  const pelSpine = (tShow, ttl, marks, lbl = []) => { if (t < tShow - .2) return ''; const u = C01((t - tShow + .2) / .6), R2 = v => C01((t - v) / .4);
-    let o = K.r(60, 360, 300, 22, NAVY, {op: .75}) + K.r(362, 360, 265, 22, MID, {op: .75}) + K.r(629, 360, 131, 22, SLATE, {op: .6}) +
-      K.r(780, 360, 104, 22, 'none', {stroke: GOLD, sw: 2, dash: '5 4'}) + K.l(852, 357, 852, 385, GOLD, 1, {dash: '2 2'});
-    o += lw(300, 350, 'what buyers pay Pellora', NAVY, 15, 'start', ttl[0], ttl[1]) + lw(490, 350, '$42m a year', NAVY, 15, 'start', ttl[2], ttl[3]);
-    marks.forEach(m => { if (t < m.t) return; const v = R2(m.t), sh = m.ts != null ? C01((t - m.ts) / 1.2) : 0, w = L(m.w || 0, m.w2 == null ? (m.w || 0) : m.w2, sh) * v;
-      if (m.k === 'prem') o += K.r(m.x, 361, w, 20, GOLD, {op: m.op || 1});
-      else if (m.k === 'cut') o += K.r(m.x, 361, w, 20, RED, {op: m.op || 1});
-      else if (m.k === 'ring' || m.k === 'ringc') { const cl = m.tc != null ? C01((t - m.tc) / .8) : 0; o += K.c(m.x, m.k === 'ring' ? 371 : 394, (m.k === 'ring' ? 8 : 6) * v, cl > .5 ? GREEN : 'none', {stroke: cl > .5 ? GREEN : RED, sw: 2.5, dash: cl > .5 ? null : '3 2'}); }
-      else if (m.k === 'tick') o += K.c(m.x, 408, 4 * v, NAVY);
-      else if (m.k === 'bracket') o += K.p(`M ${m.x} 404 L ${m.x} 410 L ${m.x + m.w} 410 L ${m.x + m.w} 404`, 'none', {stroke: m.c || NAVY, sw: 2, op: v});
-      else if (m.k === 'flag') o += K.l(m.x, 404, m.x, 418, INK, 1.5) + K.p(`M ${m.x} 404 L ${m.x + 10} 407 L ${m.x} 410 Z`, RED, {op: v});
-      else if (m.k === 'pin') o += K.p(`M ${m.x} ${394 - 5 * v} l ${5 * v} ${5 * v} l ${-5 * v} ${5 * v} l ${-5 * v} ${-5 * v} Z`, m.c || GREEN); });
-    lbl.forEach(([x, y, tx, ph, af, an]) => { o += lw(x, y, tx, NAVY, 14, an || 'middle', ph, af); });
-    return spine(G(o, u)); };
-  const subChain = (cues, slots, end, ST) => subs(cues.map((c, i) => [i ? c + .5 : c, i < cues.length - 1 ? cues[i + 1] - .4 : end, ...slots[i]]), ST);
-  // a key (what passes once a deal completes)
-  const keyP = (x, y, s = 1, c = GOLD) => K.c(x - 10 * s, y, 7 * s, 'none', {stroke: c, sw: 3.5 * s}) + K.l(x - 3 * s, y, x + 15 * s, y, c, 3.5 * s) + K.l(x + 9 * s, y, x + 9 * s, y + 6 * s, c, 3 * s) + K.l(x + 14 * s, y, x + 14 * s, y + 5 * s, c, 3 * s);
-
-  const WT = (ph, a, d) => { const w = W(ph, a, 1e9); return w > 1e8 ? d : w; };
-  const EZ = v => v < .5 ? 2 * v * v : 1 - Math.pow(-2 * v + 2, 2) / 2;
-  const AP = (ph, a, d) => { const w = WT(ph, a, d); return S(w - .2, w + .3); };
-  const UE = (ph, a, d, dur = .8) => { const w = WT(ph, a, d); return EZ(S(w, w + dur)); };
-  const SEG = [NAVY, MID, GOLD, TEAL];
-  const CH = [[120, 240], [250, 370], [380, 500], [510, 630], [640, 760]];   // lead, MQL, SQL, opportunity, decision
-  const PY0 = 170, PY1 = 250;
-  // the pipe: five chambers with gates between them
-  // bucket=false leaves the bookings bucket off, for scenes whose narration never touches bookings (each shape must mean something)
-  const pipe = (op = 1, bucket = true) => G(CH.map(([x0, x1], k) => K.r(x0, PY0, x1 - x0, PY1 - PY0, '#EEF1F6', {stroke: SLATE, sw: 1.5, rx: 6})).join('') +
-    (bucket ? K.p('M 800 170 L 880 170 L 870 260 L 810 260 Z', '#fff', {stroke: NAVY, sw: 2}) : ''), op);
-  // deterministic flow of deals: n deals, each entering every 'gap' seconds from t0; f(k, age) -> {x, y, r, c, op} or null
-  const dealFlow = (t0, n, gap, f) => { let o = ''; if (t < t0) return o; for (let k = 0; k < n; k++) { const age = t - t0 - k * gap; if (age < 0) continue; const d = f(k, age); if (d) o += K.c(d.x, d.y, d.r || 6, d.c || NAVY, {op: d.op == null ? 1 : d.op}); } return o; };
-  const rnd = k => { const s = Math.sin(k * 12.9898) * 43758.5453; return s - Math.floor(s); };
-  // a deal's x along the pipe at a given speed (px/s), from x 110 to the bucket at 840
-  const px = (age, v) => Math.min(840, 110 + age * v);
-  // plan bar: dashed outline of the $24m plan, filled to 'sup' (0..1) of it
-  const planBar = (x, y, w, sup, lab = true) => K.r(x, y, w, 22, '#fff', {stroke: GOLD, sw: 2, dash: '6 4'}) + K.r(x, y, w * Math.max(0, Math.min(1, sup)), 22, GOLD);
-  const box = (x, y, w, hh) => `M ${x} ${y} h ${w} v ${hh} h ${-w} Z`;
-  const page = (x, y, w, hh, lines, c = INK) => K.r(x, y, w, hh, '#fff', {stroke: c, sw: 2, rx: 3}) + K.p([...Array(lines).keys()].map(k => `M ${x + Math.min(10, w * .2)} ${y + Math.min(16, hh * .3) + k * Math.min(12, hh * .22)} h ${Math.max(4, w - 2 * Math.min(10, w * .2) - (k % 3) * (w / 10))}`).join(' '), 'none', {stroke: '#C9CFDA', sw: 3});
-  // termL (2026-12-19, Sid's R-DEF2; 13:49 refinement: the meaning line must be as integrated as the term): one unit of two lines tied
-  // by a coloured flag bar down their left edge, both in the colour of the shape they name: the term bold 14, its plain meaning 12 in a
-  // deeper shade of the same colour; a matching dot sits on the shape ('to' = [x, y]).
-  const shade = c => c === GOLD ? '#8A6410' : c === MID ? '#2E4A86' : c === '#6B7488' ? '#4F5766' : c;
-  const meanL = (x, y, str, c, z, a, ph, after, wt = 500) => { const w0 = W(ph || str, after, 1e9), el = K.t(x, y, str, z, c, {a, w: wt});
-    return w0 > 1e8 ? el : G(el.replace('<text', '<text data-said="' + (ph || str).replace(/"/g, '') + '"'), S(w0 - .1, w0 + .4)); };
-  const flag = (x, y, wd, a, c) => { const bx = a === 'end' ? x + 8 : a === 'middle' ? x - wd / 2 - 9 : x - 9; return K.r(bx, y - 15, 3.5, 38, c, {rx: 1.5}); };
-  const termL = (x, y, term, meaning, c, a, phT, phM, after, to) => { const w0 = W(phT, after, 1e9), op = w0 > 1e8 ? 1 : S(w0 - .1, w0 + .4), wd = Math.max(term.length * 14, meaning.length * 12) * .55;
-    return G(flag(x, y, wd, a, c) + (to ? K.c(to[0], to[1], 5, c, {stroke: '#fff', sw: 1.5}) : ''), op) + lw(x, y, term, shade(c), 14, a, phT, after) + meanL(x, y + 18, meaning, shade(c), 12, a, phM, after); };
-  // opL (2026-12-19, Sid 13:49 R-MATH5): the operation is also NAMED, beside the visual that performs it: the operation's name in small
-  // capitals and its written expression under it, tied by the same flag bar. The only place operator characters may appear (qa/opglyph.py).
-  const opL = (x, y, name, expr, a, phN, phE, after, c = NAVY) => { const w0 = W(phN, after, 1e9), op = w0 > 1e8 ? 1 : S(w0 - .1, w0 + .4), wd = Math.max(name.length * 10, expr.length * 15) * .58;
-    return G(flag(x, y, wd, a, '#9A6F12'), op) + meanL(x, y, name.toUpperCase(), '#9A6F12', 10, a, phN, after, 700) + lw(x, y + 19, expr, c, 15, a, phE, after); };
-  const T = {a0: Q('a0', B(0) + 0.3), a1: Q('a1', B(0) + 9.8), a2: Q('a2', B(0) + 17.0), a3: Q('a3', B(0) + 24.8), b0: Q('b0', B(1) + 0.3), b1: Q('b1', B(1) + 6.7), b2: Q('b2', B(1) + 14.4), b3: Q('b3', B(1) + 20.4), c0: Q('c0', B(2) + 0.3), c1: Q('c1', B(2) + 6.7), c2: Q('c2', B(2) + 19.2)};
-
-  const DEF = (svg, term, phrase, ph, dur) => {
-    const u = UE(phrase, ph, ph + 1, dur || 1.2), tre = new RegExp('(^|[^A-Za-z0-9])' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z0-9])', 'i'), re = /<text([^>]*)>([^<]*)<\/text>/g; let m;
-    const boxes = [], hits = [];
-    while ((m = re.exec(svg))) {
-      const at = m[1], gx = (k) => { const q = new RegExp('\\b' + k + '="([-0-9.]+)"').exec(at); return q ? +q[1] : NaN; };
-      const x = gx('x'), y = gx('y'); if (isNaN(x) || isNaN(y)) continue;
-      const an = (/text-anchor="(\w+)"/.exec(at) || [0, 'start'])[1], fz = gx('font-size') || 10, w = m[2].length * fz * .58;
-      const x0 = an === 'middle' ? x - w / 2 : an === 'end' ? x - w : x, b = {x0, x1: x0 + w, y0: y - fz, y1: y + 2, fz};
-      boxes.push(b); if (tre.test(m[2].replace(/&amp;/g, '&'))) hits.push(b);
-    }
-    if (!hits.length) return '';
-    if (DEF._t !== t) { DEF._t = t; DEF._dots = []; DEF._labs = []; }
-    const b = hits[0], key = b.x0 + ',' + b.y0;
-    if (DEF._labs.includes(key)) return '';   // 2026-12-21: one dot per label, even when two definitions land on it (no dot clutter)
-    DEF._labs.push(key);
-    const cy = b.y1 - b.fz * .55, cands = [[b.x0 - 8, cy], [b.x1 + 8, cy], [b.x0 + 4, b.y0 - 6], [b.x1 - 4, b.y0 - 6]];
-    const clear = ([cx, yy]) => boxes.every(o => o === b || cx + 5 < o.x0 || cx - 5 > o.x1 || yy + 5 < o.y0 || yy - 5 > o.y1) && DEF._dots.every(([dx, dy]) => Math.abs(dx - cx) > 7 || Math.abs(dy - yy) > 7);
-    const [cx, yy] = cands.find(clear) || cands.find(([cx2, yy2]) => DEF._dots.every(([dx, dy]) => Math.abs(dx - cx2) > 7 || Math.abs(dy - yy2) > 7)) || cands[0];
-    DEF._dots.push([cx, yy]);
-    return G(K.c(cx, yy, 3.2, GOLD), u);
-  };
-
-  let s = K.r(0, 0, 960, 440, '#FBFAF7');
-  const RD = '#B8402E', DG = '#9A6F12', GRN = '#2F7D4E', GR = '#C9CFDA';
-  const caseP = (x, y, c) => K.r(x - 14, y - 26, 28, 26, '#fff', {stroke: c || NAVY, sw: 2, rx: 3}) + K.l(x - 10, y - 17, x + 10, y - 17, '#C3CDE6', 3) + K.l(x - 10, y - 9, x + 10, y - 9, '#C3CDE6', 3);
-  const bolt = (x, y, c) => K.p(`M ${x} ${y} l -10 22 h 10 l -6 22 l 18 -28 h -10 l 8 -16 Z`, c);
-  const compP = (x, y, c) => K.r(x - 16, y - 14, 32, 28, '#fff', {stroke: c, sw: 2, rx: 8}) + K.c(x, y, 6, 'none', {stroke: c, sw: 2}) + K.l(x + 16, y - 6, x + 26, y - 6, c, 3);
-
-  if (on(0)) {
-    s += head('What resilience means');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    const a0 = T.a0, a1 = T.a1, a2 = T.a2, a3 = T.a3;
-    const go = UE('Kelvane builds refrigerated display cases for grocers', a0, a0 + 1, 2.4);
-    o += G(bldg(70, 300, 90, 70, NAVY) + lw(115, 322, 'Kelvane plant', NAVY, 10, 'middle', 'Kelvane builds', a0) + [0, 1, 2].map(k => caseP(190 + 50 * ((go * 2 + k / 3) % 1), 296, MID)).join('') + lw(215, 250, 'display cases', MID, 10, 'middle', 'refrigerated display cases', a0) + K.l(170, 300, 270, 300, SLATE, 2), AP('Chapter ten starts', a0, a0 + 1));
-    const st = UE('four hundred Northfield Markets stores', a1, a1 + 1, 1.8);
-    o += G(dots(290, 250, 20, Math.round(400 * st / 4), 7, MID, 2.5) + lw(356, 346, '400 Northfield stores', MID, 10, 'middle', 'four hundred Northfield Markets stores', a1) + planBar(70, 120, 300, st) + lw(220, 108, '$38m plan', DG, 10, 'middle', 'thirty-eight million dollar plan', a1), AP('Its thirty-eight', a1, a1 + 1));
-    const dp = UE('a shock knocks the line down', a3, a3 + 1, 1.4), bk = UE('how fast the line comes back', a3, a3 + 1, 1.4);
-    const ys = x => { if (x < 620) return 170; const d = Math.min(1, dp * 1.5), r = Math.max(0, Math.min(1, (x - 620) / 40)); const back = Math.max(0, (x - 680) / 140); return 170 + 90 * d * r * Math.max(0, 1 - back * (bk > 0 ? bk : .15)); };
-    let pts = ''; for (let x = 470; x <= 880; x += 6) pts += (x === 470 ? 'M ' : ' L ') + x + ' ' + ys(x).toFixed(1);
-    o += G(K.l(470, 300, 880, 300, SLATE, 2) + K.l(470, 170, 880, 170, DG, 1.5) + K.p(pts, 'none', {stroke: NAVY, sw: 3}) + lw(470, 156, 'sales at plan', DG, 10, 'start', 'planned service levels and margin', a2) + lw(675, 330, 'keep selling despite shocks', NAVY, 10, 'middle', 'keep selling at planned service levels and margin despite shocks', a2), AP('Resilience is its ability', a2, a2 + 1));
-    o += G(bolt(630, 92, RD) + lw(656, 108, 'a shock', RD, 10, 'start', 'a shock knocks the line down', a3) + K.l(660, 176, 660, 176 + 82 * dp, RD, 3) + lw(650, 244, 'how shallow the dip', RD, 10, 'end', 'how shallow the dip is', a3) + G(K.l(660, 284, 800, 284, GRN, 3) + lw(730, 278, 'how fast it comes back', GRN, 10, 'middle', 'how fast the line comes back', a3), bk), AP('On a sales line', a3, a3 + 1));
-    s += h('res', o);
-  }
-
-  if (on(1)) {
-    s += head('Three tasks');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    const b0 = T.b0, b1 = T.b1, b2 = T.b2, b3 = T.b3;
-    o += G(lw(480, 96, 'three tasks for diligence', NAVY, 11, 'middle', 'diligence has three tasks', b0), AP('To measure how fast', b0, b0 + 1));
-    const lk = UE('locate the single points of failure', b1, b1 + 1, 1.8);
-    o += G([...Array(6).keys()].map(k => K.p(`M ${90 + k * 34} 220 a 14 9 0 1 1 28 0 a 14 9 0 1 1 -28 0`, 'none', {stroke: k === 3 && lk > .7 ? RD : NAVY, sw: k === 3 && lk > .7 ? 4 : 3})).join('') + G(lensP(98 + 110 * C01(lk * 1.3), 186), lk) + lw(190, 262, 'single points of failure', RD, 10, 'middle', 'single points of failure', b1), AP('First, locate', b1, b1 + 1));
-    const ff = UE('how fast the system fails when it is stressed', b2, b2 + 1, 2);
-    o += G(gaugeP(480, 240, 60, 1 - .85 * ff, RD) + lw(480, 272, 'how fast it fails under stress', RD, 10, 'middle', 'how fast the system fails', b2), AP('Second, measure', b2, b2 + 1));
-    const sv = UE('lengthen the time to survive', b3, b3 + 1, 1.4), rc = UE('shorten the time to recover', b3, b3 + 1, 1.4);
-    o += G([0, 1, 2].map(k => K.r(650 + k * 66, 132, 54, 22, '#fff', {stroke: GRN, sw: 2, rx: 11}) + K.c(677 + k * 66, 143, 5, GRN)).join('') + lw(746, 124, 'the few actions', GRN, 10, 'middle', 'the few actions', b3)
-      + clockP(680, 230, 24, sv * 4) + K.r(710, 222, 60 + 80 * sv, 14, GRN) + lw(712, 260, 'time to survive', GRN, 10, 'start', 'lengthen the time to survive', b3)
-      + G(clockP(680, 320, 24, 2 - rc) + K.r(710, 312, 140 - 80 * rc, 14, RD) + lw(712, 350, 'time to recover', RD, 10, 'start', 'shorten the time to recover', b3), Math.max(rc, sv > .5 ? 1 : 0)), AP('Third, specify', b3, b3 + 1));
-    o += DEF(o, 'single points of failure', 'which are the sources whose loss stops supply', T.b1) + DEF(o, 'time to survive', 'which is how long supply lasts after a shock', T.b3) + DEF(o, 'time to recover', 'which is how long until supply is back', T.b3);
-    s += h('tasks', o);
-  }
-
-  if (on(2)) {
-    s += head('Three outputs');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    const c0 = T.c0, c1 = T.c1, c2 = T.c2;
-    const sp = UE('a sprint of two to four weeks', c0, c0 + 1, 1.6);
-    o += G(K.l(100, 140, 100 + 760 * sp, 140, NAVY, 3) + [0, 1, 2, 3, 4].map(k => K.l(100 + k * 190, 132, 100 + k * 190, 148, NAVY, 2)).join('') + lw(480, 120, 'a two to four week sprint', NAVY, 10, 'middle', 'a sprint of two to four weeks', c0), AP('Finding those few', c0, c0 + 1));
-    const r1 = UE('a revenue-at-risk map', c1, c1 + 1, 1), r2 = UE('a margin-at-risk map', c1, c1 + 1, 1), r3 = UE('a readiness plan with costed actions and owners', c1, c1 + 1, 1.8);
-    o += G(lw(480, 176, 'three outputs the deal team can use at once', NAVY, 10, 'middle', 'three outputs the deal team can use at once', c1), AP('It yields three', c1, c1 + 1));
-    o += G(dots(120, 210, 10, 40, 14, MID, 4) + [[134, 238], [162, 224], [190, 252], [148, 266]].map(([x, y]) => K.c(x, y, 9, RD, {op: .55})).join('') + lw(185, 300, 'revenue-at-risk map', RD, 10, 'middle', 'a revenue-at-risk map', c1), r1);
-    o += G(K.r(400, 220, 170, 30, GOLD) + K.p('M 570 220 l -40 0 q 10 15 0 30 l 40 0 Z', '#F1F3F7') + K.p('M 530 220 q 10 15 0 30', 'none', {stroke: RD, sw: 3}) + lw(485, 274, 'margin-at-risk map', RD, 10, 'middle', 'a margin-at-risk map', c1), r2);
-    o += G(page(680, 200, 70, 88, 5, NAVY) + person(780, 286, NAVY, .55) + coins(820, 286, 3) + lw(760, 310, 'readiness plan: costed, owned', GRN, 10, 'middle', 'a readiness plan with costed actions and owners', c1), r3);
-    const cp = UE("Kelvane's compressor, made by one overseas supplier", c2, c2 + 1, 2.2);
-    o += G(compP(480, 370, RD) + K.l(510, 370, 520 + 80 * cp, 370, RD, 2) + lw(540, 396, 'compressor: one overseas supplier', RD, 10, 'start', 'made by one overseas supplier', c2), AP("Kelvane's compressor", c2, c2 + 1));
-    const ra = UE('will run through all three', c2, c2 + 1, 1.2);
-    o += G([[270, 236], [596, 236], [770, 236]].map(([x, y], k) => G(K.r(x - 9, y - 8, 18, 16, '#fff', {stroke: RD, sw: 1.5, rx: 5}) + K.c(x, y, 3, RD), C01(ra * 3 - k))).join('') + lw(452, 396, 'runs through all three', RD, 10, 'end', 'will run through all three', c2), ra);
-    s += h('outs', o);
-  }
-  s += foot();
-  return s;
-
-
-  } finally { CK.peppy(null); }
-}});CONCEPTS['n10lens']=Object.assign({"W": 960, "H": 440, "dur": 73.21, "beats": [{"t": 0.5, "name": "freeze", "cap": "Freeze the segments; look where the dollars sit."}, {"t": 26.51, "name": "one sentence", "cap": "One sentence fixes scope and time window."}, {"t": 50.94, "name": "data pack", "cap": "Request once; analyse many times."}], "cues": {"a0": 0.55, "a1": 8.92, "a2": 16.33, "b0": 26.6, "b1": 33.27, "b2": 43.94, "c0": 50.99, "c1": 58.59, "c2": 64.47}, "words": {"w": "Before|any|of|Kelvane's|data|arrives|define|the|unit|of|analysis|and|freeze|the|segments|keeping|the|lens|commercial|Look|at|resilience|where|the|dollars|sit|by|product|family|customer|segment|channel|and|geography|For|Kelvane|that|means|its|case|families|Northfield|against|other|grocers|direct|against|dealer|sales|and|each|region|it|ships|to|For|each|region|and|every|other|view|write|one|sentence|that|fixes|scope|and|time|window|For|example|on-time-in-full|and|margin|after|delivery|costs|for|multideck|cases|sold|to|Northfield|in|North|America|over|the|last|twelve|months|Two|views|written|with|different|sentences|cannot|be|compared|so|the|sentence|comes|first|With|the|sentences|written|assemble|the|minimum|viable|data|pack|request|once|and|analyse|many|times|What|you|want|are|artifacts|that|tie|supply|mechanics|to|revenue|and|margin|A|shipping|log|alone|shows|trucks|but|joined|to|orders|and|invoices|it|shows|the|dollars|that|arrived|late", "t": [0.55, 0.9, 1.1, 1.22, 1.75, 2.12, 3.02, 3.45, 3.57, 3.82, 3.9, 4.67, 4.85, 5.17, 5.3, 6.2, 6.55, 6.67, 7.05, 8.92, 9.07, 9.17, 9.75, 9.87, 9.97, 10.42, 11.2, 11.4, 11.8, 12.52, 13.0, 13.7, 14.17, 14.27, 16.33, 16.48, 17.28, 17.48, 17.73, 17.93, 18.23, 19.08, 19.68, 20.03, 20.25, 21.15, 21.53, 21.88, 22.18, 22.98, 23.15, 23.43, 23.8, 23.98, 24.25, 26.61, 26.78, 27.05, 27.48, 27.61, 27.88, 28.08, 28.75, 29.03, 29.28, 29.78, 30.0, 30.43, 31.05, 31.18, 31.5, 33.27, 33.42, 34.37, 35.42, 35.57, 36.12, 36.42, 36.79, 37.69, 37.89, 38.49, 39.02, 39.29, 39.42, 39.94, 40.17, 40.42, 40.84, 41.47, 41.59, 41.94, 42.27, 43.94, 44.16, 44.51, 44.84, 45.01, 45.31, 46.16, 46.49, 46.61, 47.49, 47.61, 47.76, 48.21, 48.51, 50.99, 51.14, 51.29, 51.89, 52.57, 53.02, 53.17, 53.57, 54.04, 54.37, 55.12, 55.54, 56.02, 56.14, 56.62, 56.84, 58.59, 58.74, 58.87, 59.14, 59.32, 60.12, 60.29, 60.62, 60.94, 61.72, 61.84, 62.39, 62.52, 64.47, 64.47, 64.82, 65.12, 65.57, 65.87, 66.67, 66.82, 67.22, 67.37, 67.82, 67.94, 68.82, 68.99, 69.27, 69.37, 69.87, 70.02, 70.47]}, "mime": "audio/webm", "audio": "cadfb2dfb382", "thumb": {"beat": 0}},{draw:function (t, C) {
-  CK.peppy(t);
-  try {
-  const HV = {"freeze": "Four columns stand for Kelvane's segments, and the lock freezes them before any data arrives, so nobody re-cuts the segments to suit a result. The lens resting on coins is the commercial lens: resilience is judged in revenue and margin, not in engineering terms. The four tiles below are where the dollars sit, product family, customer segment, channel and geography, and the coin stacks under them grow to show how much of the plan each one carries.", "sent": "One scope sentence, drawn as a chain of six tokens that light as each is named: the service gauge for on-time-in-full, a coin for margin after delivery costs, a multideck case, a Northfield store, a North America pin and a twelve-month calendar. Beside it, a second chain with different tokens is crossed out against the first: two views written with different sentences cannot be compared. That is why the sentence is written before any number is pulled.", "pack": "A single request envelope goes out and eight folders come back, the minimum viable data pack. The lens then visits the folders again and again: request once, analyse many times. The thread from the truck to the coins runs through the files, because the artifacts that matter tie supply mechanics to revenue and margin. A shipping log on its own shows only trucks; joined to orders and invoices it shows the dollars that arrived late."};
-
-  const K = CK, n = C.beats.length, B = k => K.beat(C, k), Q = (nm, d) => K.cue(C, nm, d), S = (a, b) => K.S(t, a, b), L = K.lerp;
-  const NAVY = '#0E1D45', GOLD = '#B8892B', GOLDL = '#F4E3B5', RED = '#A33A2B', REDL = '#F6DCD7', GREEN = '#2E6B4A', GREENL = '#DCEFE3', TEAL = '#2F6F73', TEALL = '#D9EEEE',
-        SLATE = '#4A5674', GREY = '#9AA3B5', LIGHT = '#EEF2F8', MID = '#2F4B8A', SKY = '#DCE6F5', EARTH = '#B9A27A', INK = '#3D4A66';
-  const on = k => t >= B(k) - .02 && (k === n - 1 || t < B(k + 1));
-  const G = (s, op, tr) => (op != null && op <= .001) ? '' : K.g(s, tr || '', op == null ? 1 : Math.min(1, op));
-  // 2026-12-15 (deep audit, F1, engine level): every label fades in when the voice names it (K.named: the F1 check's own rule),
-  // so nothing is on screen before it is said, whatever the scene's own timing. A label never named stays as drawn and the
-  // check reports it (F1u): say it, or draw an axis mark with axl().
-  const lab = (x, y, s, c = NAVY, z = 13, a = 'middle', w = 700) => { const o = K.nameop(C, s, t); return o <= .001 ? '' : K.t(x, y, s, z, c, {a, w, op: o < 1 ? +o.toFixed(3) : null}); };
-  const num = (x, y, s, c = NAVY, z = 16, a = 'middle') => { const o = K.nameop(C, s, t); return o <= .001 ? '' : K.t(x, y, s, z, c, {a, w: 800, op: o < 1 ? +o.toFixed(3) : null}); };
-  const head = s => K.t(30, 38, s, 15, SLATE, {w: 800});
-  // 2026-12-15 (deep audit, F1): W(phrase, after) is the time the voice starts the phrase (first time at or after `after`);
-  // lw(...) is a label that fades in exactly when its words are spoken (ph: the spoken words, if they differ from the label);
-  // axl(...) is an axis tick or scale mark, the only text that may stand unspoken (data-axis, exempt in qa/filmaudit.py)
-  const W = (ph, after = 0, d) => K.word(C, ph, after, d);
-  const lw = (x, y, s, c = NAVY, z = 13, a = 'middle', ph = null, after = 0) => { const w0 = W(ph || s, after, 1e9); return w0 > 1e8 ? lab(x, y, s, c, z, a) : G(K.t(x, y, s, z, c, {a, w: 700}).replace('<text', '<text data-said="' + (ph || s).replace(/"/g, '') + '"'), S(w0 - .1, w0 + .4)); };
-  const axl = (x, y, s, c = SLATE, z = 11, a = 'middle') => K.t(x, y, s, z, c, {a, w: 700}).replace('<text', '<text data-axis="1"');
-  const divider = (x, y0 = 90, y1 = 410) => K.l(x, y0, x, y1, '#E1E6EF', 2).replace('<line', '<line data-panel="1"');
-  const ground = (x1, x2, y, c = EARTH) => K.r(x1, y, x2 - x1, 10, c, {rx: 2});
-  function bldg(x, yb, w, h, c = NAVY, win = SKY) { let s = K.r(x, yb - h, w, h, c, {rx: 3}); const cols = Math.max(1, Math.round((w - 14) / 20)), rows = Math.max(1, Math.floor((h - 16) / 24)), cw = (w - 16) / cols;
-    for (let r = 0; r < rows; r++) for (let q = 0; q < cols; q++) s += K.r(x + 8 + q * cw + 2, yb - h + 10 + r * 24, cw - 5, 12, win, {rx: 1.5});
-    return s; }
-  function house(x, yb, s = 1, c = NAVY, win = SKY) { return K.p(`M${x - 44 * s} ${yb - 52 * s} L${x} ${yb - 90 * s} L${x + 44 * s} ${yb - 52 * s} Z`, c) + K.r(x - 36 * s, yb - 54 * s, 72 * s, 54 * s, c) +
-    K.r(x - 9 * s, yb - 28 * s, 18 * s, 28 * s, win) + K.r(x + 14 * s, yb - 44 * s, 14 * s, 12 * s, win) + K.r(x - 28 * s, yb - 44 * s, 14 * s, 12 * s, win); }
-  function coin(x, y, r = 10, c = GOLD) { const u = r / 10; return K.c(x, y, r, c, {stroke: '#fff', sw: 1.6}) + K.p(`M${x + 3.6 * u} ${y - 3.6 * u} Q${x} ${y - 6.2 * u} ${x - 3.4 * u} ${y - 3.2 * u} Q${x - 4.6 * u} ${y - .4 * u} ${x} ${y} Q${x + 4.6 * u} ${y + .6 * u} ${x + 3.4 * u} ${y + 3.4 * u} Q${x} ${y + 6.4 * u} ${x - 3.8 * u} ${y + 3.6 * u} M${x} ${y - 7 * u} L${x} ${y + 7 * u}`, 'none', {stroke: '#fff', sw: 1.7 * u}); }
-  function coins(x, yb, k, c = GOLD) { let s = ''; for (let i = 0; i < k; i++) s += K.r(x - 14, yb - 7 - i * 7, 28, 7, c, {rx: 3, stroke: '#fff', sw: 1}); return s; }
-  function person(x, yb, c = SLATE, s = 1) { return K.c(x, yb - 64 * s, 12 * s, c) + K.p(`M${x - 19 * s} ${yb} L${x - 19 * s} ${yb - 30 * s} Q${x - 19 * s} ${yb - 48 * s} ${x} ${yb - 48 * s} Q${x + 19 * s} ${yb - 48 * s} ${x + 19 * s} ${yb - 30 * s} L${x + 19 * s} ${yb} Z`, c); }
-  function flyc(t0, t1, x0, y0, x1, y1, lift = 50, r = 10) { const u = S(t0, t1); if (u <= 0 || u >= 1) return ''; return coin(L(x0, x1, u), L(y0, y1, u) - Math.sin(u * Math.PI) * lift, r); }
-  const arrived = (t0, step, k) => { let c = 0; for (let i = 0; i < k; i++) if (t >= t0 + i * step + 1) c++; return c; };
-  function stick(x, ytop, len, c, w = 14) { return K.r(x - w / 2, ytop, w, len, c, {rx: w / 2}) + K.c(x, ytop + w / 2, w / 2 - 3, '#fff', {op: .35}); }
-  function band(x, y, w) { return K.r(x - w / 2, y - 9, w, 18, GOLD, {rx: 4}) + K.r(x - w / 2, y - 9, w, 5, '#fff', {op: .25, rx: 3}); }
-  function envelope(x, y, w, h, c = '#fff', open = 0) { return K.r(x - w / 2, y - h / 2, w, h, c, {rx: 4, stroke: INK, sw: 2}) + K.p(`M${x - w / 2} ${y - h / 2} L${x} ${y - h / 2 + h * .55 * (1 - 2 * open)} L${x + w / 2} ${y - h / 2}`, 'none', {stroke: INK, sw: 2}); }
-  function shield(x, y, s = 1, c = GREEN) { return K.p(`M${x} ${y - 22 * s} L${x + 18 * s} ${y - 14 * s} L${x + 16 * s} ${y + 6 * s} Q${x + 10 * s} ${y + 20 * s} ${x} ${y + 26 * s} Q${x - 10 * s} ${y + 20 * s} ${x - 16 * s} ${y + 6 * s} L${x - 18 * s} ${y - 14 * s} Z`, c) + K.p(`M${x - 7 * s} ${y + 1 * s} L${x - 1 * s} ${y + 8 * s} L${x + 9 * s} ${y - 6 * s}`, 'none', {stroke: '#fff', sw: 3 * s}); }
-  function cross(x, y, s = 10, c = RED, w = 4) { return K.l(x - s, y - s, x + s, y + s, c, w) + K.l(x - s, y + s, x + s, y - s, c, w); }
-  function tick(x, y, s = 10, c = GREEN, w = 4) { return K.p(`M${x - s} ${y} L${x - s * .3} ${y + s * .7} L${x + s} ${y - s * .7}`, 'none', {stroke: c, sw: w}); }
-  const bar = (x, yb, w, h, c, o = {}) => K.r(x, yb - h, w, h, c, Object.assign({rx: 3}, o));
-  const bankP = (x, yb, s = 1, c = NAVY) => K.p(`M${x - 46 * s} ${yb - 70 * s} L${x} ${yb - 100 * s} L${x + 46 * s} ${yb - 70 * s} Z`, c) + K.r(x - 42 * s, yb - 70 * s, 84 * s, 8 * s, c) +
-    [0, 1, 2, 3].map(i => K.r(x - 34 * s + i * 21 * s, yb - 60 * s, 10 * s, 50 * s, c)).join('') + K.r(x - 46 * s, yb - 10 * s, 92 * s, 10 * s, c);
-  const bondP = (x, y, s = 1, c = GOLD, bg = '#FBF3DD') => K.r(x - 34 * s, y - 24 * s, 68 * s, 48 * s, bg, {rx: 4, stroke: c, sw: 2.5}) + K.c(x + 16 * s, y + 6 * s, 9 * s, c) + K.r(x - 24 * s, y - 12 * s, 30 * s, 4 * s, c) + K.r(x - 24 * s, y - 2 * s, 22 * s, 4 * s, c);
-  const clockP = (x, y, r, a) => K.c(x, y, r, '#fff', {stroke: INK, sw: 3}) + K.l(x, y, x + r * .55 * Math.sin(a / 12), y - r * .55 * Math.cos(a / 12), INK, 4) + K.l(x, y, x + r * .8 * Math.sin(a), y - r * .8 * Math.cos(a), INK, 2.5) + K.c(x, y, 3, INK);
-  const lensP = (x, y) => K.c(x, y, 20, 'rgba(255,255,255,.4)', {stroke: INK, sw: 4}) + K.l(x + 14, y + 14, x + 32, y + 32, INK, 6);
-  const gaugeP = (gx, gy, R, u, c = GOLD) => { const ang = Math.PI * (1 - Math.max(0, Math.min(1, u))); return K.p(`M${gx - R} ${gy} A ${R} ${R} 0 0 1 ${gx + R} ${gy}`, 'none', {stroke: '#DCE1EB', sw: 14}) +
-    K.p(`M${gx - R} ${gy} A ${R} ${R} 0 0 1 ${gx + R * Math.cos(ang)} ${gy - R * Math.sin(ang)}`, 'none', {stroke: c, sw: 14}) + K.l(gx, gy, gx + (R - 18) * Math.cos(ang), gy - (R - 18) * Math.sin(ang), INK, 4) + K.c(gx, gy, 7, INK); };
-  const sun = (x, y, r = 18) => K.c(x, y, r, '#F2B33D') + [0, 1, 2, 3, 4, 5, 6, 7].map(i => K.l(x + (r + 5) * Math.cos(i * Math.PI / 4), y + (r + 5) * Math.sin(i * Math.PI / 4), x + (r + 13) * Math.cos(i * Math.PI / 4), y + (r + 13) * Math.sin(i * Math.PI / 4), '#F2B33D', 3)).join('');
-  const docP = (x, y, s = 1, c = INK, fill = '#fff', nl = 4) => K.p(`M${x - 24 * s} ${y - 32 * s} L${x + 12 * s} ${y - 32 * s} L${x + 24 * s} ${y - 20 * s} L${x + 24 * s} ${y + 32 * s} L${x - 24 * s} ${y + 32 * s} Z`, fill, {stroke: c, sw: 2}) +
-    [...Array(nl).keys()].map(i => K.r(x - 16 * s, y - 16 * s + i * 11 * s, (i % 2 ? 22 : 30) * s, 3.5 * s, c, {op: .45, rx: 1})).join('');
-  const calP = (x, y, s = 1, mark = -1, mc = RED) => { let o = K.r(x - 40 * s, y - 36 * s, 80 * s, 72 * s, '#fff', {rx: 5, stroke: INK, sw: 2}) + K.r(x - 40 * s, y - 36 * s, 80 * s, 16 * s, RED, {rx: 4});
-    for (let i = 0; i < 15; i++) { const cx = x - 28 * s + (i % 5) * 14 * s, cy = y - 8 * s + Math.floor(i / 5) * 14 * s; o += K.r(cx - 4 * s, cy - 4 * s, 8 * s, 8 * s, i === mark ? mc : '#D5DBE7', {rx: 1.5});
-      if (i === mark) o += K.c(cx, cy, 9 * s, 'none', {stroke: mc, sw: 2.5}); } return o; };
-  const gearP = (x, y, r, a = 0, c = SLATE, teeth = 9) => { let d = ''; for (let i = 0; i < teeth * 2; i++) { const an = a + i * Math.PI / teeth, rr = i % 2 ? r : r * 1.22; d += (i ? 'L' : 'M') + (x + rr * Math.cos(an)) + ' ' + (y + rr * Math.sin(an)) + ' ' + 'L' + (x + rr * Math.cos(an + Math.PI / teeth * .9)) + ' ' + (y + rr * Math.sin(an + Math.PI / teeth * .9)) + ' '; }
-    return K.p(d + 'Z', c) + K.c(x, y, r * .35, '#fff'); };
-  const lockP = (x, y, s = 1, c = INK, open = 0) => K.p(`M${x - 12 * s} ${y - 6 * s} L${x - 12 * s} ${y - 18 * s - 8 * open * s} Q${x - 12 * s} ${y - 32 * s - 8 * open * s} ${x} ${y - 32 * s - 8 * open * s} Q${x + 12 * s} ${y - 32 * s - 8 * open * s} ${x + 12 * s} ${y - 18 * s - 8 * open * s} L${x + 12 * s} ${y - 14 * s - 8 * open * s}`, 'none', {stroke: c, sw: 5 * s}) + K.r(x - 18 * s, y - 8 * s, 36 * s, 30 * s, c, {rx: 4}) + K.c(x, y + 5 * s, 4 * s, '#fff');
-  const flagP = (x, yb, c = RED, h = 54, wave = 0) => K.l(x, yb, x, yb - h, INK, 3) + K.p(`M${x} ${yb - h} Q${x + 14} ${yb - h - 6 + wave} ${x + 30} ${yb - h + 2} L${x + 30} ${yb - h + 22} Q${x + 14} ${yb - h + 14 + wave} ${x} ${yb - h + 20} Z`, c);
-  const scaleP = (x, y, tilt = 0, c = INK, arm = 90) => { const dx = arm * Math.cos(tilt), dy = arm * Math.sin(tilt); return K.p(`M${x - 22} ${y + 110} L${x} ${y} L${x + 22} ${y + 110} Z`, c) + K.l(x - dx, y - dy, x + dx, y + dy, c, 5) +
-    [[-1, 1], [1, 1]].map(([sg]) => { const px = x + sg * dx, py = y + sg * dy; return K.l(px, py, px - 22, py + 34, c, 1.5) + K.l(px, py, px + 22, py + 34, c, 1.5) + K.p(`M${px - 30} ${py + 34} Q${px} ${py + 52} ${px + 30} ${py + 34} Z`, c); }).join('') + K.c(x, y, 6, c); };
-  const panAt = (x, y, tilt, sg, arm = 90) => [x + sg * arm * Math.cos(tilt), y + sg * arm * Math.sin(tilt) + 34];
-  const sieveP = (x, y, w = 160, c = SLATE) => K.p(`M${x - w / 2} ${y} Q${x} ${y + w * .45} ${x + w / 2} ${y} Z`, 'none', {stroke: c, sw: 4}) + [...Array(7).keys()].map(i => K.c(x - w * .3 + i * w * .1, y + w * .12 + Math.sin(i / 6 * Math.PI) * w * .1, 3.5, c)).join('') + K.l(x + w / 2, y, x + w / 2 + 50, y - 16, c, 6);
-  const gateP = (x, yb, w = 120, open = 0, c = INK, bc = RED) => { const a = -open * 1.25; return K.r(x - w / 2 - 6, yb - 80, 12, 80, c, {rx: 2}) + K.r(x + w / 2 - 6, yb - 80, 12, 80, c, {rx: 2}) +
-    K.g(K.r(0, -6, w, 12, bc, {rx: 4}) + [1, 3, 5].map(i => K.r(i * w / 7, -6, w / 7, 12, '#fff', {op: .8})).join(''), `translate(${x - w / 2} ${yb - 56}) rotate(${a * 57.3})`); };
-  const umbP = (x, y, r = 50, c = TEAL) => K.p(`M${x - r} ${y} Q${x - r} ${y - r} ${x} ${y - r} Q${x + r} ${y - r} ${x + r} ${y} Q${x + r * .66} ${y - 10} ${x + r / 3} ${y} Q${x} ${y - 10} ${x - r / 3} ${y} Q${x - r * .66} ${y - 10} ${x - r} ${y} Z`, c) + K.p(`M${x} ${y} L${x} ${y + r * .9} Q${x} ${y + r * 1.1} ${x - r * .2} ${y + r * 1.05}`, 'none', {stroke: INK, sw: 3});
-  const talk = (x, y, s = 1, c = TEAL, flip = 0) => K.p(`M${x - 30 * s} ${y - 18 * s} Q${x - 30 * s} ${y - 30 * s} ${x - 18 * s} ${y - 30 * s} L${x + 18 * s} ${y - 30 * s} Q${x + 30 * s} ${y - 30 * s} ${x + 30 * s} ${y - 18 * s} L${x + 30 * s} ${y + 2 * s} Q${x + 30 * s} ${y + 14 * s} ${x + 18 * s} ${y + 14 * s} L${x + (flip ? 14 : -6) * s} ${y + 14 * s} L${x + (flip ? 4 : -16) * s} ${y + 26 * s} L${x + (flip ? 2 : -14) * s} ${y + 14 * s} L${x - 18 * s} ${y + 14 * s} Q${x - 30 * s} ${y + 14 * s} ${x - 30 * s} ${y + 2 * s} Z`, c) +
-    [0, 1].map(i => K.p(`M${x - 18 * s} ${y - 14 * s + i * 13 * s} q ${6 * s} -5 ${12 * s} 0 t ${12 * s} 0 t ${12 * s} 0`, 'none', {stroke: '#fff', sw: 2.4 * s})).join('');
-  const cloudP = (x, y, s = 1, c = '#8D97AD') => K.c(x - 26 * s, y, 20 * s, c) + K.c(x, y - 12 * s, 26 * s, c) + K.c(x + 28 * s, y, 20 * s, c) + K.r(x - 46 * s, y, 94 * s, 20 * s, c, {rx: 10 * s});
-  const rain = (x, y, w, k, tt, c = '#7B8DB5') => [...Array(k).keys()].map(i => { const ph = (tt * 1.6 + i * .37) % 1; return K.l(x - w / 2 + (i + .5) * w / k, y + ph * 60, x - w / 2 + (i + .5) * w / k - 4, y + ph * 60 + 10, c, 2, {op: 1 - ph}); }).join('');
-  const plantP = (x, yb, h, c = GREEN) => K.l(x, yb, x, yb - h, c, 5) + [...Array(Math.max(0, Math.floor(h / 30))).keys()].map(i => { const y = yb - 22 - i * 30, sg = i % 2 ? 1 : -1; return K.p(`M${x} ${y} Q${x + sg * 30} ${y - 16} ${x + sg * 40} ${y - 2} Q${x + sg * 22} ${y + 8} ${x} ${y}`, c); }).join('');
-  const tableP = (x, yb, w = 260, c = EARTH) => K.r(x - w / 2, yb - 70, w, 14, c, {rx: 5}) + K.r(x - w / 2 + 14, yb - 56, 10, 56, c) + K.r(x + w / 2 - 24, yb - 56, 10, 56, c);
-  const dots = (x, y, cols, k, sp, c, r = 7, op = 1) => [...Array(k).keys()].map(i => K.c(x + (i % cols) * sp, y + Math.floor(i / cols) * sp, r, c, {op})).join('');
-  const arrowL = (x1, y1, x2, y2, c = INK, w = 3) => { const a = Math.atan2(y2 - y1, x2 - x1), h = 11; return K.l(x1, y1, x2 - Math.cos(a) * h * .8, y2 - Math.sin(a) * h * .8, c, w) + K.p(`M${x2} ${y2} L${x2 - h * Math.cos(a - .45)} ${y2 - h * Math.sin(a - .45)} L${x2 - h * Math.cos(a + .45)} ${y2 - h * Math.sin(a + .45)} Z`, c); };
-  const fundP = (x, yb, s = 1, c = MID) => bldg(x - 50 * s, yb, 100 * s, 150 * s, c) + coins(x, yb - 150 * s - 2, 4, GOLD);
-  const moon = (x, y, r = 18) => K.c(x, y, r, '#C9D1E3') + K.c(x + r * .45, y - r * .25, r * .85, '#fff');
-
-  // 2026-12-15 (Sid: "we have so many libraries installed ... have we used those?"): the engine's bundled libraries (LIB, inlined in
-  // every deck from js/vendor.js) as film helpers. morph: flubber shape-to-shape; curve/areaP: d3-shape smooth lines and areas;
-  // flow: a d3-sankey layout whose band widths ARE the values (fix may pin nodes, then the bands re-route); bandD: a band's path.
-  const LX = globalThis.LIB, MC = K._mc || (K._mc = new Map());
-  const morph = (a, b, u, fill, o = {}) => { if (u <= 0) return K.p(a, fill, o); if (u >= 1) return K.p(b, fill, o); const key = a + '|' + b; let f = MC.get(key);
-    if (!f) { f = LX.flubber.interpolate(a, b, {maxSegmentLength: 4}); MC.set(key, f); } return K.p(f(u), fill, o); };
-  const curve = pts => LX.shape.line().curve(LX.shape.curveMonotoneX)(pts);
-  const areaP = (pts, y0) => LX.shape.area().x(p => p[0]).y0(y0).y1(p => p[1]).curve(LX.shape.curveMonotoneX)(pts);
-  const flow = (nodes, links, ext, fix, nw = 14) => { const sk = LX.sankey.sankey().nodeId(d => d.id).nodeWidth(nw).nodePadding(20).nodeSort(null).linkSort(null).extent(ext);
-    const g = sk({nodes: nodes.map(d => Object.assign({}, d)), links: links.map(d => Object.assign({}, d))}); if (fix) { fix(g.nodes); sk.update(g); } return g; };
-  const bandD = l => LX.sankey.sankeyLinkHorizontal()(l);
-  const fband = (l, c, op = 1) => l.width < .3 ? '' : `<path d="${bandD(l)}" fill="none" stroke="${c}" stroke-width="${l.width.toFixed(2)}" opacity="${op}"/>`;
-  // a point along a band (its centre line, a cubic from source to target), offset across its width: for particles that ride it
-  const onBand = (l, u, off = 0) => { const x0 = l.source.x1, x1 = l.target.x0, xm = (x0 + x1) / 2, a = 1 - u;
-    return [a * a * a * x0 + 3 * a * a * u * xm + 3 * a * u * u * xm + u * u * u * x1, a * a * a * l.y0 + 3 * a * a * u * l.y0 + 3 * a * u * u * l.y1 + u * u * u * l.y1 + off]; };
-  const h = (key, svg) => { if (!HV[key]) throw new Error('no card for ' + key); return svg ? K.tip(svg, HV[key]) : ''; };
-  const hvx = (key, svg) => (HV[key] ? K.tip(svg, HV[key]) : svg);   // a label's own card when the film has one (autocards)
-  const foot = () => K.foot(C, 'Figures are illustrative.');
-
-  const C01 = v => { v = v <= 0 ? 0 : v >= 1 ? 1 : v; return v * v * (3 - 2 * v); };
-  // 2026-12-18: a tick that draws in with progress v (0..1); 25 Ch13 films called tickB before it existed
-  const tickB = (x, y, s = 12, v = 1, c = GREEN) => G(tick(x, y, s, c, Math.max(2, s / 4)), C01(v));
-  // a software seat: a small screen on a stand
-  const seat = (x, y, s = 1, c = MID) => K.r(x - 9 * s, y - 14 * s, 18 * s, 12 * s, c, {rx: 2}) + K.r(x - 2 * s, y - 2 * s, 4 * s, 4 * s, c) + K.r(x - 6 * s, y + 2 * s, 12 * s, 2.5 * s, c, {rx: 1});
-  // a firm: a small office block
-  const firm = (x, yb, s = 1, c = NAVY) => K.r(x - 11 * s, yb - 26 * s, 22 * s, 26 * s, c, {rx: 2}) + [0, 1].map(r => [0, 1].map(q => K.r(x - 7 * s + q * 9 * s, yb - 21 * s + r * 9 * s, 5 * s, 5 * s, SKY)).join('')).join('');
-  // a source marker: a small numbered footnote tag hanging from a point
-  const fnote = (x, y, k, c = SLATE) => K.l(x, y, x + 8, y - 8, c, 1.5) + K.c(x, y, 2.5, c) + K.t(x + 10, y - 9, String(k), 11, c, {a: 'start', w: 800}).replace('<text', '<text data-axis="1"');
-  // an open book (the data book): two pages with ruled lines
-  const ledgerP = (x, y, s = 1) => K.p(`M${x} ${y - 14 * s} Q${x - 14 * s} ${y - 20 * s} ${x - 28 * s} ${y - 14 * s} L${x - 28 * s} ${y + 14 * s} Q${x - 14 * s} ${y + 8 * s} ${x} ${y + 14 * s} Q${x + 14 * s} ${y + 8 * s} ${x + 28 * s} ${y + 14 * s} L${x + 28 * s} ${y - 14 * s} Q${x + 14 * s} ${y - 20 * s} ${x} ${y - 14 * s} Z`, '#fff', {stroke: NAVY, sw: 1.8}) +
-    [0, 1, 2].map(i => K.l(x - 22 * s, y - 6 * s + i * 7 * s, x - 6 * s, y - 6 * s + i * 7 * s, GREY, 1.2) + K.l(x + 6 * s, y - 6 * s + i * 7 * s, x + 22 * s, y - 6 * s + i * 7 * s, GREY, 1.2)).join('') + K.l(x, y - 14 * s, x, y + 14 * s, NAVY, 1.5);
-  // 2026-12-18 sub-scenes (Sid, on the c12dig6 storyline pilot: a crowded scene should be "the culmination of sub-scenes, and the
-  // sub-scenes explain the components that these culminations carry"). Each part of a scene is drawn once in its own frame, at stage
-  // size: width pw, height ph, (0, 0) at its top left, labels at about 20 px. subs([[t0, t1, x, y, w], ...]) holds one row per part:
-  // the part is born at t0 on the stage (centred, full size) while the voice explains it; from t1 it docks over 0.9 s into its slot
-  // in the scene's final picture (top left x, y; width w, so its scale is w / pw). While any part is on the stage the docked parts step
-  // out, so the eye has one subject; when it docks they return with it, and the final picture grows by one part. The movement means
-  // "this piece takes its place in the whole". SB.z(i): how far part i is on the stage (1 on stage, 0 docked); stage-only detail
-  // fades with it, G(svg, SB.z(i)). SB.p(i, pw, ph, svg): part i, placed. The wrapper carries data-sub1 (its t1), so the frame checks
-  // (customlint C4/C6, filmaudit J1/J2) also judge the last frame of every sub-scene, not only of the scene.
-  const SUBST = {x: 40, y: 58, w: 880, h: 356};
-  const subs = (rows, ST = SUBST) => {   // ST: the stage box, smaller when a strip stays docked under it
-    const E = v => v < .5 ? 2 * v * v : 1 - Math.pow(-2 * v + 2, 2) / 2;
-    const z = i => { const [t0, t1] = rows[i]; return t < t0 ? 0 : t < t1 ? 1 : 1 - E(C01((t - t1) / .9)); };
-    // 2026-12-18 (Sid: continuity "one level more" between scenes and sub-scenes and among sub-scenes). at(): where point (X, Y) of
-    // part i's frame (pw x ph) is on the stage at time tt. baton(): an object carried from where the last unit ended (a stage point
-    // with its scale) into part i, moving over the part's first 0.9 s; the part draws its own copy only once arrived(i) is 1.
-    const zAt = (i, tt) => { const [t0, t1] = rows[i]; return tt < t0 ? 0 : tt < t1 ? 1 : 1 - E(C01((tt - t1) / .9)); };
-    const at = (i, X, Y, tt = t, pw = 840, ph = 240) => { const [t0, t1, x, y, w] = rows[i], zi = zAt(i, tt), d = w / pw, fs = Math.min(1, ST.w / pw, ST.h / ph),
-      fx = ST.x + (ST.w - pw * fs) / 2, fy = ST.y + (ST.h - ph * fs) / 2, sc = L(d, fs, zi); return [L(x, fx, zi) + X * sc, L(y, fy, zi) + Y * sc, sc]; };
-    const arrived = i => t >= rows[i][0] + .85 ? 1 : 0;
-    const baton = (i, from, X, Y, draw, pw = 840, ph = 240) => { const t0 = rows[i][0], u = E(C01((t - t0 + .1) / .9)); if (t < t0 - .1 || t >= t0 + .85) return '';
-      const [tx, ty, ts] = at(i, X, Y, t, pw, ph); return '<g data-baton="' + i + '">' + draw(L(from[0], tx, u), L(from[1], ty, u), L(from[2] || 1, ts, u)) + '</g>'; };
-    // land(): the opposite move, a part's result carried from its frame point down to a stage point (the film's spine) as it docks
-    const land = (i, X, Y, to, draw, pw = 840, ph = 240) => { const t1 = rows[i][1], u = E(C01((t - t1) / .9)); if (t < t1 || t > t1 + .9) return '';
-      const [fx2, fy2, fs2] = at(i, X, Y, t1, pw, ph); return '<g data-baton="land' + i + '">' + draw(L(fx2, to[0], u), L(fy2, to[1], u), L(fs2, to[2] || 1, u)) + '</g>'; };
-    return {z, rows, at, baton, land, arrived,
-      p: (i, pw, ph, svg) => { const [t0, t1, x, y, w] = rows[i]; if (t < t0 - .01) return '';
-        const zi = z(i), d = w / pw, fs = Math.min(1, ST.w / pw, ST.h / ph), fx = ST.x + (ST.w - pw * fs) / 2, fy = ST.y + (ST.h - ph * fs) / 2;
-        const sc = L(d, fs, zi), tx = L(x, fx, zi), ty = L(y, fy, zi);
-        const other = Math.max(0, ...rows.map((q, j) => j !== i && t >= q[0] ? z(j) * C01((t - q[0]) / .4) : 0));
-        const op = zi > .999 ? C01((t - t0) / .4) : zi > .001 ? 1 : 1 - other;
-        return '<g data-sub1="' + t1.toFixed(2) + '">' + G(svg, op, `translate(${tx.toFixed(1)} ${ty.toFixed(1)}) scale(${sc.toFixed(4)})`) + '</g>'; } };
-  };
-  // subChain(cues, slots, end): the usual rows for parts told one after another. Part i is born at its cue (after the first, 0.5 s
-  // later, once the part before has docked) and docks from 0.4 s before the next part's cue; the last docks at `end` (the cue of the
-  // scene's closing sentence). 2026-12-18: docking 1.4 s early cut off the last clause of sentences that ran on to the next cue.
-  // 2026-12-18 the film's spine: the one object the whole story hangs on, on the stage in every scene (qa/linkvis.py looks for it)
-  const spine = svg => '<g data-spine="1">' + svg + '</g>';
-  // 2026-12-18 keepSpine(): the Tallyfin films' shared spine (section 12.1), 'what Tallyfin keeps': $29m of revenue a year, $0-26m
-  // compressed (x 60-230), a break, $26-29m magnified (x 250-850, 200 px per $1m), on the stage at y 348-418 under every scene. One
-  // spine across the films keeps their marks in the same places: revenue leaks carved red from the right end (credits x 750-850,
-  // drift 670-730), costs hanging under the bar at y 388-400 (cloud 810-850), hollow rings for leaks the case cannot size (on the bar
-  // at y 371: x 616, 592, 568, 544; under it at y 394: x 790, 770). Marks: {k: 'rev'|'cost'|'ring'|'ringc'|'tick'|'sensor'|'cap'|
-  // 'split'|'bracket'|'flag'|'gain', t (appears), x, w, ts/w2 (shrinks to w2 from ts), tc (ring closes green), ta (sensor alerts)}.
-  // lbl: [[x, y, text, phrase, after, anchor]] labels (said words only).
-  const keepSpine = (tShow, ttl, marks, lbl = []) => { if (t < tShow - .2) return ''; const u = C01((t - tShow + .2) / .6), R2 = v => C01((t - v) / .4);
-    let o = K.r(60, 360, 170, 22, GOLD, {op: .55}) + K.p('M 236 356 L 242 366 L 236 376 L 242 386', 'none', {stroke: SLATE, sw: 2}) + K.r(250, 360, 600, 22, GOLD, {op: .55});
-    o += lw(380, 350, 'what Tallyfin keeps', NAVY, 15, 'start', ttl[0], ttl[1]) + lw(535, 350, '$29m a year', NAVY, 15, 'start', ttl[2], ttl[3]);
-    marks.forEach(m => { if (t < m.t) return; const v = R2(m.t), sh = m.ts != null ? C01((t - m.ts) / 1.2) : 0, w = L(m.w || 0, m.w2 == null ? (m.w || 0) : m.w2, sh) * v;
-      if (m.k === 'rev') o += K.r(m.x - w, 360, w, 22, RED, {op: m.op || 1});
-      else if (m.k === 'cost') o += K.r(m.x - w, 388, w, 12, RED, {op: m.op || 1});
-      else if (m.k === 'gain') o += K.r(m.x - w, 360, w, 22, GREEN, {op: m.op || 1});   // 2026-12-19 (wm12dig): margin won back, green on the bar
-      else if (m.k === 'ring' || m.k === 'ringc') { const cl = m.tc != null ? C01((t - m.tc) / .8) : 0; o += K.c(m.x, m.k === 'ring' ? 371 : 394, (m.k === 'ring' ? 8 : 6) * v, cl > .5 ? GREEN : 'none', {stroke: cl > .5 ? GREEN : RED, sw: 2.5, dash: cl > .5 ? null : '3 2'}); }
-      else if (m.k === 'tick') o += K.c(m.x, 408, 4 * v, NAVY);
-      else if (m.k === 'sensor') { const al = m.ta != null ? C01((t - m.ta) / .4) : 0; o += K.p(`M ${m.x - 6} 414 Q ${m.x - 6} 404 ${m.x} 404 Q ${m.x + 6} 404 ${m.x + 6} 414 Z`, al > 0 ? GOLD : SLATE, {op: v}) + K.c(m.x, 416, 2, al > 0 ? GOLD : SLATE); }
-      else if (m.k === 'cap') { const lift = Math.max(0, ...(m.steps || []).map(([ts, lv]) => lv * C01((t - ts) / 1.2))); o += K.r(850, 362, (m.w || 60) * v, 18, 'none', {stroke: GOLD, sw: 2, dash: '5 4'}) + K.l(850 + (m.w || 60) * L(.35, 1, lift) * v, 354, 850 + (m.w || 60) * L(.35, 1, lift) * v, 388, lift > .9 ? GREEN : RED, 3); }
-      else if (m.k === 'split') o += K.l(m.x, 356, m.x, 386, '#fff', 3 * v);
-      else if (m.k === 'bracket') o += K.p(`M ${m.x} 404 L ${m.x} 410 L ${m.x + m.w} 410 L ${m.x + m.w} 404`, 'none', {stroke: m.c || NAVY, sw: 2, op: v});
-      else if (m.k === 'flag') o += K.l(m.x, 404, m.x, 418, INK, 1.5) + K.p(`M ${m.x} 404 L ${m.x + 10} 407 L ${m.x} 410 Z`, RED, {op: v}); });
-    lbl.forEach(([x, y, tx, ph, af, an]) => { o += lw(x, y, tx, NAVY, 14, an || 'middle', ph, af); });
-    return spine(G(o, u)); };
-  // 2026-12-19 pelSpine(): section 8.4's spine, 'what buyers pay Pellora': $42m of revenue a year at 16.67 px per $1m (x 60-760:
-  // enterprise 60-360, mid-market 360-627, small shops 627-760), and the premium the deal pays for, magnified at 100 px per $1m in a
-  // dashed gold zone (x 780-884: enterprise $720k 780-852, mid-market $320k 852-884). On the stage at y 348-418 under every scene.
-  // Marks: {k: 'prem' (gold fill of the premium, x0, w, ts/w2 shrinks), 'cut' (red block in the premium, x, w), 'tick', 'ring'|'ringc'
-  // (hollow: unproven; tc closes it green), 'flag', 'bracket' (x, w, c), 'pin' (a small diamond under the bar: a control in place), t appears}. lbl: [[x, y, text, phrase, after, anchor]].
-  const pelSpine = (tShow, ttl, marks, lbl = []) => { if (t < tShow - .2) return ''; const u = C01((t - tShow + .2) / .6), R2 = v => C01((t - v) / .4);
-    let o = K.r(60, 360, 300, 22, NAVY, {op: .75}) + K.r(362, 360, 265, 22, MID, {op: .75}) + K.r(629, 360, 131, 22, SLATE, {op: .6}) +
-      K.r(780, 360, 104, 22, 'none', {stroke: GOLD, sw: 2, dash: '5 4'}) + K.l(852, 357, 852, 385, GOLD, 1, {dash: '2 2'});
-    o += lw(300, 350, 'what buyers pay Pellora', NAVY, 15, 'start', ttl[0], ttl[1]) + lw(490, 350, '$42m a year', NAVY, 15, 'start', ttl[2], ttl[3]);
-    marks.forEach(m => { if (t < m.t) return; const v = R2(m.t), sh = m.ts != null ? C01((t - m.ts) / 1.2) : 0, w = L(m.w || 0, m.w2 == null ? (m.w || 0) : m.w2, sh) * v;
-      if (m.k === 'prem') o += K.r(m.x, 361, w, 20, GOLD, {op: m.op || 1});
-      else if (m.k === 'cut') o += K.r(m.x, 361, w, 20, RED, {op: m.op || 1});
-      else if (m.k === 'ring' || m.k === 'ringc') { const cl = m.tc != null ? C01((t - m.tc) / .8) : 0; o += K.c(m.x, m.k === 'ring' ? 371 : 394, (m.k === 'ring' ? 8 : 6) * v, cl > .5 ? GREEN : 'none', {stroke: cl > .5 ? GREEN : RED, sw: 2.5, dash: cl > .5 ? null : '3 2'}); }
-      else if (m.k === 'tick') o += K.c(m.x, 408, 4 * v, NAVY);
-      else if (m.k === 'bracket') o += K.p(`M ${m.x} 404 L ${m.x} 410 L ${m.x + m.w} 410 L ${m.x + m.w} 404`, 'none', {stroke: m.c || NAVY, sw: 2, op: v});
-      else if (m.k === 'flag') o += K.l(m.x, 404, m.x, 418, INK, 1.5) + K.p(`M ${m.x} 404 L ${m.x + 10} 407 L ${m.x} 410 Z`, RED, {op: v});
-      else if (m.k === 'pin') o += K.p(`M ${m.x} ${394 - 5 * v} l ${5 * v} ${5 * v} l ${-5 * v} ${5 * v} l ${-5 * v} ${-5 * v} Z`, m.c || GREEN); });
-    lbl.forEach(([x, y, tx, ph, af, an]) => { o += lw(x, y, tx, NAVY, 14, an || 'middle', ph, af); });
-    return spine(G(o, u)); };
-  const subChain = (cues, slots, end, ST) => subs(cues.map((c, i) => [i ? c + .5 : c, i < cues.length - 1 ? cues[i + 1] - .4 : end, ...slots[i]]), ST);
-  // a key (what passes once a deal completes)
-  const keyP = (x, y, s = 1, c = GOLD) => K.c(x - 10 * s, y, 7 * s, 'none', {stroke: c, sw: 3.5 * s}) + K.l(x - 3 * s, y, x + 15 * s, y, c, 3.5 * s) + K.l(x + 9 * s, y, x + 9 * s, y + 6 * s, c, 3 * s) + K.l(x + 14 * s, y, x + 14 * s, y + 5 * s, c, 3 * s);
-
-  const WT = (ph, a, d) => { const w = W(ph, a, 1e9); return w > 1e8 ? d : w; };
-  const EZ = v => v < .5 ? 2 * v * v : 1 - Math.pow(-2 * v + 2, 2) / 2;
-  const AP = (ph, a, d) => { const w = WT(ph, a, d); return S(w - .2, w + .3); };
-  const UE = (ph, a, d, dur = .8) => { const w = WT(ph, a, d); return EZ(S(w, w + dur)); };
-  const SEG = [NAVY, MID, GOLD, TEAL];
-  const CH = [[120, 240], [250, 370], [380, 500], [510, 630], [640, 760]];   // lead, MQL, SQL, opportunity, decision
-  const PY0 = 170, PY1 = 250;
-  // the pipe: five chambers with gates between them
-  // bucket=false leaves the bookings bucket off, for scenes whose narration never touches bookings (each shape must mean something)
-  const pipe = (op = 1, bucket = true) => G(CH.map(([x0, x1], k) => K.r(x0, PY0, x1 - x0, PY1 - PY0, '#EEF1F6', {stroke: SLATE, sw: 1.5, rx: 6})).join('') +
-    (bucket ? K.p('M 800 170 L 880 170 L 870 260 L 810 260 Z', '#fff', {stroke: NAVY, sw: 2}) : ''), op);
-  // deterministic flow of deals: n deals, each entering every 'gap' seconds from t0; f(k, age) -> {x, y, r, c, op} or null
-  const dealFlow = (t0, n, gap, f) => { let o = ''; if (t < t0) return o; for (let k = 0; k < n; k++) { const age = t - t0 - k * gap; if (age < 0) continue; const d = f(k, age); if (d) o += K.c(d.x, d.y, d.r || 6, d.c || NAVY, {op: d.op == null ? 1 : d.op}); } return o; };
-  const rnd = k => { const s = Math.sin(k * 12.9898) * 43758.5453; return s - Math.floor(s); };
-  // a deal's x along the pipe at a given speed (px/s), from x 110 to the bucket at 840
-  const px = (age, v) => Math.min(840, 110 + age * v);
-  // plan bar: dashed outline of the $24m plan, filled to 'sup' (0..1) of it
-  const planBar = (x, y, w, sup, lab = true) => K.r(x, y, w, 22, '#fff', {stroke: GOLD, sw: 2, dash: '6 4'}) + K.r(x, y, w * Math.max(0, Math.min(1, sup)), 22, GOLD);
-  const box = (x, y, w, hh) => `M ${x} ${y} h ${w} v ${hh} h ${-w} Z`;
-  const page = (x, y, w, hh, lines, c = INK) => K.r(x, y, w, hh, '#fff', {stroke: c, sw: 2, rx: 3}) + K.p([...Array(lines).keys()].map(k => `M ${x + Math.min(10, w * .2)} ${y + Math.min(16, hh * .3) + k * Math.min(12, hh * .22)} h ${Math.max(4, w - 2 * Math.min(10, w * .2) - (k % 3) * (w / 10))}`).join(' '), 'none', {stroke: '#C9CFDA', sw: 3});
-  // termL (2026-12-19, Sid's R-DEF2; 13:49 refinement: the meaning line must be as integrated as the term): one unit of two lines tied
-  // by a coloured flag bar down their left edge, both in the colour of the shape they name: the term bold 14, its plain meaning 12 in a
-  // deeper shade of the same colour; a matching dot sits on the shape ('to' = [x, y]).
-  const shade = c => c === GOLD ? '#8A6410' : c === MID ? '#2E4A86' : c === '#6B7488' ? '#4F5766' : c;
-  const meanL = (x, y, str, c, z, a, ph, after, wt = 500) => { const w0 = W(ph || str, after, 1e9), el = K.t(x, y, str, z, c, {a, w: wt});
-    return w0 > 1e8 ? el : G(el.replace('<text', '<text data-said="' + (ph || str).replace(/"/g, '') + '"'), S(w0 - .1, w0 + .4)); };
-  const flag = (x, y, wd, a, c) => { const bx = a === 'end' ? x + 8 : a === 'middle' ? x - wd / 2 - 9 : x - 9; return K.r(bx, y - 15, 3.5, 38, c, {rx: 1.5}); };
-  const termL = (x, y, term, meaning, c, a, phT, phM, after, to) => { const w0 = W(phT, after, 1e9), op = w0 > 1e8 ? 1 : S(w0 - .1, w0 + .4), wd = Math.max(term.length * 14, meaning.length * 12) * .55;
-    return G(flag(x, y, wd, a, c) + (to ? K.c(to[0], to[1], 5, c, {stroke: '#fff', sw: 1.5}) : ''), op) + lw(x, y, term, shade(c), 14, a, phT, after) + meanL(x, y + 18, meaning, shade(c), 12, a, phM, after); };
-  // opL (2026-12-19, Sid 13:49 R-MATH5): the operation is also NAMED, beside the visual that performs it: the operation's name in small
-  // capitals and its written expression under it, tied by the same flag bar. The only place operator characters may appear (qa/opglyph.py).
-  const opL = (x, y, name, expr, a, phN, phE, after, c = NAVY) => { const w0 = W(phN, after, 1e9), op = w0 > 1e8 ? 1 : S(w0 - .1, w0 + .4), wd = Math.max(name.length * 10, expr.length * 15) * .58;
-    return G(flag(x, y, wd, a, '#9A6F12'), op) + meanL(x, y, name.toUpperCase(), '#9A6F12', 10, a, phN, after, 700) + lw(x, y + 19, expr, c, 15, a, phE, after); };
-  const T = {a0: Q('a0', B(0) + 0.3), a1: Q('a1', B(0) + 9.8), a2: Q('a2', B(0) + 17.5), b0: Q('b0', B(1) + 0.3), b1: Q('b1', B(1) + 8.5), b2: Q('b2', B(1) + 19.2), c0: Q('c0', B(2) + 0.3), c1: Q('c1', B(2) + 8.5), c2: Q('c2', B(2) + 15.3)};
-
-  let s = K.r(0, 0, 960, 440, '#FBFAF7');
-  const RD = '#B8402E', DG = '#9A6F12', GRN = '#2F7D4E', GR = '#C9CFDA';
-  const caseP = (x, y, c) => K.r(x - 14, y - 26, 28, 26, '#fff', {stroke: c || NAVY, sw: 2, rx: 3}) + K.l(x - 10, y - 17, x + 10, y - 17, '#C3CDE6', 3) + K.l(x - 10, y - 9, x + 10, y - 9, '#C3CDE6', 3);
-  const pin = (x, y, c) => K.p(`M ${x} ${y} q -12 -14 -12 -22 a 12 12 0 1 1 24 0 q 0 8 -12 22 Z`, '#fff', {stroke: c, sw: 2}) + K.c(x, y - 22, 4, c);
-
-  if (on(0)) {
-    s += head('Freeze the lens');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    const a0 = T.a0, a1 = T.a1, a2 = T.a2;
-    const fz = UE('freeze the segments', a0, a0 + 1, 1.2), cl = UE('keeping the lens commercial', a0, a0 + 1, 1.4);
-    o += G([0, 1, 2, 3].map(k => K.r(90 + k * 46, 110, 36, 90, fz > .5 ? '#DCE8F5' : '#fff', {stroke: NAVY, sw: 2})).join('') + lockP(236, 220, .8, NAVY, 1 - fz) + lw(160, 98, 'unit of analysis', NAVY, 10, 'middle', 'define the unit of analysis', a0) + G(lw(276, 214, 'segments frozen', NAVY, 10, 'start', 'freeze the segments', a0), fz), AP("Before any of Kelvane's", a0, a0 + 1));
-    o += G(coins(400, 200, 4) + lensP(420, 150) + lw(470, 150, 'commercial lens', DG, 10, 'start', 'keeping the lens commercial', a0), cl);
-    const TL = [['product family', 'caseP'], ['customer segment', 'people'], ['channel', 'truck'], ['geography', 'pin']];
-    const HT = [4, 6, 3, 5];
-    o += TL.map(([n, ic], k) => { const x = 160 + k * 190, at = UE(n, a1, a1 + 1, .8);
-      const icon = ic === 'caseP' ? caseP(x, 300, NAVY) : ic === 'pin' ? pin(x, 304, NAVY) : K.icon(ic, x, 290, 24, NAVY);
-      return G(icon + lw(x, 252, n, NAVY, 10, 'middle', n, a1) + coins(x + 40, 310, Math.round(HT[k] * at)), Math.max(at, AP('Look at resilience', a1, a1 + 1) * .3)); }).join('');
-    o += G(lw(480, 236, 'where the dollars sit', DG, 10, 'middle', 'where the dollars sit', a1), AP('Look at resilience', a1, a1 + 1) * (1 - AP('For Kelvane, that means', a2, a2 + 1)));
-    const KV = [['case families', 'its case families'], ['Northfield vs other grocers', 'Northfield against other grocers'], ['direct vs dealer', 'direct against dealer sales'], ['each region', 'each region it ships to']];
-    o += KV.map(([n, ph], k) => G(lw(160 + k * 190, 346, n, MID, 10, 'middle', ph, a2), UE(ph, a2, a2 + 1, .8))).join('');
-    s += h('freeze', o);
-  }
-
-  if (on(1)) {
-    s += head('One sentence per view');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    const b0 = T.b0, b1 = T.b1, b2 = T.b2;
-    o += G(lw(480, 100, 'one sentence: scope and time window', NAVY, 11, 'middle', 'one sentence that fixes scope and time window', b0) + K.l(110, 230, 850, 230, GR, 2), AP('For each region', b0, b0 + 1));
-    const TK = [['on-time-in-full', 'on-time-in-full'], ['margin after delivery', 'margin after delivery costs'], ['multideck cases', 'for multideck cases'], ['Northfield', 'sold to Northfield'], ['North America', 'in North America'], ['last 12 months', 'over the last twelve months']];
-    o += TK.map(([n, ph], k) => { const x = 140 + k * 136, u = UE(ph, b1, b1 + 1, .9); let ic;
-      if (k === 0) ic = gaugeP(x, 214, 22, .82, TEAL); else if (k === 1) ic = coin(x, 200, 14, GOLD); else if (k === 2) ic = caseP(x, 214, NAVY); else if (k === 3) ic = K.icon('store', x, 200, 26, MID); else if (k === 4) ic = pin(x, 216, NAVY); else ic = calP(x, 196, .8, -1, RED);
-      return G(ic + K.c(x, 230, 6, NAVY) + lw(x, 262, n, NAVY, 10, 'middle', ph, b1), Math.max(u, 0)); }).join('');
-    const nc = UE('cannot be compared', b2, b2 + 1, 1);
-    o += G([0, 1, 2, 3, 4, 5].map(k => K.c(140 + k * 136, 330, 6, k % 2 ? RD : SLATE) + (k ? K.l(146 + (k - 1) * 136, 330, 134 + k * 136, 330, GR, 2) : '')).join('') + lw(140, 360, 'another view, another sentence', SLATE, 10, 'start', 'Two views written with different sentences', b2) + G(cross(480, 296, 16, RD, 4) + lw(510, 300, 'cannot be compared', RD, 10, 'start', 'cannot be compared', b2), nc), AP('Two views written', b2, b2 + 1));
-    o += G(tick(80, 270, 9, GREEN, 3) + lw(96, 296, 'sentence first', GRN, 10, 'start', 'so the sentence comes first', b2), UE('so the sentence comes first', b2, b2 + 1, 1));
-    s += h('sent', o);
-  }
-
-  if (on(2)) {
-    s += head('Request once, analyse many times');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    const c0 = T.c0, c1 = T.c1, c2 = T.c2;
-    const ro = UE('request once', c0, c0 + 1, .8), am = UE('analyse many times', c0, c0 + 1, 1);
-    const FX = [...Array(8).keys()].map(k => [320 + (k % 4) * 48, 136 + Math.floor(k / 4) * 60]);
-    o += G(envelope(110 + 120 * C01(ro * 1.2), 160, 56, 36, '#fff', ro) + lw(230, 210, 'one request', NAVY, 10, 'middle', 'request once', c0) + FX.map(([x, y], k) => G(docP(x, y, .7, NAVY), C01(ro * 8 - k * .8 - 1))).join('') + lw(408, 262, 'minimum viable data pack', NAVY, 10, 'middle', 'minimum viable data pack', c0), AP('With the sentences written', c0, c0 + 1));
-    const lp = FX[Math.floor(am * 23) % 8];
-    o += G(lensP(lp[0] + 22, lp[1] + 10) + lw(620, 168, 'analysed many times', DG, 10, 'start', 'analyse many times', c0), am);
-    const th = UE('artifacts that tie supply mechanics to revenue and margin', c1, c1 + 1, 2.4);
-    o += G(K.icon('truck', 120, 360, 30, NAVY) + lw(120, 396, 'supply mechanics', NAVY, 10, 'middle', 'supply mechanics', c1) + K.p(`M 146 356 Q 300 ${330 - 40 * th} ${146 + 400 * th} 356`, 'none', {stroke: DG, sw: 2.5, dash: '6 4'}) + G(coins(560, 372, 3) + lw(560, 396, 'revenue and margin', DG, 10, 'middle', 'revenue and margin', c1), C01(th * 2 - 1)), AP('What you want', c1, c1 + 1));
-    const lg = UE('A shipping log alone shows trucks', c2, c2 + 1, 1.4), jn = UE('joined to orders and invoices', c2, c2 + 1, 1.2), dl = UE('the dollars that arrived late', c2, c2 + 1, 1.2);
-    o += G(page(680, 300, 44, 56, 4, SLATE) + lw(702, 380, 'shipping log', SLATE, 10, 'middle', 'A shipping log', c2) + G(page(736, 300 - 20 * (1 - jn), 44, 56, 4, NAVY) + page(792, 300 - 20 * (1 - jn), 44, 56, 4, NAVY) + lw(790, 290, 'orders, invoices', NAVY, 10, 'middle', 'joined to orders and invoices', c2), jn) + G(coin(850, 260, 12, RED) + lw(850, 238, 'dollars late', RD, 10, 'middle', 'the dollars that arrived late', c2), dl), Math.max(lg, AP('A shipping log', c2, c2 + 1)));
-    s += h('pack', o);
-  }
-  s += foot();
-  return s;
-
-
-  } finally { CK.peppy(null); }
-}});CONCEPTS['n10datapk']=Object.assign({"W": 960, "H": 440, "dur": 133.43, "beats": [{"t": 0.5, "name": "money folders", "cap": "Folders one to four: service, stock, suppliers, cost."}, {"t": 79.08, "name": "operations folders", "cap": "Folders five to eight: flow, quality, lanes, systems."}], "cues": {"a0": 0.62, "a1": 17.37, "a2": 41.31, "a3": 57.64, "b0": 79.2, "b1": 96.38, "b2": 105.47, "b3": 116.61, "b4": 125.77}, "words": {"w": "Folder|one|holds|the|service|record|of|those|orders|on-time|orders|and|fill|rate|which|is|the|share|of|ordered|units|shipped||backorders|and|perfect|orders|which|are|orders|right|on|every|count||and|the|fines|and|returns|and|complaints|tied|to|delivery|Folder|two|is|inventory|and|planning|stock|on|hand|by|item|and|site|safety|stock|which|is|spare|stock|held|against|surprises||and|days|of|cover|which|is|how|many|days|stock|lasts|at|current|sales|Then|reorder|points|which|are|the|stock|levels|that|trigger|a|new|order||shortages|expedite|spend|which|is|paying|extra|to|rush|orders||and|forecast|accuracy|Folder|three|is|the|supply|base|approved|suppliers|in|tier|one|which|is|the|direct|suppliers||and|critical|tier|two|which|is|the|suppliers|to|the|suppliers||their|second|sources|and|locations|and|minimum|orders|and|contract|terms|Folder|four|follows|materials|and|freight|bills|of|materials|which|are|the|lists|of|parts|in|each|product||and|routings|which|are|the|steps|each|part|goes|through|Then|commodity|exposure|the|freight|mix|and|surcharges|and|contracts|with|the|forwarder|which|is|the|agent|that|books|international|freight||along|with|hedging|and|scrap|Folder|five|is|capacity|and|flow|demonstrated|against|rated|capacity|equipment|effectiveness|which|is|how|much|of|planned|time|makes|good|parts||and|changeovers|which|is|switching|a|line|from|one|product|to|another||and|bottlenecks|and|subcontracting|Folder|six|is|compliance|and|quality|certifications|and|inspections|corrective|actions|and|supplier|defects|and|recalls|Folder|seven|is|logistics|lane|transit|times|and|carrier|performance|port|reliance|and|border|steps|and|warehouse-partner|service|levels|and|parcel|audits|Folder|eight|covers|the|planning|cycle|and|system|links|continuity|and|recovery|plans|and|the|cyber|posture|of|connected|plants|Eight|folders|come|from|one|request|and|everything|later|in|the|section|is|computed|from|them", "t": [0.62, 0.97, 1.27, 1.62, 1.74, 2.12, 2.44, 2.54, 2.82, 3.84, 4.37, 4.84, 5.02, 5.24, 5.92, 6.09, 6.24, 6.42, 6.72, 6.87, 7.19, 7.67, 8.14, 8.29, 8.99, 9.12, 9.54, 10.44, 10.59, 10.74, 11.19, 11.39, 11.62, 11.94, 12.64, 12.79, 12.89, 13.04, 13.57, 13.69, 14.32, 14.44, 15.09, 15.44, 15.54, 17.37, 17.8, 18.17, 18.35, 19.02, 19.15, 20.15, 20.4, 20.6, 20.87, 21.1, 21.42, 21.57, 22.2, 22.62, 23.25, 23.42, 23.57, 23.92, 24.3, 24.52, 24.8, 25.87, 26.05, 26.17, 26.42, 26.57, 27.15, 27.32, 27.45, 27.67, 27.9, 28.2, 28.57, 29.02, 29.12, 29.4, 30.6, 30.82, 31.2, 31.87, 32.02, 32.12, 32.25, 32.62, 33.05, 33.22, 33.42, 33.7, 33.9, 34.2, 34.35, 35.2, 35.8, 36.57, 36.72, 36.87, 37.25, 37.65, 37.8, 38.07, 38.52, 38.65, 38.85, 39.42, 41.31, 41.76, 42.23, 42.36, 42.46, 42.88, 43.76, 44.21, 44.76, 45.03, 45.38, 45.98, 46.21, 46.36, 46.46, 46.86, 47.78, 47.98, 48.18, 48.63, 48.98, 49.61, 49.83, 49.98, 50.08, 50.76, 50.83, 50.93, 51.96, 52.08, 52.31, 52.68, 53.16, 53.26, 54.33, 54.48, 54.86, 55.28, 55.41, 55.88, 57.64, 58.01, 58.31, 58.71, 59.39, 59.54, 60.41, 60.71, 60.79, 61.56, 61.71, 61.81, 61.91, 62.19, 62.29, 62.56, 62.76, 63.04, 63.89, 64.06, 64.19, 64.89, 65.06, 65.16, 65.29, 65.74, 66.01, 66.29, 66.56, 67.56, 67.79, 68.29, 69.09, 69.24, 69.56, 69.89, 70.04, 71.09, 71.21, 71.71, 71.84, 71.96, 72.74, 72.94, 73.04, 73.19, 73.64, 73.81, 74.09, 74.79, 75.36, 75.54, 75.84, 76.01, 76.51, 76.66, 79.2, 79.57, 80.05, 80.2, 80.95, 81.12, 82.02, 82.75, 83.17, 83.52, 84.57, 85.02, 86.05, 86.22, 86.4, 86.62, 86.85, 86.97, 87.3, 87.67, 87.95, 88.17, 88.95, 89.12, 89.25, 90.27, 90.45, 90.6, 90.9, 91.07, 91.42, 91.62, 91.85, 92.3, 92.45, 93.07, 93.27, 93.4, 94.1, 94.22, 96.38, 96.75, 97.1, 97.25, 97.95, 98.08, 99.08, 99.97, 100.08, 101.12, 101.58, 102.2, 102.33, 102.8, 103.45, 103.58, 105.47, 105.87, 106.34, 106.49, 107.74, 108.02, 108.42, 108.89, 109.04, 109.44, 110.37, 110.64, 111.24, 111.37, 111.67, 112.39, 112.54, 113.39, 113.77, 114.27, 114.39, 114.82, 116.61, 117.01, 117.34, 117.66, 117.76, 118.16, 118.66, 118.84, 119.16, 119.96, 120.71, 120.84, 121.31, 122.16, 122.26, 122.39, 122.74, 123.41, 123.56, 124.06, 125.77, 126.07, 126.64, 126.89, 127.09, 127.32, 128.27, 128.42, 128.89, 129.09, 129.27, 129.39, 129.97, 130.12, 130.64, 130.79]}, "mime": "audio/webm", "audio": "caecae6fd876", "thumb": {"beat": 0}},{draw:function (t, C) {
-  CK.peppy(t);
-  try {
-  const HV = {"money": "The first four folders hold what ties operations to money. Service: on-time orders, fill rate, backorders, perfect orders, and the fines, returns and complaints that delivery causes. Inventory and planning: stock by item and site, safety stock and days of cover, reorder points, shortages, expedite spend and forecast accuracy. The supply base: approved suppliers, their second sources and locations, minimum orders and contract terms. Materials and freight: bills of materials and routings, commodities, freight mix and surcharges, forwarder contracts, hedging and scrap.", "ops": "The second row holds how the operation actually runs. Capacity and flow: demonstrated against rated capacity, equipment effectiveness, changeovers, bottlenecks and subcontracting. Compliance and quality: certifications, inspections, corrective actions, supplier defects and recalls. Logistics: lane transit times, carriers, ports, border steps, the warehouse partner's service levels and parcel audits. Systems: the planning cycle, system links, continuity and recovery plans, and the cyber posture of connected plants. One request envelope is wired to all eight folders, because every later number is computed from them."};
-
-  const K = CK, n = C.beats.length, B = k => K.beat(C, k), Q = (nm, d) => K.cue(C, nm, d), S = (a, b) => K.S(t, a, b), L = K.lerp;
-  const NAVY = '#0E1D45', GOLD = '#B8892B', GOLDL = '#F4E3B5', RED = '#A33A2B', REDL = '#F6DCD7', GREEN = '#2E6B4A', GREENL = '#DCEFE3', TEAL = '#2F6F73', TEALL = '#D9EEEE',
-        SLATE = '#4A5674', GREY = '#9AA3B5', LIGHT = '#EEF2F8', MID = '#2F4B8A', SKY = '#DCE6F5', EARTH = '#B9A27A', INK = '#3D4A66';
-  const on = k => t >= B(k) - .02 && (k === n - 1 || t < B(k + 1));
-  const G = (s, op, tr) => (op != null && op <= .001) ? '' : K.g(s, tr || '', op == null ? 1 : Math.min(1, op));
-  // 2026-12-15 (deep audit, F1, engine level): every label fades in when the voice names it (K.named: the F1 check's own rule),
-  // so nothing is on screen before it is said, whatever the scene's own timing. A label never named stays as drawn and the
-  // check reports it (F1u): say it, or draw an axis mark with axl().
-  const lab = (x, y, s, c = NAVY, z = 13, a = 'middle', w = 700) => { const o = K.nameop(C, s, t); return o <= .001 ? '' : K.t(x, y, s, z, c, {a, w, op: o < 1 ? +o.toFixed(3) : null}); };
-  const num = (x, y, s, c = NAVY, z = 16, a = 'middle') => { const o = K.nameop(C, s, t); return o <= .001 ? '' : K.t(x, y, s, z, c, {a, w: 800, op: o < 1 ? +o.toFixed(3) : null}); };
-  const head = s => K.t(30, 38, s, 15, SLATE, {w: 800});
-  // 2026-12-15 (deep audit, F1): W(phrase, after) is the time the voice starts the phrase (first time at or after `after`);
-  // lw(...) is a label that fades in exactly when its words are spoken (ph: the spoken words, if they differ from the label);
-  // axl(...) is an axis tick or scale mark, the only text that may stand unspoken (data-axis, exempt in qa/filmaudit.py)
-  const W = (ph, after = 0, d) => K.word(C, ph, after, d);
-  const lw = (x, y, s, c = NAVY, z = 13, a = 'middle', ph = null, after = 0) => { const w0 = W(ph || s, after, 1e9); return w0 > 1e8 ? lab(x, y, s, c, z, a) : G(K.t(x, y, s, z, c, {a, w: 700}).replace('<text', '<text data-said="' + (ph || s).replace(/"/g, '') + '"'), S(w0 - .1, w0 + .4)); };
-  const axl = (x, y, s, c = SLATE, z = 11, a = 'middle') => K.t(x, y, s, z, c, {a, w: 700}).replace('<text', '<text data-axis="1"');
-  const divider = (x, y0 = 90, y1 = 410) => K.l(x, y0, x, y1, '#E1E6EF', 2).replace('<line', '<line data-panel="1"');
-  const ground = (x1, x2, y, c = EARTH) => K.r(x1, y, x2 - x1, 10, c, {rx: 2});
-  function bldg(x, yb, w, h, c = NAVY, win = SKY) { let s = K.r(x, yb - h, w, h, c, {rx: 3}); const cols = Math.max(1, Math.round((w - 14) / 20)), rows = Math.max(1, Math.floor((h - 16) / 24)), cw = (w - 16) / cols;
-    for (let r = 0; r < rows; r++) for (let q = 0; q < cols; q++) s += K.r(x + 8 + q * cw + 2, yb - h + 10 + r * 24, cw - 5, 12, win, {rx: 1.5});
-    return s; }
-  function house(x, yb, s = 1, c = NAVY, win = SKY) { return K.p(`M${x - 44 * s} ${yb - 52 * s} L${x} ${yb - 90 * s} L${x + 44 * s} ${yb - 52 * s} Z`, c) + K.r(x - 36 * s, yb - 54 * s, 72 * s, 54 * s, c) +
-    K.r(x - 9 * s, yb - 28 * s, 18 * s, 28 * s, win) + K.r(x + 14 * s, yb - 44 * s, 14 * s, 12 * s, win) + K.r(x - 28 * s, yb - 44 * s, 14 * s, 12 * s, win); }
-  function coin(x, y, r = 10, c = GOLD) { const u = r / 10; return K.c(x, y, r, c, {stroke: '#fff', sw: 1.6}) + K.p(`M${x + 3.6 * u} ${y - 3.6 * u} Q${x} ${y - 6.2 * u} ${x - 3.4 * u} ${y - 3.2 * u} Q${x - 4.6 * u} ${y - .4 * u} ${x} ${y} Q${x + 4.6 * u} ${y + .6 * u} ${x + 3.4 * u} ${y + 3.4 * u} Q${x} ${y + 6.4 * u} ${x - 3.8 * u} ${y + 3.6 * u} M${x} ${y - 7 * u} L${x} ${y + 7 * u}`, 'none', {stroke: '#fff', sw: 1.7 * u}); }
-  function coins(x, yb, k, c = GOLD) { let s = ''; for (let i = 0; i < k; i++) s += K.r(x - 14, yb - 7 - i * 7, 28, 7, c, {rx: 3, stroke: '#fff', sw: 1}); return s; }
-  function person(x, yb, c = SLATE, s = 1) { return K.c(x, yb - 64 * s, 12 * s, c) + K.p(`M${x - 19 * s} ${yb} L${x - 19 * s} ${yb - 30 * s} Q${x - 19 * s} ${yb - 48 * s} ${x} ${yb - 48 * s} Q${x + 19 * s} ${yb - 48 * s} ${x + 19 * s} ${yb - 30 * s} L${x + 19 * s} ${yb} Z`, c); }
-  function flyc(t0, t1, x0, y0, x1, y1, lift = 50, r = 10) { const u = S(t0, t1); if (u <= 0 || u >= 1) return ''; return coin(L(x0, x1, u), L(y0, y1, u) - Math.sin(u * Math.PI) * lift, r); }
-  const arrived = (t0, step, k) => { let c = 0; for (let i = 0; i < k; i++) if (t >= t0 + i * step + 1) c++; return c; };
-  function stick(x, ytop, len, c, w = 14) { return K.r(x - w / 2, ytop, w, len, c, {rx: w / 2}) + K.c(x, ytop + w / 2, w / 2 - 3, '#fff', {op: .35}); }
-  function band(x, y, w) { return K.r(x - w / 2, y - 9, w, 18, GOLD, {rx: 4}) + K.r(x - w / 2, y - 9, w, 5, '#fff', {op: .25, rx: 3}); }
-  function envelope(x, y, w, h, c = '#fff', open = 0) { return K.r(x - w / 2, y - h / 2, w, h, c, {rx: 4, stroke: INK, sw: 2}) + K.p(`M${x - w / 2} ${y - h / 2} L${x} ${y - h / 2 + h * .55 * (1 - 2 * open)} L${x + w / 2} ${y - h / 2}`, 'none', {stroke: INK, sw: 2}); }
-  function shield(x, y, s = 1, c = GREEN) { return K.p(`M${x} ${y - 22 * s} L${x + 18 * s} ${y - 14 * s} L${x + 16 * s} ${y + 6 * s} Q${x + 10 * s} ${y + 20 * s} ${x} ${y + 26 * s} Q${x - 10 * s} ${y + 20 * s} ${x - 16 * s} ${y + 6 * s} L${x - 18 * s} ${y - 14 * s} Z`, c) + K.p(`M${x - 7 * s} ${y + 1 * s} L${x - 1 * s} ${y + 8 * s} L${x + 9 * s} ${y - 6 * s}`, 'none', {stroke: '#fff', sw: 3 * s}); }
-  function cross(x, y, s = 10, c = RED, w = 4) { return K.l(x - s, y - s, x + s, y + s, c, w) + K.l(x - s, y + s, x + s, y - s, c, w); }
-  function tick(x, y, s = 10, c = GREEN, w = 4) { return K.p(`M${x - s} ${y} L${x - s * .3} ${y + s * .7} L${x + s} ${y - s * .7}`, 'none', {stroke: c, sw: w}); }
-  const bar = (x, yb, w, h, c, o = {}) => K.r(x, yb - h, w, h, c, Object.assign({rx: 3}, o));
-  const bankP = (x, yb, s = 1, c = NAVY) => K.p(`M${x - 46 * s} ${yb - 70 * s} L${x} ${yb - 100 * s} L${x + 46 * s} ${yb - 70 * s} Z`, c) + K.r(x - 42 * s, yb - 70 * s, 84 * s, 8 * s, c) +
-    [0, 1, 2, 3].map(i => K.r(x - 34 * s + i * 21 * s, yb - 60 * s, 10 * s, 50 * s, c)).join('') + K.r(x - 46 * s, yb - 10 * s, 92 * s, 10 * s, c);
-  const bondP = (x, y, s = 1, c = GOLD, bg = '#FBF3DD') => K.r(x - 34 * s, y - 24 * s, 68 * s, 48 * s, bg, {rx: 4, stroke: c, sw: 2.5}) + K.c(x + 16 * s, y + 6 * s, 9 * s, c) + K.r(x - 24 * s, y - 12 * s, 30 * s, 4 * s, c) + K.r(x - 24 * s, y - 2 * s, 22 * s, 4 * s, c);
-  const clockP = (x, y, r, a) => K.c(x, y, r, '#fff', {stroke: INK, sw: 3}) + K.l(x, y, x + r * .55 * Math.sin(a / 12), y - r * .55 * Math.cos(a / 12), INK, 4) + K.l(x, y, x + r * .8 * Math.sin(a), y - r * .8 * Math.cos(a), INK, 2.5) + K.c(x, y, 3, INK);
-  const lensP = (x, y) => K.c(x, y, 20, 'rgba(255,255,255,.4)', {stroke: INK, sw: 4}) + K.l(x + 14, y + 14, x + 32, y + 32, INK, 6);
-  const gaugeP = (gx, gy, R, u, c = GOLD) => { const ang = Math.PI * (1 - Math.max(0, Math.min(1, u))); return K.p(`M${gx - R} ${gy} A ${R} ${R} 0 0 1 ${gx + R} ${gy}`, 'none', {stroke: '#DCE1EB', sw: 14}) +
-    K.p(`M${gx - R} ${gy} A ${R} ${R} 0 0 1 ${gx + R * Math.cos(ang)} ${gy - R * Math.sin(ang)}`, 'none', {stroke: c, sw: 14}) + K.l(gx, gy, gx + (R - 18) * Math.cos(ang), gy - (R - 18) * Math.sin(ang), INK, 4) + K.c(gx, gy, 7, INK); };
-  const sun = (x, y, r = 18) => K.c(x, y, r, '#F2B33D') + [0, 1, 2, 3, 4, 5, 6, 7].map(i => K.l(x + (r + 5) * Math.cos(i * Math.PI / 4), y + (r + 5) * Math.sin(i * Math.PI / 4), x + (r + 13) * Math.cos(i * Math.PI / 4), y + (r + 13) * Math.sin(i * Math.PI / 4), '#F2B33D', 3)).join('');
-  const docP = (x, y, s = 1, c = INK, fill = '#fff', nl = 4) => K.p(`M${x - 24 * s} ${y - 32 * s} L${x + 12 * s} ${y - 32 * s} L${x + 24 * s} ${y - 20 * s} L${x + 24 * s} ${y + 32 * s} L${x - 24 * s} ${y + 32 * s} Z`, fill, {stroke: c, sw: 2}) +
-    [...Array(nl).keys()].map(i => K.r(x - 16 * s, y - 16 * s + i * 11 * s, (i % 2 ? 22 : 30) * s, 3.5 * s, c, {op: .45, rx: 1})).join('');
-  const calP = (x, y, s = 1, mark = -1, mc = RED) => { let o = K.r(x - 40 * s, y - 36 * s, 80 * s, 72 * s, '#fff', {rx: 5, stroke: INK, sw: 2}) + K.r(x - 40 * s, y - 36 * s, 80 * s, 16 * s, RED, {rx: 4});
-    for (let i = 0; i < 15; i++) { const cx = x - 28 * s + (i % 5) * 14 * s, cy = y - 8 * s + Math.floor(i / 5) * 14 * s; o += K.r(cx - 4 * s, cy - 4 * s, 8 * s, 8 * s, i === mark ? mc : '#D5DBE7', {rx: 1.5});
-      if (i === mark) o += K.c(cx, cy, 9 * s, 'none', {stroke: mc, sw: 2.5}); } return o; };
-  const gearP = (x, y, r, a = 0, c = SLATE, teeth = 9) => { let d = ''; for (let i = 0; i < teeth * 2; i++) { const an = a + i * Math.PI / teeth, rr = i % 2 ? r : r * 1.22; d += (i ? 'L' : 'M') + (x + rr * Math.cos(an)) + ' ' + (y + rr * Math.sin(an)) + ' ' + 'L' + (x + rr * Math.cos(an + Math.PI / teeth * .9)) + ' ' + (y + rr * Math.sin(an + Math.PI / teeth * .9)) + ' '; }
-    return K.p(d + 'Z', c) + K.c(x, y, r * .35, '#fff'); };
-  const lockP = (x, y, s = 1, c = INK, open = 0) => K.p(`M${x - 12 * s} ${y - 6 * s} L${x - 12 * s} ${y - 18 * s - 8 * open * s} Q${x - 12 * s} ${y - 32 * s - 8 * open * s} ${x} ${y - 32 * s - 8 * open * s} Q${x + 12 * s} ${y - 32 * s - 8 * open * s} ${x + 12 * s} ${y - 18 * s - 8 * open * s} L${x + 12 * s} ${y - 14 * s - 8 * open * s}`, 'none', {stroke: c, sw: 5 * s}) + K.r(x - 18 * s, y - 8 * s, 36 * s, 30 * s, c, {rx: 4}) + K.c(x, y + 5 * s, 4 * s, '#fff');
-  const flagP = (x, yb, c = RED, h = 54, wave = 0) => K.l(x, yb, x, yb - h, INK, 3) + K.p(`M${x} ${yb - h} Q${x + 14} ${yb - h - 6 + wave} ${x + 30} ${yb - h + 2} L${x + 30} ${yb - h + 22} Q${x + 14} ${yb - h + 14 + wave} ${x} ${yb - h + 20} Z`, c);
-  const scaleP = (x, y, tilt = 0, c = INK, arm = 90) => { const dx = arm * Math.cos(tilt), dy = arm * Math.sin(tilt); return K.p(`M${x - 22} ${y + 110} L${x} ${y} L${x + 22} ${y + 110} Z`, c) + K.l(x - dx, y - dy, x + dx, y + dy, c, 5) +
-    [[-1, 1], [1, 1]].map(([sg]) => { const px = x + sg * dx, py = y + sg * dy; return K.l(px, py, px - 22, py + 34, c, 1.5) + K.l(px, py, px + 22, py + 34, c, 1.5) + K.p(`M${px - 30} ${py + 34} Q${px} ${py + 52} ${px + 30} ${py + 34} Z`, c); }).join('') + K.c(x, y, 6, c); };
-  const panAt = (x, y, tilt, sg, arm = 90) => [x + sg * arm * Math.cos(tilt), y + sg * arm * Math.sin(tilt) + 34];
-  const sieveP = (x, y, w = 160, c = SLATE) => K.p(`M${x - w / 2} ${y} Q${x} ${y + w * .45} ${x + w / 2} ${y} Z`, 'none', {stroke: c, sw: 4}) + [...Array(7).keys()].map(i => K.c(x - w * .3 + i * w * .1, y + w * .12 + Math.sin(i / 6 * Math.PI) * w * .1, 3.5, c)).join('') + K.l(x + w / 2, y, x + w / 2 + 50, y - 16, c, 6);
-  const gateP = (x, yb, w = 120, open = 0, c = INK, bc = RED) => { const a = -open * 1.25; return K.r(x - w / 2 - 6, yb - 80, 12, 80, c, {rx: 2}) + K.r(x + w / 2 - 6, yb - 80, 12, 80, c, {rx: 2}) +
-    K.g(K.r(0, -6, w, 12, bc, {rx: 4}) + [1, 3, 5].map(i => K.r(i * w / 7, -6, w / 7, 12, '#fff', {op: .8})).join(''), `translate(${x - w / 2} ${yb - 56}) rotate(${a * 57.3})`); };
-  const umbP = (x, y, r = 50, c = TEAL) => K.p(`M${x - r} ${y} Q${x - r} ${y - r} ${x} ${y - r} Q${x + r} ${y - r} ${x + r} ${y} Q${x + r * .66} ${y - 10} ${x + r / 3} ${y} Q${x} ${y - 10} ${x - r / 3} ${y} Q${x - r * .66} ${y - 10} ${x - r} ${y} Z`, c) + K.p(`M${x} ${y} L${x} ${y + r * .9} Q${x} ${y + r * 1.1} ${x - r * .2} ${y + r * 1.05}`, 'none', {stroke: INK, sw: 3});
-  const talk = (x, y, s = 1, c = TEAL, flip = 0) => K.p(`M${x - 30 * s} ${y - 18 * s} Q${x - 30 * s} ${y - 30 * s} ${x - 18 * s} ${y - 30 * s} L${x + 18 * s} ${y - 30 * s} Q${x + 30 * s} ${y - 30 * s} ${x + 30 * s} ${y - 18 * s} L${x + 30 * s} ${y + 2 * s} Q${x + 30 * s} ${y + 14 * s} ${x + 18 * s} ${y + 14 * s} L${x + (flip ? 14 : -6) * s} ${y + 14 * s} L${x + (flip ? 4 : -16) * s} ${y + 26 * s} L${x + (flip ? 2 : -14) * s} ${y + 14 * s} L${x - 18 * s} ${y + 14 * s} Q${x - 30 * s} ${y + 14 * s} ${x - 30 * s} ${y + 2 * s} Z`, c) +
-    [0, 1].map(i => K.p(`M${x - 18 * s} ${y - 14 * s + i * 13 * s} q ${6 * s} -5 ${12 * s} 0 t ${12 * s} 0 t ${12 * s} 0`, 'none', {stroke: '#fff', sw: 2.4 * s})).join('');
-  const cloudP = (x, y, s = 1, c = '#8D97AD') => K.c(x - 26 * s, y, 20 * s, c) + K.c(x, y - 12 * s, 26 * s, c) + K.c(x + 28 * s, y, 20 * s, c) + K.r(x - 46 * s, y, 94 * s, 20 * s, c, {rx: 10 * s});
-  const rain = (x, y, w, k, tt, c = '#7B8DB5') => [...Array(k).keys()].map(i => { const ph = (tt * 1.6 + i * .37) % 1; return K.l(x - w / 2 + (i + .5) * w / k, y + ph * 60, x - w / 2 + (i + .5) * w / k - 4, y + ph * 60 + 10, c, 2, {op: 1 - ph}); }).join('');
-  const plantP = (x, yb, h, c = GREEN) => K.l(x, yb, x, yb - h, c, 5) + [...Array(Math.max(0, Math.floor(h / 30))).keys()].map(i => { const y = yb - 22 - i * 30, sg = i % 2 ? 1 : -1; return K.p(`M${x} ${y} Q${x + sg * 30} ${y - 16} ${x + sg * 40} ${y - 2} Q${x + sg * 22} ${y + 8} ${x} ${y}`, c); }).join('');
-  const tableP = (x, yb, w = 260, c = EARTH) => K.r(x - w / 2, yb - 70, w, 14, c, {rx: 5}) + K.r(x - w / 2 + 14, yb - 56, 10, 56, c) + K.r(x + w / 2 - 24, yb - 56, 10, 56, c);
-  const dots = (x, y, cols, k, sp, c, r = 7, op = 1) => [...Array(k).keys()].map(i => K.c(x + (i % cols) * sp, y + Math.floor(i / cols) * sp, r, c, {op})).join('');
-  const arrowL = (x1, y1, x2, y2, c = INK, w = 3) => { const a = Math.atan2(y2 - y1, x2 - x1), h = 11; return K.l(x1, y1, x2 - Math.cos(a) * h * .8, y2 - Math.sin(a) * h * .8, c, w) + K.p(`M${x2} ${y2} L${x2 - h * Math.cos(a - .45)} ${y2 - h * Math.sin(a - .45)} L${x2 - h * Math.cos(a + .45)} ${y2 - h * Math.sin(a + .45)} Z`, c); };
-  const fundP = (x, yb, s = 1, c = MID) => bldg(x - 50 * s, yb, 100 * s, 150 * s, c) + coins(x, yb - 150 * s - 2, 4, GOLD);
-  const moon = (x, y, r = 18) => K.c(x, y, r, '#C9D1E3') + K.c(x + r * .45, y - r * .25, r * .85, '#fff');
-
-  // 2026-12-15 (Sid: "we have so many libraries installed ... have we used those?"): the engine's bundled libraries (LIB, inlined in
-  // every deck from js/vendor.js) as film helpers. morph: flubber shape-to-shape; curve/areaP: d3-shape smooth lines and areas;
-  // flow: a d3-sankey layout whose band widths ARE the values (fix may pin nodes, then the bands re-route); bandD: a band's path.
-  const LX = globalThis.LIB, MC = K._mc || (K._mc = new Map());
-  const morph = (a, b, u, fill, o = {}) => { if (u <= 0) return K.p(a, fill, o); if (u >= 1) return K.p(b, fill, o); const key = a + '|' + b; let f = MC.get(key);
-    if (!f) { f = LX.flubber.interpolate(a, b, {maxSegmentLength: 4}); MC.set(key, f); } return K.p(f(u), fill, o); };
-  const curve = pts => LX.shape.line().curve(LX.shape.curveMonotoneX)(pts);
-  const areaP = (pts, y0) => LX.shape.area().x(p => p[0]).y0(y0).y1(p => p[1]).curve(LX.shape.curveMonotoneX)(pts);
-  const flow = (nodes, links, ext, fix, nw = 14) => { const sk = LX.sankey.sankey().nodeId(d => d.id).nodeWidth(nw).nodePadding(20).nodeSort(null).linkSort(null).extent(ext);
-    const g = sk({nodes: nodes.map(d => Object.assign({}, d)), links: links.map(d => Object.assign({}, d))}); if (fix) { fix(g.nodes); sk.update(g); } return g; };
-  const bandD = l => LX.sankey.sankeyLinkHorizontal()(l);
-  const fband = (l, c, op = 1) => l.width < .3 ? '' : `<path d="${bandD(l)}" fill="none" stroke="${c}" stroke-width="${l.width.toFixed(2)}" opacity="${op}"/>`;
-  // a point along a band (its centre line, a cubic from source to target), offset across its width: for particles that ride it
-  const onBand = (l, u, off = 0) => { const x0 = l.source.x1, x1 = l.target.x0, xm = (x0 + x1) / 2, a = 1 - u;
-    return [a * a * a * x0 + 3 * a * a * u * xm + 3 * a * u * u * xm + u * u * u * x1, a * a * a * l.y0 + 3 * a * a * u * l.y0 + 3 * a * u * u * l.y1 + u * u * u * l.y1 + off]; };
-  const h = (key, svg) => { if (!HV[key]) throw new Error('no card for ' + key); return svg ? K.tip(svg, HV[key]) : ''; };
-  const hvx = (key, svg) => (HV[key] ? K.tip(svg, HV[key]) : svg);   // a label's own card when the film has one (autocards)
-  const foot = () => K.foot(C, 'Figures are illustrative.');
-
-  const C01 = v => { v = v <= 0 ? 0 : v >= 1 ? 1 : v; return v * v * (3 - 2 * v); };
-  // 2026-12-18: a tick that draws in with progress v (0..1); 25 Ch13 films called tickB before it existed
-  const tickB = (x, y, s = 12, v = 1, c = GREEN) => G(tick(x, y, s, c, Math.max(2, s / 4)), C01(v));
-  // a software seat: a small screen on a stand
-  const seat = (x, y, s = 1, c = MID) => K.r(x - 9 * s, y - 14 * s, 18 * s, 12 * s, c, {rx: 2}) + K.r(x - 2 * s, y - 2 * s, 4 * s, 4 * s, c) + K.r(x - 6 * s, y + 2 * s, 12 * s, 2.5 * s, c, {rx: 1});
-  // a firm: a small office block
-  const firm = (x, yb, s = 1, c = NAVY) => K.r(x - 11 * s, yb - 26 * s, 22 * s, 26 * s, c, {rx: 2}) + [0, 1].map(r => [0, 1].map(q => K.r(x - 7 * s + q * 9 * s, yb - 21 * s + r * 9 * s, 5 * s, 5 * s, SKY)).join('')).join('');
-  // a source marker: a small numbered footnote tag hanging from a point
-  const fnote = (x, y, k, c = SLATE) => K.l(x, y, x + 8, y - 8, c, 1.5) + K.c(x, y, 2.5, c) + K.t(x + 10, y - 9, String(k), 11, c, {a: 'start', w: 800}).replace('<text', '<text data-axis="1"');
-  // an open book (the data book): two pages with ruled lines
-  const ledgerP = (x, y, s = 1) => K.p(`M${x} ${y - 14 * s} Q${x - 14 * s} ${y - 20 * s} ${x - 28 * s} ${y - 14 * s} L${x - 28 * s} ${y + 14 * s} Q${x - 14 * s} ${y + 8 * s} ${x} ${y + 14 * s} Q${x + 14 * s} ${y + 8 * s} ${x + 28 * s} ${y + 14 * s} L${x + 28 * s} ${y - 14 * s} Q${x + 14 * s} ${y - 20 * s} ${x} ${y - 14 * s} Z`, '#fff', {stroke: NAVY, sw: 1.8}) +
-    [0, 1, 2].map(i => K.l(x - 22 * s, y - 6 * s + i * 7 * s, x - 6 * s, y - 6 * s + i * 7 * s, GREY, 1.2) + K.l(x + 6 * s, y - 6 * s + i * 7 * s, x + 22 * s, y - 6 * s + i * 7 * s, GREY, 1.2)).join('') + K.l(x, y - 14 * s, x, y + 14 * s, NAVY, 1.5);
-  // 2026-12-18 sub-scenes (Sid, on the c12dig6 storyline pilot: a crowded scene should be "the culmination of sub-scenes, and the
-  // sub-scenes explain the components that these culminations carry"). Each part of a scene is drawn once in its own frame, at stage
-  // size: width pw, height ph, (0, 0) at its top left, labels at about 20 px. subs([[t0, t1, x, y, w], ...]) holds one row per part:
-  // the part is born at t0 on the stage (centred, full size) while the voice explains it; from t1 it docks over 0.9 s into its slot
-  // in the scene's final picture (top left x, y; width w, so its scale is w / pw). While any part is on the stage the docked parts step
-  // out, so the eye has one subject; when it docks they return with it, and the final picture grows by one part. The movement means
-  // "this piece takes its place in the whole". SB.z(i): how far part i is on the stage (1 on stage, 0 docked); stage-only detail
-  // fades with it, G(svg, SB.z(i)). SB.p(i, pw, ph, svg): part i, placed. The wrapper carries data-sub1 (its t1), so the frame checks
-  // (customlint C4/C6, filmaudit J1/J2) also judge the last frame of every sub-scene, not only of the scene.
-  const SUBST = {x: 40, y: 58, w: 880, h: 356};
-  const subs = (rows, ST = SUBST) => {   // ST: the stage box, smaller when a strip stays docked under it
-    const E = v => v < .5 ? 2 * v * v : 1 - Math.pow(-2 * v + 2, 2) / 2;
-    const z = i => { const [t0, t1] = rows[i]; return t < t0 ? 0 : t < t1 ? 1 : 1 - E(C01((t - t1) / .9)); };
-    // 2026-12-18 (Sid: continuity "one level more" between scenes and sub-scenes and among sub-scenes). at(): where point (X, Y) of
-    // part i's frame (pw x ph) is on the stage at time tt. baton(): an object carried from where the last unit ended (a stage point
-    // with its scale) into part i, moving over the part's first 0.9 s; the part draws its own copy only once arrived(i) is 1.
-    const zAt = (i, tt) => { const [t0, t1] = rows[i]; return tt < t0 ? 0 : tt < t1 ? 1 : 1 - E(C01((tt - t1) / .9)); };
-    const at = (i, X, Y, tt = t, pw = 840, ph = 240) => { const [t0, t1, x, y, w] = rows[i], zi = zAt(i, tt), d = w / pw, fs = Math.min(1, ST.w / pw, ST.h / ph),
-      fx = ST.x + (ST.w - pw * fs) / 2, fy = ST.y + (ST.h - ph * fs) / 2, sc = L(d, fs, zi); return [L(x, fx, zi) + X * sc, L(y, fy, zi) + Y * sc, sc]; };
-    const arrived = i => t >= rows[i][0] + .85 ? 1 : 0;
-    const baton = (i, from, X, Y, draw, pw = 840, ph = 240) => { const t0 = rows[i][0], u = E(C01((t - t0 + .1) / .9)); if (t < t0 - .1 || t >= t0 + .85) return '';
-      const [tx, ty, ts] = at(i, X, Y, t, pw, ph); return '<g data-baton="' + i + '">' + draw(L(from[0], tx, u), L(from[1], ty, u), L(from[2] || 1, ts, u)) + '</g>'; };
-    // land(): the opposite move, a part's result carried from its frame point down to a stage point (the film's spine) as it docks
-    const land = (i, X, Y, to, draw, pw = 840, ph = 240) => { const t1 = rows[i][1], u = E(C01((t - t1) / .9)); if (t < t1 || t > t1 + .9) return '';
-      const [fx2, fy2, fs2] = at(i, X, Y, t1, pw, ph); return '<g data-baton="land' + i + '">' + draw(L(fx2, to[0], u), L(fy2, to[1], u), L(fs2, to[2] || 1, u)) + '</g>'; };
-    return {z, rows, at, baton, land, arrived,
-      p: (i, pw, ph, svg) => { const [t0, t1, x, y, w] = rows[i]; if (t < t0 - .01) return '';
-        const zi = z(i), d = w / pw, fs = Math.min(1, ST.w / pw, ST.h / ph), fx = ST.x + (ST.w - pw * fs) / 2, fy = ST.y + (ST.h - ph * fs) / 2;
-        const sc = L(d, fs, zi), tx = L(x, fx, zi), ty = L(y, fy, zi);
-        const other = Math.max(0, ...rows.map((q, j) => j !== i && t >= q[0] ? z(j) * C01((t - q[0]) / .4) : 0));
-        const op = zi > .999 ? C01((t - t0) / .4) : zi > .001 ? 1 : 1 - other;
-        return '<g data-sub1="' + t1.toFixed(2) + '">' + G(svg, op, `translate(${tx.toFixed(1)} ${ty.toFixed(1)}) scale(${sc.toFixed(4)})`) + '</g>'; } };
-  };
-  // subChain(cues, slots, end): the usual rows for parts told one after another. Part i is born at its cue (after the first, 0.5 s
-  // later, once the part before has docked) and docks from 0.4 s before the next part's cue; the last docks at `end` (the cue of the
-  // scene's closing sentence). 2026-12-18: docking 1.4 s early cut off the last clause of sentences that ran on to the next cue.
-  // 2026-12-18 the film's spine: the one object the whole story hangs on, on the stage in every scene (qa/linkvis.py looks for it)
-  const spine = svg => '<g data-spine="1">' + svg + '</g>';
-  // 2026-12-18 keepSpine(): the Tallyfin films' shared spine (section 12.1), 'what Tallyfin keeps': $29m of revenue a year, $0-26m
-  // compressed (x 60-230), a break, $26-29m magnified (x 250-850, 200 px per $1m), on the stage at y 348-418 under every scene. One
-  // spine across the films keeps their marks in the same places: revenue leaks carved red from the right end (credits x 750-850,
-  // drift 670-730), costs hanging under the bar at y 388-400 (cloud 810-850), hollow rings for leaks the case cannot size (on the bar
-  // at y 371: x 616, 592, 568, 544; under it at y 394: x 790, 770). Marks: {k: 'rev'|'cost'|'ring'|'ringc'|'tick'|'sensor'|'cap'|
-  // 'split'|'bracket'|'flag'|'gain', t (appears), x, w, ts/w2 (shrinks to w2 from ts), tc (ring closes green), ta (sensor alerts)}.
-  // lbl: [[x, y, text, phrase, after, anchor]] labels (said words only).
-  const keepSpine = (tShow, ttl, marks, lbl = []) => { if (t < tShow - .2) return ''; const u = C01((t - tShow + .2) / .6), R2 = v => C01((t - v) / .4);
-    let o = K.r(60, 360, 170, 22, GOLD, {op: .55}) + K.p('M 236 356 L 242 366 L 236 376 L 242 386', 'none', {stroke: SLATE, sw: 2}) + K.r(250, 360, 600, 22, GOLD, {op: .55});
-    o += lw(380, 350, 'what Tallyfin keeps', NAVY, 15, 'start', ttl[0], ttl[1]) + lw(535, 350, '$29m a year', NAVY, 15, 'start', ttl[2], ttl[3]);
-    marks.forEach(m => { if (t < m.t) return; const v = R2(m.t), sh = m.ts != null ? C01((t - m.ts) / 1.2) : 0, w = L(m.w || 0, m.w2 == null ? (m.w || 0) : m.w2, sh) * v;
-      if (m.k === 'rev') o += K.r(m.x - w, 360, w, 22, RED, {op: m.op || 1});
-      else if (m.k === 'cost') o += K.r(m.x - w, 388, w, 12, RED, {op: m.op || 1});
-      else if (m.k === 'gain') o += K.r(m.x - w, 360, w, 22, GREEN, {op: m.op || 1});   // 2026-12-19 (wm12dig): margin won back, green on the bar
-      else if (m.k === 'ring' || m.k === 'ringc') { const cl = m.tc != null ? C01((t - m.tc) / .8) : 0; o += K.c(m.x, m.k === 'ring' ? 371 : 394, (m.k === 'ring' ? 8 : 6) * v, cl > .5 ? GREEN : 'none', {stroke: cl > .5 ? GREEN : RED, sw: 2.5, dash: cl > .5 ? null : '3 2'}); }
-      else if (m.k === 'tick') o += K.c(m.x, 408, 4 * v, NAVY);
-      else if (m.k === 'sensor') { const al = m.ta != null ? C01((t - m.ta) / .4) : 0; o += K.p(`M ${m.x - 6} 414 Q ${m.x - 6} 404 ${m.x} 404 Q ${m.x + 6} 404 ${m.x + 6} 414 Z`, al > 0 ? GOLD : SLATE, {op: v}) + K.c(m.x, 416, 2, al > 0 ? GOLD : SLATE); }
-      else if (m.k === 'cap') { const lift = Math.max(0, ...(m.steps || []).map(([ts, lv]) => lv * C01((t - ts) / 1.2))); o += K.r(850, 362, (m.w || 60) * v, 18, 'none', {stroke: GOLD, sw: 2, dash: '5 4'}) + K.l(850 + (m.w || 60) * L(.35, 1, lift) * v, 354, 850 + (m.w || 60) * L(.35, 1, lift) * v, 388, lift > .9 ? GREEN : RED, 3); }
-      else if (m.k === 'split') o += K.l(m.x, 356, m.x, 386, '#fff', 3 * v);
-      else if (m.k === 'bracket') o += K.p(`M ${m.x} 404 L ${m.x} 410 L ${m.x + m.w} 410 L ${m.x + m.w} 404`, 'none', {stroke: m.c || NAVY, sw: 2, op: v});
-      else if (m.k === 'flag') o += K.l(m.x, 404, m.x, 418, INK, 1.5) + K.p(`M ${m.x} 404 L ${m.x + 10} 407 L ${m.x} 410 Z`, RED, {op: v}); });
-    lbl.forEach(([x, y, tx, ph, af, an]) => { o += lw(x, y, tx, NAVY, 14, an || 'middle', ph, af); });
-    return spine(G(o, u)); };
-  // 2026-12-19 pelSpine(): section 8.4's spine, 'what buyers pay Pellora': $42m of revenue a year at 16.67 px per $1m (x 60-760:
-  // enterprise 60-360, mid-market 360-627, small shops 627-760), and the premium the deal pays for, magnified at 100 px per $1m in a
-  // dashed gold zone (x 780-884: enterprise $720k 780-852, mid-market $320k 852-884). On the stage at y 348-418 under every scene.
-  // Marks: {k: 'prem' (gold fill of the premium, x0, w, ts/w2 shrinks), 'cut' (red block in the premium, x, w), 'tick', 'ring'|'ringc'
-  // (hollow: unproven; tc closes it green), 'flag', 'bracket' (x, w, c), 'pin' (a small diamond under the bar: a control in place), t appears}. lbl: [[x, y, text, phrase, after, anchor]].
-  const pelSpine = (tShow, ttl, marks, lbl = []) => { if (t < tShow - .2) return ''; const u = C01((t - tShow + .2) / .6), R2 = v => C01((t - v) / .4);
-    let o = K.r(60, 360, 300, 22, NAVY, {op: .75}) + K.r(362, 360, 265, 22, MID, {op: .75}) + K.r(629, 360, 131, 22, SLATE, {op: .6}) +
-      K.r(780, 360, 104, 22, 'none', {stroke: GOLD, sw: 2, dash: '5 4'}) + K.l(852, 357, 852, 385, GOLD, 1, {dash: '2 2'});
-    o += lw(300, 350, 'what buyers pay Pellora', NAVY, 15, 'start', ttl[0], ttl[1]) + lw(490, 350, '$42m a year', NAVY, 15, 'start', ttl[2], ttl[3]);
-    marks.forEach(m => { if (t < m.t) return; const v = R2(m.t), sh = m.ts != null ? C01((t - m.ts) / 1.2) : 0, w = L(m.w || 0, m.w2 == null ? (m.w || 0) : m.w2, sh) * v;
-      if (m.k === 'prem') o += K.r(m.x, 361, w, 20, GOLD, {op: m.op || 1});
-      else if (m.k === 'cut') o += K.r(m.x, 361, w, 20, RED, {op: m.op || 1});
-      else if (m.k === 'ring' || m.k === 'ringc') { const cl = m.tc != null ? C01((t - m.tc) / .8) : 0; o += K.c(m.x, m.k === 'ring' ? 371 : 394, (m.k === 'ring' ? 8 : 6) * v, cl > .5 ? GREEN : 'none', {stroke: cl > .5 ? GREEN : RED, sw: 2.5, dash: cl > .5 ? null : '3 2'}); }
-      else if (m.k === 'tick') o += K.c(m.x, 408, 4 * v, NAVY);
-      else if (m.k === 'bracket') o += K.p(`M ${m.x} 404 L ${m.x} 410 L ${m.x + m.w} 410 L ${m.x + m.w} 404`, 'none', {stroke: m.c || NAVY, sw: 2, op: v});
-      else if (m.k === 'flag') o += K.l(m.x, 404, m.x, 418, INK, 1.5) + K.p(`M ${m.x} 404 L ${m.x + 10} 407 L ${m.x} 410 Z`, RED, {op: v});
-      else if (m.k === 'pin') o += K.p(`M ${m.x} ${394 - 5 * v} l ${5 * v} ${5 * v} l ${-5 * v} ${5 * v} l ${-5 * v} ${-5 * v} Z`, m.c || GREEN); });
-    lbl.forEach(([x, y, tx, ph, af, an]) => { o += lw(x, y, tx, NAVY, 14, an || 'middle', ph, af); });
-    return spine(G(o, u)); };
-  const subChain = (cues, slots, end, ST) => subs(cues.map((c, i) => [i ? c + .5 : c, i < cues.length - 1 ? cues[i + 1] - .4 : end, ...slots[i]]), ST);
-  // a key (what passes once a deal completes)
-  const keyP = (x, y, s = 1, c = GOLD) => K.c(x - 10 * s, y, 7 * s, 'none', {stroke: c, sw: 3.5 * s}) + K.l(x - 3 * s, y, x + 15 * s, y, c, 3.5 * s) + K.l(x + 9 * s, y, x + 9 * s, y + 6 * s, c, 3 * s) + K.l(x + 14 * s, y, x + 14 * s, y + 5 * s, c, 3 * s);
-
-  const WT = (ph, a, d) => { const w = W(ph, a, 1e9); return w > 1e8 ? d : w; };
-  const EZ = v => v < .5 ? 2 * v * v : 1 - Math.pow(-2 * v + 2, 2) / 2;
-  const AP = (ph, a, d) => { const w = WT(ph, a, d); return S(w - .2, w + .3); };
-  const UE = (ph, a, d, dur = .8) => { const w = WT(ph, a, d); return EZ(S(w, w + dur)); };
-  const SEG = [NAVY, MID, GOLD, TEAL];
-  const CH = [[120, 240], [250, 370], [380, 500], [510, 630], [640, 760]];   // lead, MQL, SQL, opportunity, decision
-  const PY0 = 170, PY1 = 250;
-  // the pipe: five chambers with gates between them
-  // bucket=false leaves the bookings bucket off, for scenes whose narration never touches bookings (each shape must mean something)
-  const pipe = (op = 1, bucket = true) => G(CH.map(([x0, x1], k) => K.r(x0, PY0, x1 - x0, PY1 - PY0, '#EEF1F6', {stroke: SLATE, sw: 1.5, rx: 6})).join('') +
-    (bucket ? K.p('M 800 170 L 880 170 L 870 260 L 810 260 Z', '#fff', {stroke: NAVY, sw: 2}) : ''), op);
-  // deterministic flow of deals: n deals, each entering every 'gap' seconds from t0; f(k, age) -> {x, y, r, c, op} or null
-  const dealFlow = (t0, n, gap, f) => { let o = ''; if (t < t0) return o; for (let k = 0; k < n; k++) { const age = t - t0 - k * gap; if (age < 0) continue; const d = f(k, age); if (d) o += K.c(d.x, d.y, d.r || 6, d.c || NAVY, {op: d.op == null ? 1 : d.op}); } return o; };
-  const rnd = k => { const s = Math.sin(k * 12.9898) * 43758.5453; return s - Math.floor(s); };
-  // a deal's x along the pipe at a given speed (px/s), from x 110 to the bucket at 840
-  const px = (age, v) => Math.min(840, 110 + age * v);
-  // plan bar: dashed outline of the $24m plan, filled to 'sup' (0..1) of it
-  const planBar = (x, y, w, sup, lab = true) => K.r(x, y, w, 22, '#fff', {stroke: GOLD, sw: 2, dash: '6 4'}) + K.r(x, y, w * Math.max(0, Math.min(1, sup)), 22, GOLD);
-  const box = (x, y, w, hh) => `M ${x} ${y} h ${w} v ${hh} h ${-w} Z`;
-  const page = (x, y, w, hh, lines, c = INK) => K.r(x, y, w, hh, '#fff', {stroke: c, sw: 2, rx: 3}) + K.p([...Array(lines).keys()].map(k => `M ${x + Math.min(10, w * .2)} ${y + Math.min(16, hh * .3) + k * Math.min(12, hh * .22)} h ${Math.max(4, w - 2 * Math.min(10, w * .2) - (k % 3) * (w / 10))}`).join(' '), 'none', {stroke: '#C9CFDA', sw: 3});
-  // termL (2026-12-19, Sid's R-DEF2; 13:49 refinement: the meaning line must be as integrated as the term): one unit of two lines tied
-  // by a coloured flag bar down their left edge, both in the colour of the shape they name: the term bold 14, its plain meaning 12 in a
-  // deeper shade of the same colour; a matching dot sits on the shape ('to' = [x, y]).
-  const shade = c => c === GOLD ? '#8A6410' : c === MID ? '#2E4A86' : c === '#6B7488' ? '#4F5766' : c;
-  const meanL = (x, y, str, c, z, a, ph, after, wt = 500) => { const w0 = W(ph || str, after, 1e9), el = K.t(x, y, str, z, c, {a, w: wt});
-    return w0 > 1e8 ? el : G(el.replace('<text', '<text data-said="' + (ph || str).replace(/"/g, '') + '"'), S(w0 - .1, w0 + .4)); };
-  const flag = (x, y, wd, a, c) => { const bx = a === 'end' ? x + 8 : a === 'middle' ? x - wd / 2 - 9 : x - 9; return K.r(bx, y - 15, 3.5, 38, c, {rx: 1.5}); };
-  const termL = (x, y, term, meaning, c, a, phT, phM, after, to) => { const w0 = W(phT, after, 1e9), op = w0 > 1e8 ? 1 : S(w0 - .1, w0 + .4), wd = Math.max(term.length * 14, meaning.length * 12) * .55;
-    return G(flag(x, y, wd, a, c) + (to ? K.c(to[0], to[1], 5, c, {stroke: '#fff', sw: 1.5}) : ''), op) + lw(x, y, term, shade(c), 14, a, phT, after) + meanL(x, y + 18, meaning, shade(c), 12, a, phM, after); };
-  // opL (2026-12-19, Sid 13:49 R-MATH5): the operation is also NAMED, beside the visual that performs it: the operation's name in small
-  // capitals and its written expression under it, tied by the same flag bar. The only place operator characters may appear (qa/opglyph.py).
-  const opL = (x, y, name, expr, a, phN, phE, after, c = NAVY) => { const w0 = W(phN, after, 1e9), op = w0 > 1e8 ? 1 : S(w0 - .1, w0 + .4), wd = Math.max(name.length * 10, expr.length * 15) * .58;
-    return G(flag(x, y, wd, a, '#9A6F12'), op) + meanL(x, y, name.toUpperCase(), '#9A6F12', 10, a, phN, after, 700) + lw(x, y + 19, expr, c, 15, a, phE, after); };
-  const T = {a0: Q('a0', B(0) + 0.3), a1: Q('a1', B(0) + 21.1), a2: Q('a2', B(0) + 51.7), a3: Q('a3', B(0) + 70.3), b0: Q('b0', B(1) + 0.3), b1: Q('b1', B(1) + 18.9), b2: Q('b2', B(1) + 27.0), b3: Q('b3', B(1) + 37.8), b4: Q('b4', B(1) + 47.7)};
-
-  const DEF = (svg, term, phrase, ph, dur) => {
-    const u = UE(phrase, ph, ph + 1, dur || 1.2), tre = new RegExp('(^|[^A-Za-z0-9])' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z0-9])', 'i'), re = /<text([^>]*)>([^<]*)<\/text>/g; let m;
-    const boxes = [], hits = [];
-    while ((m = re.exec(svg))) {
-      const at = m[1], gx = (k) => { const q = new RegExp('\\b' + k + '="([-0-9.]+)"').exec(at); return q ? +q[1] : NaN; };
-      const x = gx('x'), y = gx('y'); if (isNaN(x) || isNaN(y)) continue;
-      const an = (/text-anchor="(\w+)"/.exec(at) || [0, 'start'])[1], fz = gx('font-size') || 10, w = m[2].length * fz * .58;
-      const x0 = an === 'middle' ? x - w / 2 : an === 'end' ? x - w : x, b = {x0, x1: x0 + w, y0: y - fz, y1: y + 2, fz};
-      boxes.push(b); if (tre.test(m[2].replace(/&amp;/g, '&'))) hits.push(b);
-    }
-    if (!hits.length) return '';
-    if (DEF._t !== t) { DEF._t = t; DEF._dots = []; DEF._labs = []; }
-    const b = hits[0], key = b.x0 + ',' + b.y0;
-    if (DEF._labs.includes(key)) return '';   // 2026-12-21: one dot per label, even when two definitions land on it (no dot clutter)
-    DEF._labs.push(key);
-    const cy = b.y1 - b.fz * .55, cands = [[b.x0 - 8, cy], [b.x1 + 8, cy], [b.x0 + 4, b.y0 - 6], [b.x1 - 4, b.y0 - 6]];
-    const clear = ([cx, yy]) => boxes.every(o => o === b || cx + 5 < o.x0 || cx - 5 > o.x1 || yy + 5 < o.y0 || yy - 5 > o.y1) && DEF._dots.every(([dx, dy]) => Math.abs(dx - cx) > 7 || Math.abs(dy - yy) > 7);
-    const [cx, yy] = cands.find(clear) || cands.find(([cx2, yy2]) => DEF._dots.every(([dx, dy]) => Math.abs(dx - cx2) > 7 || Math.abs(dy - yy2) > 7)) || cands[0];
-    DEF._dots.push([cx, yy]);
-    return G(K.c(cx, yy, 3.2, GOLD), u);
-  };
-
-  let s = K.r(0, 0, 960, 440, '#FBFAF7');
-  const RD = '#B8402E', DG = '#9A6F12', GRN = '#2F7D4E', GR = '#C9CFDA';
-  const folder = (x, y, c, op) => K.p(`M ${x - 30} ${y - 18} h 22 l 6 -7 h 32 v 46 h -60 Z`, '#fff', {stroke: c, sw: 2.2}) + K.l(x - 30, y - 10, x + 30, y - 10, c, 1.5);
-  const g = {};
-  g.gauge = (x, y) => gaugeP(x, y + 8, 16, .8, TEAL);
-  g.boxes = (x, y) => [0, 1, 2].map(k => K.r(x - 18 + k * 12, y - 4 - k * 6, 12, 12, '#fff', {stroke: NAVY, sw: 1.5})).join('') + clockP(x + 22, y - 6, 8, 1);
-  g.fine = (x, y) => coin(x - 8, y, 9, RED) + K.p(`M ${x + 6} ${y + 4} q 14 -14 22 0`, 'none', {stroke: RD, sw: 2});
-  g.shelf = (x, y) => K.l(x - 22, y + 8, x + 22, y + 8, SLATE, 2) + [0, 1, 2].map(k => K.r(x - 18 + k * 14, y - 6, 10, 14, '#DCE8F5', {stroke: NAVY, sw: 1.2})).join('');
-  g.buffer = (x, y) => K.r(x - 22, y - 4, 44, 10, '#fff', {stroke: GRN, sw: 1.5}) + K.r(x - 22, y - 4, 26, 10, GRN, {op: .5});
-  g.saw = (x, y) => K.p(`M ${x - 24} ${y - 8} l 12 14 v -14 l 12 14 v -14 l 12 14 v -14 l 12 14`, 'none', {stroke: NAVY, sw: 1.8});
-  g.tiers = (x, y) => K.icon('factory', x - 12, y, 16, NAVY) + K.icon('factory', x + 12, y + 4, 12, SLATE);
-  g.second = (x, y) => K.icon('factory', x - 10, y, 14, NAVY) + K.icon('factory', x + 14, y, 14, GRN) + K.c(x + 14, y - 14, 3, RD);
-  g.contract = (x, y) => page(x - 10, y - 12, 20, 24, 3, NAVY);
-  g.bom = (x, y) => K.l(x, y - 10, x - 14, y + 6, NAVY, 1.5) + K.l(x, y - 10, x + 14, y + 6, NAVY, 1.5) + K.c(x, y - 10, 4, NAVY) + K.c(x - 14, y + 6, 4, NAVY) + K.c(x + 14, y + 6, 4, NAVY);
-  g.freight = (x, y) => coin(x - 14, y, 8, GOLD) + K.icon('truck', x + 10, y, 18, NAVY);
-  g.scrap = (x, y) => page(x - 20, y - 10, 16, 20, 2, NAVY) + K.p(`M ${x + 4} ${y - 8} h 16 l -3 18 h -10 Z`, 'none', {stroke: SLATE, sw: 1.5});
-  g.rated = (x, y) => K.r(x - 14, y - 14, 10, 24, '#fff', {stroke: NAVY, sw: 1.5}) + K.r(x + 2, y - 4, 10, 14, NAVY);
-  g.gear = (x, y) => gearP(x, y, 9, 0, SLATE, 9);
-  g.neck = (x, y) => K.p(`M ${x - 20} ${y - 10} h 40 l -14 10 v 8 h -12 v -8 Z`, 'none', {stroke: RD, sw: 1.8});
-  g.cert = (x, y) => tick(x, y, 8, GREEN, 3);
-  g.defect = (x, y) => cross(x, y, 7, RED, 3);
-  g.recall = (x, y) => K.p(`M ${x + 16} ${y} h -26 m 8 -8 l -8 8 l 8 8`, 'none', {stroke: RD, sw: 2});
-  g.lane = (x, y) => K.l(x - 22, y, x + 10, y, NAVY, 2, {dash: '4 3'}) + clockP(x + 20, y, 7, 2);
-  g.port = (x, y) => K.l(x - 10, y + 12, x - 10, y - 14, SLATE, 2.5) + K.l(x - 14, y - 14, x + 16, y - 14, SLATE, 2.5) + K.l(x + 10, y - 14, x + 10, y - 4, SLATE, 1.5) + K.r(x + 4, y - 4, 12, 10, '#fff', {stroke: NAVY, sw: 1.5});
-  g.whse = (x, y) => bldg(x - 16, y + 10, 32, 20, NAVY);
-  g.cycle = (x, y) => K.c(x, y, 11, 'none', {stroke: NAVY, sw: 2}) + K.c(x + 11, y, 3, NAVY);
-  g.umb = (x, y) => K.r(x - 12, y - 8, 18, 8, '#fff', {stroke: NAVY, sw: 1.5}) + K.r(x - 12, y + 2, 18, 8, '#fff', {stroke: NAVY, sw: 1.5}) + K.p(`M ${x + 12} ${y - 6} a 9 9 0 1 1 0 14`, 'none', {stroke: GRN, sw: 2});
-  g.lock = (x, y) => lockP(x, y + 6, .45, NAVY, 0);
-  const COL = [150, 370, 590, 810];
-  const draw = (rows, at) => rows.map(([nm, ph, items], k) => { const x = COL[k], a = at[k];
-    const fo = AP(ph, a, a + 1);
-    return G(folder(x, 136, NAVY) + lw(x, 98, nm, NAVY, 11, 'middle', ph, a) + items.map(([gl, lab, lph], j) => { const u = UE(lph, a, a + 1, .9); return G(g[gl](x, 196 + j * 72) + lw(x, 230 + j * 72, lab, MID, 10, 'middle', lph, a), u); }).join(''), fo); }).join('');
-
-  if (on(0)) {
-    s += head('Folders one to four');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    o += draw([
-      ['service', 'Folder one holds the service record', [['gauge', 'fill rate', 'on-time orders and fill rate'], ['boxes', 'backorders', 'backorders and perfect orders'], ['fine', 'fines, returns', 'the fines and returns and complaints']]],
-      ['inventory', 'Folder two is inventory and planning', [['shelf', 'stock on hand', 'stock on hand by item and site'], ['buffer', 'safety stock', 'safety stock'], ['saw', 'reorder points', 'Then reorder points']]],
-      ['supply base', 'Folder three is the supply base', [['tiers', 'tier one', 'approved suppliers in tier one'], ['second', 'second sources', 'their second sources and locations'], ['contract', 'contract terms', 'minimum orders and contract terms']]],
-      ['materials, freight', 'Folder four follows materials and freight', [['bom', 'bills of materials', 'bills of materials'], ['freight', 'freight mix', 'the freight mix and surcharges'], ['scrap', 'hedging, scrap', 'along with hedging and scrap']]]
-    ], [T.a0, T.a1, T.a2, T.a3]);
-    o += DEF(o, 'fill rate', 'which is the share of ordered units shipped', T.a0) + DEF(o, 'backorders', 'which are orders right on every count', T.a0) + DEF(o, 'safety stock', 'which is spare stock held against surprises', T.a1) + DEF(o, 'safety stock', 'which is how many days stock lasts at current sales', T.a1) + DEF(o, 'reorder points', 'which are the stock levels that trigger a new order', T.a1) + DEF(o, 'reorder points', 'which is paying extra to rush orders', T.a1) + DEF(o, 'tier one', 'which is the suppliers to the suppliers', T.a2) + DEF(o, 'bills of materials', 'which are the lists of parts in each product', T.a3) + DEF(o, 'bills of materials', 'which are the steps each part goes through', T.a3) + DEF(o, 'freight mix', 'which is the agent that books international freight', T.a3);
-    s += h('money', o);
-  }
-
-  if (on(1)) {
-    s += head('Folders five to eight');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    const b4 = T.b4;
-    const or = UE('Eight folders come from one request', b4, b4 + 1, 1.6);
-    const fol = draw([
-      ['capacity', 'Folder five is capacity and flow', [['rated', 'demonstrated, rated', 'demonstrated against rated capacity'], ['gear', 'changeovers', 'equipment effectiveness'], ['neck', 'bottlenecks', 'bottlenecks and subcontracting']]],
-      ['quality', 'Folder six is compliance and quality', [['cert', 'certifications', 'certifications and inspections'], ['defect', 'supplier defects', 'corrective actions and supplier defects'], ['recall', 'recalls', 'and recalls']]],
-      ['logistics', 'Folder seven is logistics', [['lane', 'transit times', 'lane transit times and carrier performance'], ['port', 'port reliance', 'port reliance and border steps'], ['whse', 'parcel audits', 'parcel audits']]],
-      ['system links', 'Folder eight covers the planning cycle', [['cycle', 'planning cycle', 'the planning cycle and system links'], ['umb', 'recovery plans', 'continuity and recovery plans'], ['lock', 'cyber posture', 'the cyber posture of connected plants']]]
-    ], [T.b0, T.b1, T.b2, T.b3]);
-    o += G(fol, 1 - .35 * or);
-    o += G(envelope(456, 386, 48, 26, '#fff', 0) + lw(420, 404, 'one request', DG, 10, 'end', 'Eight folders come from one request', b4), or);
-    o += G(coins(530, 412, 3) + lw(556, 404, 'every later number', DG, 10, 'start', 'everything later in the section is computed from them', b4), UE('everything later in the section is computed from them', b4, b4 + 1, 2));
-    o += DEF(o, 'changeovers', 'which is how much of planned time makes good parts', T.b0) + DEF(o, 'changeovers', 'which is switching a line from one product to another', T.b0);
-    s += h('ops', o);
-  }
-  s += foot();
-  return s;
-
-
-  } finally { CK.peppy(null); }
-}});CONCEPTS['n10service']=Object.assign({"W": 960, "H": 440, "dur": 86.53, "beats": [{"t": 0.5, "name": "service first", "cap": "Measure service from the customer’s side first."}, {"t": 18.38, "name": "backorders and fines", "cap": "Backorders by count and age; fines by cause."}, {"t": 55.02, "name": "misses to money", "cap": "Every miss lands on the plan as lost money."}], "cues": {"a0": 0.55, "a1": 8.92, "a2": 13.4, "b0": 18.46, "b1": 27.51, "b2": 35.04, "b3": 47.21, "c0": 55.12, "c1": 61.02, "c2": 64.11, "c3": 67.47, "c4": 75.13, "c5": 78.78}, "words": {"w": "With|the|folders|in|work|from|the|customer|backward|before|scoring|any|supplier|measure|what|service|looks|like|to|Northfield|Then|measure|how|service|misses|hit|revenue|and|retention|Compute|the|core|service|metrics|by|segment|and|channel|Two|of|those|service|metrics|need|care|backorder|rate|is|backordered|lines|over|all|lines|and|their|age|matters|as|much|as|their|count|Kelvane|has|thirty|backordered|lines|out|of|six|hundred|five|percent|and|the|oldest|has|waited|forty|days|Chargebacks|which|are|deductions|a|retailer|takes|for|compliance|misses||and|compliance|fines|are|counted|by|how|often|they|land|the|dollars|per|incident|and|the|root|causes|Northfield|fines|Kelvane|for|a|missed|delivery|window|and|the|cause|traces|back|to|late|compressors|Late|compressors|become|late|cases|so|tie|every|service|miss|to|an|outcome|A|cancelled|order|is|a|lost|sale|Late|product|gets|marked|down|to|clear|Missed|service|promises|drag|on|monitoring|contracts|and|push|customers|to|churn|which|is|simply|leaving|And|repeated|misses|get|a|product|delisted|Each|outcome|lands|on|the|thirty-eight|million|plan|which|is|how|operations|reach|revenue", "t": [0.55, 0.7, 0.85, 1.35, 1.9, 2.17, 2.32, 2.42, 2.9, 3.9, 4.2, 4.57, 4.77, 5.57, 5.9, 6.12, 6.52, 6.72, 6.9, 7.02, 8.92, 9.14, 9.57, 9.77, 10.17, 10.62, 10.89, 11.39, 11.49, 13.4, 13.75, 13.85, 14.1, 14.48, 15.08, 15.3, 15.8, 15.93, 18.46, 18.63, 18.73, 19.03, 19.43, 19.86, 20.13, 20.96, 21.41, 21.76, 21.93, 22.43, 22.76, 23.01, 23.23, 24.06, 24.16, 24.33, 24.68, 25.13, 25.28, 25.51, 25.66, 25.83, 27.51, 28.01, 28.28, 28.61, 29.08, 29.43, 29.63, 29.76, 29.96, 30.63, 30.96, 31.83, 31.93, 32.06, 32.51, 32.68, 33.06, 33.36, 35.04, 36.04, 36.19, 36.31, 36.89, 37.09, 37.66, 37.96, 38.11, 38.71, 39.59, 39.74, 39.86, 40.46, 40.94, 41.11, 41.54, 41.76, 42.01, 42.31, 42.49, 43.29, 43.39, 43.86, 44.06, 44.86, 44.99, 45.09, 45.31, 47.22, 47.81, 48.31, 48.89, 48.99, 49.16, 49.41, 49.79, 50.66, 50.77, 50.87, 51.27, 51.66, 51.97, 52.09, 52.34, 55.12, 55.4, 56.02, 56.37, 56.62, 57.45, 57.62, 57.97, 58.3, 58.7, 58.92, 59.02, 59.1, 61.02, 61.02, 61.48, 61.9, 61.95, 62.08, 62.4, 64.11, 64.36, 64.91, 65.19, 65.46, 65.66, 65.76, 67.47, 67.75, 68.15, 68.72, 69.05, 69.3, 69.8, 70.77, 70.92, 71.22, 71.77, 71.9, 72.7, 72.92, 73.07, 73.4, 75.13, 75.26, 75.76, 76.36, 76.43, 76.56, 76.98, 78.78, 79.08, 79.53, 79.88, 80.13, 80.31, 80.91, 81.31, 82.08, 82.26, 82.38, 82.61, 83.36, 83.63]}, "mime": "audio/webm", "audio": "ca4714d5c45d", "thumb": {"beat": 0}},{draw:function (t, C) {
-  CK.peppy(t);
-  try {
-  const HV = {"first": "The road runs from Kelvane's plant to a Northfield store, and the eye sits at the store end looking back: service is measured from the customer's side before any supplier is scored. The supplier factories behind the plant stay grey until then. Coins dropping from the plan bar and a customer dot walking away are what misses do to revenue and retention. The two-by-two of gauges shows the core metrics computed separately for each segment and channel, because an average can hide one segment that is badly served.", "back": "Six hundred dots are Kelvane's open order lines and thirty turn red: a backorder rate of five percent. The bar beside them stretches to forty days, because a line that has waited forty days hurts far more than one waiting two. On the right, fines drop as coins with tally marks for how often they land, coin size for the dollars per incident, and a thread back to the root cause. Here the thread runs from Northfield's fine for a missed delivery window to late compressors.", "money": "One service miss splits four ways. A crossed-out order is a cancellation, a lost sale. A price tag dropping is late product marked down to clear. A contract page leaking coins is a monitoring contract where missed service promises push the customer to churn. A case pulled off the shelf is a delisting after repeated misses. All four land on the gold thirty-eight million dollar plan bar: this is how operations reach revenue."};
-
-  const K = CK, n = C.beats.length, B = k => K.beat(C, k), Q = (nm, d) => K.cue(C, nm, d), S = (a, b) => K.S(t, a, b), L = K.lerp;
-  const NAVY = '#0E1D45', GOLD = '#B8892B', GOLDL = '#F4E3B5', RED = '#A33A2B', REDL = '#F6DCD7', GREEN = '#2E6B4A', GREENL = '#DCEFE3', TEAL = '#2F6F73', TEALL = '#D9EEEE',
-        SLATE = '#4A5674', GREY = '#9AA3B5', LIGHT = '#EEF2F8', MID = '#2F4B8A', SKY = '#DCE6F5', EARTH = '#B9A27A', INK = '#3D4A66';
-  const on = k => t >= B(k) - .02 && (k === n - 1 || t < B(k + 1));
-  const G = (s, op, tr) => (op != null && op <= .001) ? '' : K.g(s, tr || '', op == null ? 1 : Math.min(1, op));
-  // 2026-12-15 (deep audit, F1, engine level): every label fades in when the voice names it (K.named: the F1 check's own rule),
-  // so nothing is on screen before it is said, whatever the scene's own timing. A label never named stays as drawn and the
-  // check reports it (F1u): say it, or draw an axis mark with axl().
-  const lab = (x, y, s, c = NAVY, z = 13, a = 'middle', w = 700) => { const o = K.nameop(C, s, t); return o <= .001 ? '' : K.t(x, y, s, z, c, {a, w, op: o < 1 ? +o.toFixed(3) : null}); };
-  const num = (x, y, s, c = NAVY, z = 16, a = 'middle') => { const o = K.nameop(C, s, t); return o <= .001 ? '' : K.t(x, y, s, z, c, {a, w: 800, op: o < 1 ? +o.toFixed(3) : null}); };
-  const head = s => K.t(30, 38, s, 15, SLATE, {w: 800});
-  // 2026-12-15 (deep audit, F1): W(phrase, after) is the time the voice starts the phrase (first time at or after `after`);
-  // lw(...) is a label that fades in exactly when its words are spoken (ph: the spoken words, if they differ from the label);
-  // axl(...) is an axis tick or scale mark, the only text that may stand unspoken (data-axis, exempt in qa/filmaudit.py)
-  const W = (ph, after = 0, d) => K.word(C, ph, after, d);
-  const lw = (x, y, s, c = NAVY, z = 13, a = 'middle', ph = null, after = 0) => { const w0 = W(ph || s, after, 1e9); return w0 > 1e8 ? lab(x, y, s, c, z, a) : G(K.t(x, y, s, z, c, {a, w: 700}).replace('<text', '<text data-said="' + (ph || s).replace(/"/g, '') + '"'), S(w0 - .1, w0 + .4)); };
-  const axl = (x, y, s, c = SLATE, z = 11, a = 'middle') => K.t(x, y, s, z, c, {a, w: 700}).replace('<text', '<text data-axis="1"');
-  const divider = (x, y0 = 90, y1 = 410) => K.l(x, y0, x, y1, '#E1E6EF', 2).replace('<line', '<line data-panel="1"');
-  const ground = (x1, x2, y, c = EARTH) => K.r(x1, y, x2 - x1, 10, c, {rx: 2});
-  function bldg(x, yb, w, h, c = NAVY, win = SKY) { let s = K.r(x, yb - h, w, h, c, {rx: 3}); const cols = Math.max(1, Math.round((w - 14) / 20)), rows = Math.max(1, Math.floor((h - 16) / 24)), cw = (w - 16) / cols;
-    for (let r = 0; r < rows; r++) for (let q = 0; q < cols; q++) s += K.r(x + 8 + q * cw + 2, yb - h + 10 + r * 24, cw - 5, 12, win, {rx: 1.5});
-    return s; }
-  function house(x, yb, s = 1, c = NAVY, win = SKY) { return K.p(`M${x - 44 * s} ${yb - 52 * s} L${x} ${yb - 90 * s} L${x + 44 * s} ${yb - 52 * s} Z`, c) + K.r(x - 36 * s, yb - 54 * s, 72 * s, 54 * s, c) +
-    K.r(x - 9 * s, yb - 28 * s, 18 * s, 28 * s, win) + K.r(x + 14 * s, yb - 44 * s, 14 * s, 12 * s, win) + K.r(x - 28 * s, yb - 44 * s, 14 * s, 12 * s, win); }
-  function coin(x, y, r = 10, c = GOLD) { const u = r / 10; return K.c(x, y, r, c, {stroke: '#fff', sw: 1.6}) + K.p(`M${x + 3.6 * u} ${y - 3.6 * u} Q${x} ${y - 6.2 * u} ${x - 3.4 * u} ${y - 3.2 * u} Q${x - 4.6 * u} ${y - .4 * u} ${x} ${y} Q${x + 4.6 * u} ${y + .6 * u} ${x + 3.4 * u} ${y + 3.4 * u} Q${x} ${y + 6.4 * u} ${x - 3.8 * u} ${y + 3.6 * u} M${x} ${y - 7 * u} L${x} ${y + 7 * u}`, 'none', {stroke: '#fff', sw: 1.7 * u}); }
-  function coins(x, yb, k, c = GOLD) { let s = ''; for (let i = 0; i < k; i++) s += K.r(x - 14, yb - 7 - i * 7, 28, 7, c, {rx: 3, stroke: '#fff', sw: 1}); return s; }
-  function person(x, yb, c = SLATE, s = 1) { return K.c(x, yb - 64 * s, 12 * s, c) + K.p(`M${x - 19 * s} ${yb} L${x - 19 * s} ${yb - 30 * s} Q${x - 19 * s} ${yb - 48 * s} ${x} ${yb - 48 * s} Q${x + 19 * s} ${yb - 48 * s} ${x + 19 * s} ${yb - 30 * s} L${x + 19 * s} ${yb} Z`, c); }
-  function flyc(t0, t1, x0, y0, x1, y1, lift = 50, r = 10) { const u = S(t0, t1); if (u <= 0 || u >= 1) return ''; return coin(L(x0, x1, u), L(y0, y1, u) - Math.sin(u * Math.PI) * lift, r); }
-  const arrived = (t0, step, k) => { let c = 0; for (let i = 0; i < k; i++) if (t >= t0 + i * step + 1) c++; return c; };
-  function stick(x, ytop, len, c, w = 14) { return K.r(x - w / 2, ytop, w, len, c, {rx: w / 2}) + K.c(x, ytop + w / 2, w / 2 - 3, '#fff', {op: .35}); }
-  function band(x, y, w) { return K.r(x - w / 2, y - 9, w, 18, GOLD, {rx: 4}) + K.r(x - w / 2, y - 9, w, 5, '#fff', {op: .25, rx: 3}); }
-  function envelope(x, y, w, h, c = '#fff', open = 0) { return K.r(x - w / 2, y - h / 2, w, h, c, {rx: 4, stroke: INK, sw: 2}) + K.p(`M${x - w / 2} ${y - h / 2} L${x} ${y - h / 2 + h * .55 * (1 - 2 * open)} L${x + w / 2} ${y - h / 2}`, 'none', {stroke: INK, sw: 2}); }
-  function shield(x, y, s = 1, c = GREEN) { return K.p(`M${x} ${y - 22 * s} L${x + 18 * s} ${y - 14 * s} L${x + 16 * s} ${y + 6 * s} Q${x + 10 * s} ${y + 20 * s} ${x} ${y + 26 * s} Q${x - 10 * s} ${y + 20 * s} ${x - 16 * s} ${y + 6 * s} L${x - 18 * s} ${y - 14 * s} Z`, c) + K.p(`M${x - 7 * s} ${y + 1 * s} L${x - 1 * s} ${y + 8 * s} L${x + 9 * s} ${y - 6 * s}`, 'none', {stroke: '#fff', sw: 3 * s}); }
-  function cross(x, y, s = 10, c = RED, w = 4) { return K.l(x - s, y - s, x + s, y + s, c, w) + K.l(x - s, y + s, x + s, y - s, c, w); }
-  function tick(x, y, s = 10, c = GREEN, w = 4) { return K.p(`M${x - s} ${y} L${x - s * .3} ${y + s * .7} L${x + s} ${y - s * .7}`, 'none', {stroke: c, sw: w}); }
-  const bar = (x, yb, w, h, c, o = {}) => K.r(x, yb - h, w, h, c, Object.assign({rx: 3}, o));
-  const bankP = (x, yb, s = 1, c = NAVY) => K.p(`M${x - 46 * s} ${yb - 70 * s} L${x} ${yb - 100 * s} L${x + 46 * s} ${yb - 70 * s} Z`, c) + K.r(x - 42 * s, yb - 70 * s, 84 * s, 8 * s, c) +
-    [0, 1, 2, 3].map(i => K.r(x - 34 * s + i * 21 * s, yb - 60 * s, 10 * s, 50 * s, c)).join('') + K.r(x - 46 * s, yb - 10 * s, 92 * s, 10 * s, c);
-  const bondP = (x, y, s = 1, c = GOLD, bg = '#FBF3DD') => K.r(x - 34 * s, y - 24 * s, 68 * s, 48 * s, bg, {rx: 4, stroke: c, sw: 2.5}) + K.c(x + 16 * s, y + 6 * s, 9 * s, c) + K.r(x - 24 * s, y - 12 * s, 30 * s, 4 * s, c) + K.r(x - 24 * s, y - 2 * s, 22 * s, 4 * s, c);
-  const clockP = (x, y, r, a) => K.c(x, y, r, '#fff', {stroke: INK, sw: 3}) + K.l(x, y, x + r * .55 * Math.sin(a / 12), y - r * .55 * Math.cos(a / 12), INK, 4) + K.l(x, y, x + r * .8 * Math.sin(a), y - r * .8 * Math.cos(a), INK, 2.5) + K.c(x, y, 3, INK);
-  const lensP = (x, y) => K.c(x, y, 20, 'rgba(255,255,255,.4)', {stroke: INK, sw: 4}) + K.l(x + 14, y + 14, x + 32, y + 32, INK, 6);
-  const gaugeP = (gx, gy, R, u, c = GOLD) => { const ang = Math.PI * (1 - Math.max(0, Math.min(1, u))); return K.p(`M${gx - R} ${gy} A ${R} ${R} 0 0 1 ${gx + R} ${gy}`, 'none', {stroke: '#DCE1EB', sw: 14}) +
-    K.p(`M${gx - R} ${gy} A ${R} ${R} 0 0 1 ${gx + R * Math.cos(ang)} ${gy - R * Math.sin(ang)}`, 'none', {stroke: c, sw: 14}) + K.l(gx, gy, gx + (R - 18) * Math.cos(ang), gy - (R - 18) * Math.sin(ang), INK, 4) + K.c(gx, gy, 7, INK); };
-  const sun = (x, y, r = 18) => K.c(x, y, r, '#F2B33D') + [0, 1, 2, 3, 4, 5, 6, 7].map(i => K.l(x + (r + 5) * Math.cos(i * Math.PI / 4), y + (r + 5) * Math.sin(i * Math.PI / 4), x + (r + 13) * Math.cos(i * Math.PI / 4), y + (r + 13) * Math.sin(i * Math.PI / 4), '#F2B33D', 3)).join('');
-  const docP = (x, y, s = 1, c = INK, fill = '#fff', nl = 4) => K.p(`M${x - 24 * s} ${y - 32 * s} L${x + 12 * s} ${y - 32 * s} L${x + 24 * s} ${y - 20 * s} L${x + 24 * s} ${y + 32 * s} L${x - 24 * s} ${y + 32 * s} Z`, fill, {stroke: c, sw: 2}) +
-    [...Array(nl).keys()].map(i => K.r(x - 16 * s, y - 16 * s + i * 11 * s, (i % 2 ? 22 : 30) * s, 3.5 * s, c, {op: .45, rx: 1})).join('');
-  const calP = (x, y, s = 1, mark = -1, mc = RED) => { let o = K.r(x - 40 * s, y - 36 * s, 80 * s, 72 * s, '#fff', {rx: 5, stroke: INK, sw: 2}) + K.r(x - 40 * s, y - 36 * s, 80 * s, 16 * s, RED, {rx: 4});
-    for (let i = 0; i < 15; i++) { const cx = x - 28 * s + (i % 5) * 14 * s, cy = y - 8 * s + Math.floor(i / 5) * 14 * s; o += K.r(cx - 4 * s, cy - 4 * s, 8 * s, 8 * s, i === mark ? mc : '#D5DBE7', {rx: 1.5});
-      if (i === mark) o += K.c(cx, cy, 9 * s, 'none', {stroke: mc, sw: 2.5}); } return o; };
-  const gearP = (x, y, r, a = 0, c = SLATE, teeth = 9) => { let d = ''; for (let i = 0; i < teeth * 2; i++) { const an = a + i * Math.PI / teeth, rr = i % 2 ? r : r * 1.22; d += (i ? 'L' : 'M') + (x + rr * Math.cos(an)) + ' ' + (y + rr * Math.sin(an)) + ' ' + 'L' + (x + rr * Math.cos(an + Math.PI / teeth * .9)) + ' ' + (y + rr * Math.sin(an + Math.PI / teeth * .9)) + ' '; }
-    return K.p(d + 'Z', c) + K.c(x, y, r * .35, '#fff'); };
-  const lockP = (x, y, s = 1, c = INK, open = 0) => K.p(`M${x - 12 * s} ${y - 6 * s} L${x - 12 * s} ${y - 18 * s - 8 * open * s} Q${x - 12 * s} ${y - 32 * s - 8 * open * s} ${x} ${y - 32 * s - 8 * open * s} Q${x + 12 * s} ${y - 32 * s - 8 * open * s} ${x + 12 * s} ${y - 18 * s - 8 * open * s} L${x + 12 * s} ${y - 14 * s - 8 * open * s}`, 'none', {stroke: c, sw: 5 * s}) + K.r(x - 18 * s, y - 8 * s, 36 * s, 30 * s, c, {rx: 4}) + K.c(x, y + 5 * s, 4 * s, '#fff');
-  const flagP = (x, yb, c = RED, h = 54, wave = 0) => K.l(x, yb, x, yb - h, INK, 3) + K.p(`M${x} ${yb - h} Q${x + 14} ${yb - h - 6 + wave} ${x + 30} ${yb - h + 2} L${x + 30} ${yb - h + 22} Q${x + 14} ${yb - h + 14 + wave} ${x} ${yb - h + 20} Z`, c);
-  const scaleP = (x, y, tilt = 0, c = INK, arm = 90) => { const dx = arm * Math.cos(tilt), dy = arm * Math.sin(tilt); return K.p(`M${x - 22} ${y + 110} L${x} ${y} L${x + 22} ${y + 110} Z`, c) + K.l(x - dx, y - dy, x + dx, y + dy, c, 5) +
-    [[-1, 1], [1, 1]].map(([sg]) => { const px = x + sg * dx, py = y + sg * dy; return K.l(px, py, px - 22, py + 34, c, 1.5) + K.l(px, py, px + 22, py + 34, c, 1.5) + K.p(`M${px - 30} ${py + 34} Q${px} ${py + 52} ${px + 30} ${py + 34} Z`, c); }).join('') + K.c(x, y, 6, c); };
-  const panAt = (x, y, tilt, sg, arm = 90) => [x + sg * arm * Math.cos(tilt), y + sg * arm * Math.sin(tilt) + 34];
-  const sieveP = (x, y, w = 160, c = SLATE) => K.p(`M${x - w / 2} ${y} Q${x} ${y + w * .45} ${x + w / 2} ${y} Z`, 'none', {stroke: c, sw: 4}) + [...Array(7).keys()].map(i => K.c(x - w * .3 + i * w * .1, y + w * .12 + Math.sin(i / 6 * Math.PI) * w * .1, 3.5, c)).join('') + K.l(x + w / 2, y, x + w / 2 + 50, y - 16, c, 6);
-  const gateP = (x, yb, w = 120, open = 0, c = INK, bc = RED) => { const a = -open * 1.25; return K.r(x - w / 2 - 6, yb - 80, 12, 80, c, {rx: 2}) + K.r(x + w / 2 - 6, yb - 80, 12, 80, c, {rx: 2}) +
-    K.g(K.r(0, -6, w, 12, bc, {rx: 4}) + [1, 3, 5].map(i => K.r(i * w / 7, -6, w / 7, 12, '#fff', {op: .8})).join(''), `translate(${x - w / 2} ${yb - 56}) rotate(${a * 57.3})`); };
-  const umbP = (x, y, r = 50, c = TEAL) => K.p(`M${x - r} ${y} Q${x - r} ${y - r} ${x} ${y - r} Q${x + r} ${y - r} ${x + r} ${y} Q${x + r * .66} ${y - 10} ${x + r / 3} ${y} Q${x} ${y - 10} ${x - r / 3} ${y} Q${x - r * .66} ${y - 10} ${x - r} ${y} Z`, c) + K.p(`M${x} ${y} L${x} ${y + r * .9} Q${x} ${y + r * 1.1} ${x - r * .2} ${y + r * 1.05}`, 'none', {stroke: INK, sw: 3});
-  const talk = (x, y, s = 1, c = TEAL, flip = 0) => K.p(`M${x - 30 * s} ${y - 18 * s} Q${x - 30 * s} ${y - 30 * s} ${x - 18 * s} ${y - 30 * s} L${x + 18 * s} ${y - 30 * s} Q${x + 30 * s} ${y - 30 * s} ${x + 30 * s} ${y - 18 * s} L${x + 30 * s} ${y + 2 * s} Q${x + 30 * s} ${y + 14 * s} ${x + 18 * s} ${y + 14 * s} L${x + (flip ? 14 : -6) * s} ${y + 14 * s} L${x + (flip ? 4 : -16) * s} ${y + 26 * s} L${x + (flip ? 2 : -14) * s} ${y + 14 * s} L${x - 18 * s} ${y + 14 * s} Q${x - 30 * s} ${y + 14 * s} ${x - 30 * s} ${y + 2 * s} Z`, c) +
-    [0, 1].map(i => K.p(`M${x - 18 * s} ${y - 14 * s + i * 13 * s} q ${6 * s} -5 ${12 * s} 0 t ${12 * s} 0 t ${12 * s} 0`, 'none', {stroke: '#fff', sw: 2.4 * s})).join('');
-  const cloudP = (x, y, s = 1, c = '#8D97AD') => K.c(x - 26 * s, y, 20 * s, c) + K.c(x, y - 12 * s, 26 * s, c) + K.c(x + 28 * s, y, 20 * s, c) + K.r(x - 46 * s, y, 94 * s, 20 * s, c, {rx: 10 * s});
-  const rain = (x, y, w, k, tt, c = '#7B8DB5') => [...Array(k).keys()].map(i => { const ph = (tt * 1.6 + i * .37) % 1; return K.l(x - w / 2 + (i + .5) * w / k, y + ph * 60, x - w / 2 + (i + .5) * w / k - 4, y + ph * 60 + 10, c, 2, {op: 1 - ph}); }).join('');
-  const plantP = (x, yb, h, c = GREEN) => K.l(x, yb, x, yb - h, c, 5) + [...Array(Math.max(0, Math.floor(h / 30))).keys()].map(i => { const y = yb - 22 - i * 30, sg = i % 2 ? 1 : -1; return K.p(`M${x} ${y} Q${x + sg * 30} ${y - 16} ${x + sg * 40} ${y - 2} Q${x + sg * 22} ${y + 8} ${x} ${y}`, c); }).join('');
-  const tableP = (x, yb, w = 260, c = EARTH) => K.r(x - w / 2, yb - 70, w, 14, c, {rx: 5}) + K.r(x - w / 2 + 14, yb - 56, 10, 56, c) + K.r(x + w / 2 - 24, yb - 56, 10, 56, c);
-  const dots = (x, y, cols, k, sp, c, r = 7, op = 1) => [...Array(k).keys()].map(i => K.c(x + (i % cols) * sp, y + Math.floor(i / cols) * sp, r, c, {op})).join('');
-  const arrowL = (x1, y1, x2, y2, c = INK, w = 3) => { const a = Math.atan2(y2 - y1, x2 - x1), h = 11; return K.l(x1, y1, x2 - Math.cos(a) * h * .8, y2 - Math.sin(a) * h * .8, c, w) + K.p(`M${x2} ${y2} L${x2 - h * Math.cos(a - .45)} ${y2 - h * Math.sin(a - .45)} L${x2 - h * Math.cos(a + .45)} ${y2 - h * Math.sin(a + .45)} Z`, c); };
-  const fundP = (x, yb, s = 1, c = MID) => bldg(x - 50 * s, yb, 100 * s, 150 * s, c) + coins(x, yb - 150 * s - 2, 4, GOLD);
-  const moon = (x, y, r = 18) => K.c(x, y, r, '#C9D1E3') + K.c(x + r * .45, y - r * .25, r * .85, '#fff');
-
-  // 2026-12-15 (Sid: "we have so many libraries installed ... have we used those?"): the engine's bundled libraries (LIB, inlined in
-  // every deck from js/vendor.js) as film helpers. morph: flubber shape-to-shape; curve/areaP: d3-shape smooth lines and areas;
-  // flow: a d3-sankey layout whose band widths ARE the values (fix may pin nodes, then the bands re-route); bandD: a band's path.
-  const LX = globalThis.LIB, MC = K._mc || (K._mc = new Map());
-  const morph = (a, b, u, fill, o = {}) => { if (u <= 0) return K.p(a, fill, o); if (u >= 1) return K.p(b, fill, o); const key = a + '|' + b; let f = MC.get(key);
-    if (!f) { f = LX.flubber.interpolate(a, b, {maxSegmentLength: 4}); MC.set(key, f); } return K.p(f(u), fill, o); };
-  const curve = pts => LX.shape.line().curve(LX.shape.curveMonotoneX)(pts);
-  const areaP = (pts, y0) => LX.shape.area().x(p => p[0]).y0(y0).y1(p => p[1]).curve(LX.shape.curveMonotoneX)(pts);
-  const flow = (nodes, links, ext, fix, nw = 14) => { const sk = LX.sankey.sankey().nodeId(d => d.id).nodeWidth(nw).nodePadding(20).nodeSort(null).linkSort(null).extent(ext);
-    const g = sk({nodes: nodes.map(d => Object.assign({}, d)), links: links.map(d => Object.assign({}, d))}); if (fix) { fix(g.nodes); sk.update(g); } return g; };
-  const bandD = l => LX.sankey.sankeyLinkHorizontal()(l);
-  const fband = (l, c, op = 1) => l.width < .3 ? '' : `<path d="${bandD(l)}" fill="none" stroke="${c}" stroke-width="${l.width.toFixed(2)}" opacity="${op}"/>`;
-  // a point along a band (its centre line, a cubic from source to target), offset across its width: for particles that ride it
-  const onBand = (l, u, off = 0) => { const x0 = l.source.x1, x1 = l.target.x0, xm = (x0 + x1) / 2, a = 1 - u;
-    return [a * a * a * x0 + 3 * a * a * u * xm + 3 * a * u * u * xm + u * u * u * x1, a * a * a * l.y0 + 3 * a * a * u * l.y0 + 3 * a * u * u * l.y1 + u * u * u * l.y1 + off]; };
-  const h = (key, svg) => { if (!HV[key]) throw new Error('no card for ' + key); return svg ? K.tip(svg, HV[key]) : ''; };
-  const hvx = (key, svg) => (HV[key] ? K.tip(svg, HV[key]) : svg);   // a label's own card when the film has one (autocards)
-  const foot = () => K.foot(C, 'Figures are illustrative.');
-
-  const C01 = v => { v = v <= 0 ? 0 : v >= 1 ? 1 : v; return v * v * (3 - 2 * v); };
-  // 2026-12-18: a tick that draws in with progress v (0..1); 25 Ch13 films called tickB before it existed
-  const tickB = (x, y, s = 12, v = 1, c = GREEN) => G(tick(x, y, s, c, Math.max(2, s / 4)), C01(v));
-  // a software seat: a small screen on a stand
-  const seat = (x, y, s = 1, c = MID) => K.r(x - 9 * s, y - 14 * s, 18 * s, 12 * s, c, {rx: 2}) + K.r(x - 2 * s, y - 2 * s, 4 * s, 4 * s, c) + K.r(x - 6 * s, y + 2 * s, 12 * s, 2.5 * s, c, {rx: 1});
-  // a firm: a small office block
-  const firm = (x, yb, s = 1, c = NAVY) => K.r(x - 11 * s, yb - 26 * s, 22 * s, 26 * s, c, {rx: 2}) + [0, 1].map(r => [0, 1].map(q => K.r(x - 7 * s + q * 9 * s, yb - 21 * s + r * 9 * s, 5 * s, 5 * s, SKY)).join('')).join('');
-  // a source marker: a small numbered footnote tag hanging from a point
-  const fnote = (x, y, k, c = SLATE) => K.l(x, y, x + 8, y - 8, c, 1.5) + K.c(x, y, 2.5, c) + K.t(x + 10, y - 9, String(k), 11, c, {a: 'start', w: 800}).replace('<text', '<text data-axis="1"');
-  // an open book (the data book): two pages with ruled lines
-  const ledgerP = (x, y, s = 1) => K.p(`M${x} ${y - 14 * s} Q${x - 14 * s} ${y - 20 * s} ${x - 28 * s} ${y - 14 * s} L${x - 28 * s} ${y + 14 * s} Q${x - 14 * s} ${y + 8 * s} ${x} ${y + 14 * s} Q${x + 14 * s} ${y + 8 * s} ${x + 28 * s} ${y + 14 * s} L${x + 28 * s} ${y - 14 * s} Q${x + 14 * s} ${y - 20 * s} ${x} ${y - 14 * s} Z`, '#fff', {stroke: NAVY, sw: 1.8}) +
-    [0, 1, 2].map(i => K.l(x - 22 * s, y - 6 * s + i * 7 * s, x - 6 * s, y - 6 * s + i * 7 * s, GREY, 1.2) + K.l(x + 6 * s, y - 6 * s + i * 7 * s, x + 22 * s, y - 6 * s + i * 7 * s, GREY, 1.2)).join('') + K.l(x, y - 14 * s, x, y + 14 * s, NAVY, 1.5);
-  // 2026-12-18 sub-scenes (Sid, on the c12dig6 storyline pilot: a crowded scene should be "the culmination of sub-scenes, and the
-  // sub-scenes explain the components that these culminations carry"). Each part of a scene is drawn once in its own frame, at stage
-  // size: width pw, height ph, (0, 0) at its top left, labels at about 20 px. subs([[t0, t1, x, y, w], ...]) holds one row per part:
-  // the part is born at t0 on the stage (centred, full size) while the voice explains it; from t1 it docks over 0.9 s into its slot
-  // in the scene's final picture (top left x, y; width w, so its scale is w / pw). While any part is on the stage the docked parts step
-  // out, so the eye has one subject; when it docks they return with it, and the final picture grows by one part. The movement means
-  // "this piece takes its place in the whole". SB.z(i): how far part i is on the stage (1 on stage, 0 docked); stage-only detail
-  // fades with it, G(svg, SB.z(i)). SB.p(i, pw, ph, svg): part i, placed. The wrapper carries data-sub1 (its t1), so the frame checks
-  // (customlint C4/C6, filmaudit J1/J2) also judge the last frame of every sub-scene, not only of the scene.
-  const SUBST = {x: 40, y: 58, w: 880, h: 356};
-  const subs = (rows, ST = SUBST) => {   // ST: the stage box, smaller when a strip stays docked under it
-    const E = v => v < .5 ? 2 * v * v : 1 - Math.pow(-2 * v + 2, 2) / 2;
-    const z = i => { const [t0, t1] = rows[i]; return t < t0 ? 0 : t < t1 ? 1 : 1 - E(C01((t - t1) / .9)); };
-    // 2026-12-18 (Sid: continuity "one level more" between scenes and sub-scenes and among sub-scenes). at(): where point (X, Y) of
-    // part i's frame (pw x ph) is on the stage at time tt. baton(): an object carried from where the last unit ended (a stage point
-    // with its scale) into part i, moving over the part's first 0.9 s; the part draws its own copy only once arrived(i) is 1.
-    const zAt = (i, tt) => { const [t0, t1] = rows[i]; return tt < t0 ? 0 : tt < t1 ? 1 : 1 - E(C01((tt - t1) / .9)); };
-    const at = (i, X, Y, tt = t, pw = 840, ph = 240) => { const [t0, t1, x, y, w] = rows[i], zi = zAt(i, tt), d = w / pw, fs = Math.min(1, ST.w / pw, ST.h / ph),
-      fx = ST.x + (ST.w - pw * fs) / 2, fy = ST.y + (ST.h - ph * fs) / 2, sc = L(d, fs, zi); return [L(x, fx, zi) + X * sc, L(y, fy, zi) + Y * sc, sc]; };
-    const arrived = i => t >= rows[i][0] + .85 ? 1 : 0;
-    const baton = (i, from, X, Y, draw, pw = 840, ph = 240) => { const t0 = rows[i][0], u = E(C01((t - t0 + .1) / .9)); if (t < t0 - .1 || t >= t0 + .85) return '';
-      const [tx, ty, ts] = at(i, X, Y, t, pw, ph); return '<g data-baton="' + i + '">' + draw(L(from[0], tx, u), L(from[1], ty, u), L(from[2] || 1, ts, u)) + '</g>'; };
-    // land(): the opposite move, a part's result carried from its frame point down to a stage point (the film's spine) as it docks
-    const land = (i, X, Y, to, draw, pw = 840, ph = 240) => { const t1 = rows[i][1], u = E(C01((t - t1) / .9)); if (t < t1 || t > t1 + .9) return '';
-      const [fx2, fy2, fs2] = at(i, X, Y, t1, pw, ph); return '<g data-baton="land' + i + '">' + draw(L(fx2, to[0], u), L(fy2, to[1], u), L(fs2, to[2] || 1, u)) + '</g>'; };
-    return {z, rows, at, baton, land, arrived,
-      p: (i, pw, ph, svg) => { const [t0, t1, x, y, w] = rows[i]; if (t < t0 - .01) return '';
-        const zi = z(i), d = w / pw, fs = Math.min(1, ST.w / pw, ST.h / ph), fx = ST.x + (ST.w - pw * fs) / 2, fy = ST.y + (ST.h - ph * fs) / 2;
-        const sc = L(d, fs, zi), tx = L(x, fx, zi), ty = L(y, fy, zi);
-        const other = Math.max(0, ...rows.map((q, j) => j !== i && t >= q[0] ? z(j) * C01((t - q[0]) / .4) : 0));
-        const op = zi > .999 ? C01((t - t0) / .4) : zi > .001 ? 1 : 1 - other;
-        return '<g data-sub1="' + t1.toFixed(2) + '">' + G(svg, op, `translate(${tx.toFixed(1)} ${ty.toFixed(1)}) scale(${sc.toFixed(4)})`) + '</g>'; } };
-  };
-  // subChain(cues, slots, end): the usual rows for parts told one after another. Part i is born at its cue (after the first, 0.5 s
-  // later, once the part before has docked) and docks from 0.4 s before the next part's cue; the last docks at `end` (the cue of the
-  // scene's closing sentence). 2026-12-18: docking 1.4 s early cut off the last clause of sentences that ran on to the next cue.
-  // 2026-12-18 the film's spine: the one object the whole story hangs on, on the stage in every scene (qa/linkvis.py looks for it)
-  const spine = svg => '<g data-spine="1">' + svg + '</g>';
-  // 2026-12-18 keepSpine(): the Tallyfin films' shared spine (section 12.1), 'what Tallyfin keeps': $29m of revenue a year, $0-26m
-  // compressed (x 60-230), a break, $26-29m magnified (x 250-850, 200 px per $1m), on the stage at y 348-418 under every scene. One
-  // spine across the films keeps their marks in the same places: revenue leaks carved red from the right end (credits x 750-850,
-  // drift 670-730), costs hanging under the bar at y 388-400 (cloud 810-850), hollow rings for leaks the case cannot size (on the bar
-  // at y 371: x 616, 592, 568, 544; under it at y 394: x 790, 770). Marks: {k: 'rev'|'cost'|'ring'|'ringc'|'tick'|'sensor'|'cap'|
-  // 'split'|'bracket'|'flag'|'gain', t (appears), x, w, ts/w2 (shrinks to w2 from ts), tc (ring closes green), ta (sensor alerts)}.
-  // lbl: [[x, y, text, phrase, after, anchor]] labels (said words only).
-  const keepSpine = (tShow, ttl, marks, lbl = []) => { if (t < tShow - .2) return ''; const u = C01((t - tShow + .2) / .6), R2 = v => C01((t - v) / .4);
-    let o = K.r(60, 360, 170, 22, GOLD, {op: .55}) + K.p('M 236 356 L 242 366 L 236 376 L 242 386', 'none', {stroke: SLATE, sw: 2}) + K.r(250, 360, 600, 22, GOLD, {op: .55});
-    o += lw(380, 350, 'what Tallyfin keeps', NAVY, 15, 'start', ttl[0], ttl[1]) + lw(535, 350, '$29m a year', NAVY, 15, 'start', ttl[2], ttl[3]);
-    marks.forEach(m => { if (t < m.t) return; const v = R2(m.t), sh = m.ts != null ? C01((t - m.ts) / 1.2) : 0, w = L(m.w || 0, m.w2 == null ? (m.w || 0) : m.w2, sh) * v;
-      if (m.k === 'rev') o += K.r(m.x - w, 360, w, 22, RED, {op: m.op || 1});
-      else if (m.k === 'cost') o += K.r(m.x - w, 388, w, 12, RED, {op: m.op || 1});
-      else if (m.k === 'gain') o += K.r(m.x - w, 360, w, 22, GREEN, {op: m.op || 1});   // 2026-12-19 (wm12dig): margin won back, green on the bar
-      else if (m.k === 'ring' || m.k === 'ringc') { const cl = m.tc != null ? C01((t - m.tc) / .8) : 0; o += K.c(m.x, m.k === 'ring' ? 371 : 394, (m.k === 'ring' ? 8 : 6) * v, cl > .5 ? GREEN : 'none', {stroke: cl > .5 ? GREEN : RED, sw: 2.5, dash: cl > .5 ? null : '3 2'}); }
-      else if (m.k === 'tick') o += K.c(m.x, 408, 4 * v, NAVY);
-      else if (m.k === 'sensor') { const al = m.ta != null ? C01((t - m.ta) / .4) : 0; o += K.p(`M ${m.x - 6} 414 Q ${m.x - 6} 404 ${m.x} 404 Q ${m.x + 6} 404 ${m.x + 6} 414 Z`, al > 0 ? GOLD : SLATE, {op: v}) + K.c(m.x, 416, 2, al > 0 ? GOLD : SLATE); }
-      else if (m.k === 'cap') { const lift = Math.max(0, ...(m.steps || []).map(([ts, lv]) => lv * C01((t - ts) / 1.2))); o += K.r(850, 362, (m.w || 60) * v, 18, 'none', {stroke: GOLD, sw: 2, dash: '5 4'}) + K.l(850 + (m.w || 60) * L(.35, 1, lift) * v, 354, 850 + (m.w || 60) * L(.35, 1, lift) * v, 388, lift > .9 ? GREEN : RED, 3); }
-      else if (m.k === 'split') o += K.l(m.x, 356, m.x, 386, '#fff', 3 * v);
-      else if (m.k === 'bracket') o += K.p(`M ${m.x} 404 L ${m.x} 410 L ${m.x + m.w} 410 L ${m.x + m.w} 404`, 'none', {stroke: m.c || NAVY, sw: 2, op: v});
-      else if (m.k === 'flag') o += K.l(m.x, 404, m.x, 418, INK, 1.5) + K.p(`M ${m.x} 404 L ${m.x + 10} 407 L ${m.x} 410 Z`, RED, {op: v}); });
-    lbl.forEach(([x, y, tx, ph, af, an]) => { o += lw(x, y, tx, NAVY, 14, an || 'middle', ph, af); });
-    return spine(G(o, u)); };
-  // 2026-12-19 pelSpine(): section 8.4's spine, 'what buyers pay Pellora': $42m of revenue a year at 16.67 px per $1m (x 60-760:
-  // enterprise 60-360, mid-market 360-627, small shops 627-760), and the premium the deal pays for, magnified at 100 px per $1m in a
-  // dashed gold zone (x 780-884: enterprise $720k 780-852, mid-market $320k 852-884). On the stage at y 348-418 under every scene.
-  // Marks: {k: 'prem' (gold fill of the premium, x0, w, ts/w2 shrinks), 'cut' (red block in the premium, x, w), 'tick', 'ring'|'ringc'
-  // (hollow: unproven; tc closes it green), 'flag', 'bracket' (x, w, c), 'pin' (a small diamond under the bar: a control in place), t appears}. lbl: [[x, y, text, phrase, after, anchor]].
-  const pelSpine = (tShow, ttl, marks, lbl = []) => { if (t < tShow - .2) return ''; const u = C01((t - tShow + .2) / .6), R2 = v => C01((t - v) / .4);
-    let o = K.r(60, 360, 300, 22, NAVY, {op: .75}) + K.r(362, 360, 265, 22, MID, {op: .75}) + K.r(629, 360, 131, 22, SLATE, {op: .6}) +
-      K.r(780, 360, 104, 22, 'none', {stroke: GOLD, sw: 2, dash: '5 4'}) + K.l(852, 357, 852, 385, GOLD, 1, {dash: '2 2'});
-    o += lw(300, 350, 'what buyers pay Pellora', NAVY, 15, 'start', ttl[0], ttl[1]) + lw(490, 350, '$42m a year', NAVY, 15, 'start', ttl[2], ttl[3]);
-    marks.forEach(m => { if (t < m.t) return; const v = R2(m.t), sh = m.ts != null ? C01((t - m.ts) / 1.2) : 0, w = L(m.w || 0, m.w2 == null ? (m.w || 0) : m.w2, sh) * v;
-      if (m.k === 'prem') o += K.r(m.x, 361, w, 20, GOLD, {op: m.op || 1});
-      else if (m.k === 'cut') o += K.r(m.x, 361, w, 20, RED, {op: m.op || 1});
-      else if (m.k === 'ring' || m.k === 'ringc') { const cl = m.tc != null ? C01((t - m.tc) / .8) : 0; o += K.c(m.x, m.k === 'ring' ? 371 : 394, (m.k === 'ring' ? 8 : 6) * v, cl > .5 ? GREEN : 'none', {stroke: cl > .5 ? GREEN : RED, sw: 2.5, dash: cl > .5 ? null : '3 2'}); }
-      else if (m.k === 'tick') o += K.c(m.x, 408, 4 * v, NAVY);
-      else if (m.k === 'bracket') o += K.p(`M ${m.x} 404 L ${m.x} 410 L ${m.x + m.w} 410 L ${m.x + m.w} 404`, 'none', {stroke: m.c || NAVY, sw: 2, op: v});
-      else if (m.k === 'flag') o += K.l(m.x, 404, m.x, 418, INK, 1.5) + K.p(`M ${m.x} 404 L ${m.x + 10} 407 L ${m.x} 410 Z`, RED, {op: v});
-      else if (m.k === 'pin') o += K.p(`M ${m.x} ${394 - 5 * v} l ${5 * v} ${5 * v} l ${-5 * v} ${5 * v} l ${-5 * v} ${-5 * v} Z`, m.c || GREEN); });
-    lbl.forEach(([x, y, tx, ph, af, an]) => { o += lw(x, y, tx, NAVY, 14, an || 'middle', ph, af); });
-    return spine(G(o, u)); };
-  const subChain = (cues, slots, end, ST) => subs(cues.map((c, i) => [i ? c + .5 : c, i < cues.length - 1 ? cues[i + 1] - .4 : end, ...slots[i]]), ST);
-  // a key (what passes once a deal completes)
-  const keyP = (x, y, s = 1, c = GOLD) => K.c(x - 10 * s, y, 7 * s, 'none', {stroke: c, sw: 3.5 * s}) + K.l(x - 3 * s, y, x + 15 * s, y, c, 3.5 * s) + K.l(x + 9 * s, y, x + 9 * s, y + 6 * s, c, 3 * s) + K.l(x + 14 * s, y, x + 14 * s, y + 5 * s, c, 3 * s);
-
-  const WT = (ph, a, d) => { const w = W(ph, a, 1e9); return w > 1e8 ? d : w; };
-  const EZ = v => v < .5 ? 2 * v * v : 1 - Math.pow(-2 * v + 2, 2) / 2;
-  const AP = (ph, a, d) => { const w = WT(ph, a, d); return S(w - .2, w + .3); };
-  const UE = (ph, a, d, dur = .8) => { const w = WT(ph, a, d); return EZ(S(w, w + dur)); };
-  const SEG = [NAVY, MID, GOLD, TEAL];
-  const CH = [[120, 240], [250, 370], [380, 500], [510, 630], [640, 760]];   // lead, MQL, SQL, opportunity, decision
-  const PY0 = 170, PY1 = 250;
-  // the pipe: five chambers with gates between them
-  // bucket=false leaves the bookings bucket off, for scenes whose narration never touches bookings (each shape must mean something)
-  const pipe = (op = 1, bucket = true) => G(CH.map(([x0, x1], k) => K.r(x0, PY0, x1 - x0, PY1 - PY0, '#EEF1F6', {stroke: SLATE, sw: 1.5, rx: 6})).join('') +
-    (bucket ? K.p('M 800 170 L 880 170 L 870 260 L 810 260 Z', '#fff', {stroke: NAVY, sw: 2}) : ''), op);
-  // deterministic flow of deals: n deals, each entering every 'gap' seconds from t0; f(k, age) -> {x, y, r, c, op} or null
-  const dealFlow = (t0, n, gap, f) => { let o = ''; if (t < t0) return o; for (let k = 0; k < n; k++) { const age = t - t0 - k * gap; if (age < 0) continue; const d = f(k, age); if (d) o += K.c(d.x, d.y, d.r || 6, d.c || NAVY, {op: d.op == null ? 1 : d.op}); } return o; };
-  const rnd = k => { const s = Math.sin(k * 12.9898) * 43758.5453; return s - Math.floor(s); };
-  // a deal's x along the pipe at a given speed (px/s), from x 110 to the bucket at 840
-  const px = (age, v) => Math.min(840, 110 + age * v);
-  // plan bar: dashed outline of the $24m plan, filled to 'sup' (0..1) of it
-  const planBar = (x, y, w, sup, lab = true) => K.r(x, y, w, 22, '#fff', {stroke: GOLD, sw: 2, dash: '6 4'}) + K.r(x, y, w * Math.max(0, Math.min(1, sup)), 22, GOLD);
-  const box = (x, y, w, hh) => `M ${x} ${y} h ${w} v ${hh} h ${-w} Z`;
-  const page = (x, y, w, hh, lines, c = INK) => K.r(x, y, w, hh, '#fff', {stroke: c, sw: 2, rx: 3}) + K.p([...Array(lines).keys()].map(k => `M ${x + Math.min(10, w * .2)} ${y + Math.min(16, hh * .3) + k * Math.min(12, hh * .22)} h ${Math.max(4, w - 2 * Math.min(10, w * .2) - (k % 3) * (w / 10))}`).join(' '), 'none', {stroke: '#C9CFDA', sw: 3});
-  // termL (2026-12-19, Sid's R-DEF2; 13:49 refinement: the meaning line must be as integrated as the term): one unit of two lines tied
-  // by a coloured flag bar down their left edge, both in the colour of the shape they name: the term bold 14, its plain meaning 12 in a
-  // deeper shade of the same colour; a matching dot sits on the shape ('to' = [x, y]).
-  const shade = c => c === GOLD ? '#8A6410' : c === MID ? '#2E4A86' : c === '#6B7488' ? '#4F5766' : c;
-  const meanL = (x, y, str, c, z, a, ph, after, wt = 500) => { const w0 = W(ph || str, after, 1e9), el = K.t(x, y, str, z, c, {a, w: wt});
-    return w0 > 1e8 ? el : G(el.replace('<text', '<text data-said="' + (ph || str).replace(/"/g, '') + '"'), S(w0 - .1, w0 + .4)); };
-  const flag = (x, y, wd, a, c) => { const bx = a === 'end' ? x + 8 : a === 'middle' ? x - wd / 2 - 9 : x - 9; return K.r(bx, y - 15, 3.5, 38, c, {rx: 1.5}); };
-  const termL = (x, y, term, meaning, c, a, phT, phM, after, to) => { const w0 = W(phT, after, 1e9), op = w0 > 1e8 ? 1 : S(w0 - .1, w0 + .4), wd = Math.max(term.length * 14, meaning.length * 12) * .55;
-    return G(flag(x, y, wd, a, c) + (to ? K.c(to[0], to[1], 5, c, {stroke: '#fff', sw: 1.5}) : ''), op) + lw(x, y, term, shade(c), 14, a, phT, after) + meanL(x, y + 18, meaning, shade(c), 12, a, phM, after); };
-  // opL (2026-12-19, Sid 13:49 R-MATH5): the operation is also NAMED, beside the visual that performs it: the operation's name in small
-  // capitals and its written expression under it, tied by the same flag bar. The only place operator characters may appear (qa/opglyph.py).
-  const opL = (x, y, name, expr, a, phN, phE, after, c = NAVY) => { const w0 = W(phN, after, 1e9), op = w0 > 1e8 ? 1 : S(w0 - .1, w0 + .4), wd = Math.max(name.length * 10, expr.length * 15) * .58;
-    return G(flag(x, y, wd, a, '#9A6F12'), op) + meanL(x, y, name.toUpperCase(), '#9A6F12', 10, a, phN, after, 700) + lw(x, y + 19, expr, c, 15, a, phE, after); };
-  const T = {a0: Q('a0', B(0) + 0.3), a1: Q('a1', B(0) + 10.2), a2: Q('a2', B(0) + 15.3), b0: Q('b0', B(1) + 0.3), b1: Q('b1', B(1) + 11.9), b2: Q('b2', B(1) + 21.0), b3: Q('b3', B(1) + 34.8), c0: Q('c0', B(2) + 0.3), c1: Q('c1', B(2) + 7.2), c2: Q('c2', B(2) + 11.4), c3: Q('c3', B(2) + 15.6), c4: Q('c4', B(2) + 23.8), c5: Q('c5', B(2) + 28.0)};
-
-  const DEF = (svg, term, phrase, ph, dur) => {
-    const u = UE(phrase, ph, ph + 1, dur || 1.2), tre = new RegExp('(^|[^A-Za-z0-9])' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z0-9])', 'i'), re = /<text([^>]*)>([^<]*)<\/text>/g; let m;
-    const boxes = [], hits = [];
-    while ((m = re.exec(svg))) {
-      const at = m[1], gx = (k) => { const q = new RegExp('\\b' + k + '="([-0-9.]+)"').exec(at); return q ? +q[1] : NaN; };
-      const x = gx('x'), y = gx('y'); if (isNaN(x) || isNaN(y)) continue;
-      const an = (/text-anchor="(\w+)"/.exec(at) || [0, 'start'])[1], fz = gx('font-size') || 10, w = m[2].length * fz * .58;
-      const x0 = an === 'middle' ? x - w / 2 : an === 'end' ? x - w : x, b = {x0, x1: x0 + w, y0: y - fz, y1: y + 2, fz};
-      boxes.push(b); if (tre.test(m[2].replace(/&amp;/g, '&'))) hits.push(b);
-    }
-    if (!hits.length) return '';
-    if (DEF._t !== t) { DEF._t = t; DEF._dots = []; DEF._labs = []; }
-    const b = hits[0], key = b.x0 + ',' + b.y0;
-    if (DEF._labs.includes(key)) return '';   // 2026-12-21: one dot per label, even when two definitions land on it (no dot clutter)
-    DEF._labs.push(key);
-    const cy = b.y1 - b.fz * .55, cands = [[b.x0 - 8, cy], [b.x1 + 8, cy], [b.x0 + 4, b.y0 - 6], [b.x1 - 4, b.y0 - 6]];
-    const clear = ([cx, yy]) => boxes.every(o => o === b || cx + 5 < o.x0 || cx - 5 > o.x1 || yy + 5 < o.y0 || yy - 5 > o.y1) && DEF._dots.every(([dx, dy]) => Math.abs(dx - cx) > 7 || Math.abs(dy - yy) > 7);
-    const [cx, yy] = cands.find(clear) || cands.find(([cx2, yy2]) => DEF._dots.every(([dx, dy]) => Math.abs(dx - cx2) > 7 || Math.abs(dy - yy2) > 7)) || cands[0];
-    DEF._dots.push([cx, yy]);
-    return G(K.c(cx, yy, 3.2, GOLD), u);
-  };
-
-  let s = K.r(0, 0, 960, 440, '#FBFAF7');
-  const RD = '#B8402E', DG = '#9A6F12', GRN = '#2F7D4E', GR = '#C9CFDA';
-  const caseP = (x, y, c) => K.r(x - 14, y - 26, 28, 26, '#fff', {stroke: c || NAVY, sw: 2, rx: 3}) + K.l(x - 10, y - 17, x + 10, y - 17, '#C3CDE6', 3) + K.l(x - 10, y - 9, x + 10, y - 9, '#C3CDE6', 3);
-  const compP = (x, y, c) => K.r(x - 14, y - 12, 28, 24, '#fff', {stroke: c, sw: 2, rx: 7}) + K.c(x, y, 5, 'none', {stroke: c, sw: 2});
-  const eye = (x, y, c) => K.p(`M ${x - 18} ${y} q 18 -16 36 0 q -18 16 -36 0 Z`, '#fff', {stroke: c, sw: 2}) + K.c(x, y, 5, c);
-
-  if (on(0)) {
-    s += head('Service first');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    const a0 = T.a0, a1 = T.a1, a2 = T.a2;
-    const bw = UE('work from the customer backward', a0, a0 + 1, 1.6), nf = UE('measure what service looks like to Northfield', a0, a0 + 1, 2);
-    o += G(K.icon('factory', 110, 170, 26, GR) + K.icon('factory', 150, 180, 20, GR) + lw(130, 210, 'suppliers, later', SLATE, 10, 'middle', 'before scoring any supplier', a0) + bldg(200, 190, 70, 50, NAVY) + lw(235, 210, 'Kelvane', NAVY, 10, 'middle', 'With the folders in', a0) + K.l(280, 180, 620, 180, SLATE, 3) + K.icon('store', 660, 170, 34, MID) + lw(660, 210, 'Northfield', MID, 10, 'middle', 'what service looks like to Northfield', a0)
-      + G(eye(660 - 300 * bw, 130, TEAL) + lw(660 - 300 * bw, 104, 'from the customer backward', TEAL, 10, 'middle', 'work from the customer backward', a0), Math.max(bw, .01)), AP('With the folders in', a0, a0 + 1));
-    const rv = UE('how service misses hit revenue and retention', a1, a1 + 1, 1.8);
-    o += G(planBar(700, 110, 170, 1) + lw(785, 98, '$38m plan', DG, 10, 'middle', 'hit revenue', a1) + [0, 1, 2].map(k => coin(730 + k * 40, 150 + 40 * ((rv * 2 + k * .3) % 1), 8, GOLD)).join('') + person(840 + 30 * rv, 216, SLATE, .5) + lw(800, 232, 'revenue and retention', RD, 10, 'middle', 'revenue and retention', a1), AP('Then measure how', a1, a1 + 1));
-    const ms = UE('core service metrics by segment and channel', a2, a2 + 1, 2);
-    o += G([[0, 0], [0, 1], [1, 0], [1, 1]].map(([i, j]) => gaugeP(360 + j * 150, 300 + i * 70, 22, [.9, .8, .75, .55][i * 2 + j], TEAL)).join('') + lw(300, 300, 'Northfield', MID, 10, 'end', 'by segment', a2) + lw(300, 370, 'other grocers', MID, 10, 'end', 'by segment', a2) + lw(360, 326, 'direct', NAVY, 10, 'middle', 'and channel', a2) + lw(510, 326, 'dealer', NAVY, 10, 'middle', 'and channel', a2) + lw(640, 340, 'core service metrics', NAVY, 10, 'start', 'Compute the core service metrics', a2), AP('Compute the core', a2, a2 + 1));
-    s += h('first', o);
-  }
-
-  if (on(1)) {
-    s += head('Backorders and fines');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    const b0 = T.b0, b1 = T.b1, b2 = T.b2, b3 = T.b3;
-    const ct = UE('backordered lines over all lines', b0, b0 + 1, 1.6), ag = UE('their age matters as much as their count', b0, b0 + 1, 1.8), kv = UE('thirty backordered lines out of six hundred', b1, b1 + 1, 2);
-    const RED30 = new Set([...Array(30).keys()].map(k => (k * 37 + 11) % 600));
-    o += G([...Array(600).keys()].map(k => K.c(90 + (k % 30) * 10, 120 + Math.floor(k / 30) * 10, 3, RED30.has(k) && (ct > .6) ? RED : '#AEB6C6')).join('') + lw(235, 336, 'backordered lines over all lines', NAVY, 10, 'middle', 'backordered lines over all lines', b0), AP('Two of those', b0, b0 + 1));
-    o += G(K.r(400, 140, 20 + 120 * ag, 12, RD) + K.r(400, 162, 30, 12, RD, {op: .5}) + K.r(400, 184, 50, 12, RD, {op: .5}) + lw(400, 124, 'age, not just count', RD, 10, 'start', 'their age matters as much as their count', b0), ag);
-    o += G(lw(235, 356, '30 of 600: 5%', RD, 10, 'middle', 'thirty backordered lines out of six hundred, five percent', b1) + calP(600, 150, .8, 0, RED) + lw(620, 194, 'oldest: 40 days', RD, 10, 'middle', 'the oldest has waited forty days', b1), kv);
-    const hf = UE('how often they land', b2, b2 + 1, 1), dp = UE('the dollars per incident', b2, b2 + 1, 1), rc = UE('the root causes', b2, b2 + 1, .8);
-    o += G([0, 1, 2, 3].map(k => G(coin(660 + k * 36, 260, 8 + k * 2, RED), C01(hf * 4 - k))).join('') + [0, 1, 2, 3].map(k => K.l(660 + k * 10, 300, 660 + k * 10, 320, NAVY, 2)).join('') + K.l(654, 318, 700, 302, NAVY, 2) + lw(720, 316, 'how often', NAVY, 10, 'start', 'how often they land', b2) + G(lw(720, 236, 'dollars per incident', RD, 10, 'start', 'the dollars per incident', b2), dp) + lw(760, 196, 'chargebacks and fines', RD, 10, 'middle', 'and compliance fines', b2), AP('and compliance', b2, b2 + 1));
-    const tb = UE('the cause traces back to late compressors', b3, b3 + 1, 1.8);
-    o += G(K.icon('store', 700, 372, 22, MID) + lw(700, 404, 'missed delivery window', MID, 10, 'middle', 'missed delivery window', b3) + G(K.p(`M 680 368 Q 600 ${340 - 20 * tb} ${680 - 200 * tb} 372`, 'none', {stroke: RD, sw: 2, dash: '5 4'}) + compP(466, 372, RD) + lw(466, 404, 'late compressors', RD, 10, 'middle', 'late compressors', b3), C01(tb * 1.5)), Math.max(rc, AP('Northfield fines', b3, b3 + 1)));
-    o += DEF(o, 'chargebacks and fines', 'which are deductions a retailer takes for compliance misses', T.b2);
-    s += h('back', o);
-  }
-
-  if (on(2)) {
-    s += head('Misses become money');
-    let o = K.r(40, 56, 880, 374, '#F1F3F7', {rx: 14});
-    const c0 = T.c0, c1 = T.c1, c2 = T.c2, c3 = T.c3, c4 = T.c4, c5 = T.c5;
-    o += G(K.c(130, 240, 20, '#fff', {stroke: RD, sw: 3}) + cross(130, 240, 9, RED, 3) + lw(130, 282, 'a service miss', RD, 10, 'middle', 'every service miss', c0) + [110, 190, 290, 390].map(y => K.p(`M 152 240 Q 230 ${y} 300 ${y}`, 'none', {stroke: GR, sw: 2})).join(''), AP('Late compressors become', c0, c0 + 1));
-    o += G(page(310, 92, 30, 36, 3, NAVY) + cross(325, 110, 10, RED, 3) + lw(354, 114, 'lost sale', RD, 10, 'start', 'a lost sale', c1), AP('A cancelled order', c1, c1 + 1));
-    const md = UE('marked down to clear', c2, c2 + 1, 1);
-    o += G(K.p(`M 310 ${178 + 20 * md} h 34 l 10 10 l -10 10 h -34 Z`, '#fff', {stroke: DG, sw: 2}) + K.c(318, 188 + 20 * md, 3, DG) + lw(364, 194, 'marked down', DG, 10, 'start', 'marked down to clear', c2), AP('Late product', c2, c2 + 1));
-    const ch = UE('push customers to churn', c3, c3 + 1, 1.2);
-    o += G(page(310, 270, 30, 38, 3, TEAL) + coin(352 + 10 * ch, 302 + 24 * ch, 7, GOLD) + lw(372, 292, 'monitoring contract churn', NAVY, 10, 'start', 'push customers to churn', c3), AP('Missed service promises', c3, c3 + 1));
-    const dl = UE('get a product delisted', c4, c4 + 1, 1);
-    o += G(K.l(300, 410, 380, 410, SLATE, 3) + G(K.r(316 + 40 * dl, 380, 26, 26, '#fff', {stroke: NAVY, sw: 2, rx: 3}), 1 - .5 * dl) + lw(400, 400, 'delisted', RD, 10, 'start', 'get a product delisted', c4), AP('And repeated misses', c4, c4 + 1));
-    const ln = UE('Each outcome lands on the thirty-eight million plan', c5, c5 + 1, 2);
-    o += G(K.r(720, 120, 30, 280 * (1 - .25 * ln), GOLD) + K.r(720, 120, 30, 280, 'none', {stroke: GOLD, sw: 2, dash: '6 4'}) + [110, 190, 290, 400].map((y, k) => coin(560 + 150 * C01(ln * 1.6 - k * .15), y, 7, GOLD)).join('') + lw(770, 160, '$38m plan', DG, 10, 'start', 'the thirty-eight million plan', c5) + lw(770, 260, 'operations reach revenue', NAVY, 10, 'start', 'how operations reach revenue', c5), AP('Each outcome lands', c5, c5 + 1));
-    o += DEF(o, 'monitoring contract churn', 'which is simply leaving', T.c3);
-    s += h('money', o);
-  }
-  s += foot();
-  return s;
-
-
-  } finally { CK.peppy(null); }
-}});CONCEPTS['wm10perf']=Object.assign({"W": 960, "H": 440, "dur": 78.12, "beats": [{"t": 0.5, "name": "two ratios", "cap": "On-time-in-full and fill rate are ratios."}, {"t": 39.16, "name": "perfect order", "cap": "The perfect order multiplies four chances."}], "cues": {"a0": 0.55, "a1": 5.4, "a2": 11.23, "a3": 18.12, "a4": 24.04, "a5": 29.98, "b0": 39.28, "b1": 52.35, "b2": 61.08, "b3": 71.14}, "words": {"w": "Behind|every|outcome|on|the|plan|sit|three|service|ratios|On-time-in-full|is|orders|delivered|on|time|and|in|full|over|all|orders|Kelvane|delivered|five|hundred|and|forty|of|six|hundred|Northfield|orders|on|time|and|in|full|That|is|division|five|hundred|and|forty|over|six|hundred|is|ninety|percent|Fill|rate|is|quantity|shipped|over|quantity|ordered|counted|by|line|and|by|order|Of|twelve|thousand|cases|ordered|eleven|thousand|five|hundred|and|twenty|shipped|and|that|division|gives|ninety-six|percent|Ninety-six|percent|sounds|high|but|the|perfect|order|rate|which|is|the|share|of|orders|right|on|every|count||multiplies|four|chances|on|time|in|full|error-free|and|damage-free|For|Kelvane|ninety-four|percent|arrive|on|time|ninety-six|in|full|ninety-eight|error-free|and|ninety-seven|damage-free|That|is|multiplication|point|nine|four|times|point|nine|six|times|point|nine|eight|times|point|nine|seven|is|about|eighty-six|percent|Four|gauges|each|in|the|nineties|still|leave|about|one|order|in|seven|imperfect", "t": [0.55, 1.0, 1.3, 1.7, 2.02, 2.12, 2.57, 2.85, 3.15, 3.52, 5.4, 6.33, 6.5, 6.9, 7.18, 7.43, 8.23, 8.28, 8.55, 8.8, 9.3, 9.48, 11.23, 11.73, 12.2, 12.53, 12.85, 13.0, 13.7, 13.88, 14.08, 14.45, 14.95, 15.25, 15.5, 16.23, 16.28, 16.53, 18.12, 18.4, 18.57, 19.45, 19.75, 20.1, 20.25, 20.6, 21.0, 21.2, 21.73, 21.9, 22.23, 24.04, 24.29, 24.57, 24.74, 25.27, 25.47, 25.74, 26.14, 26.92, 27.29, 27.49, 28.02, 28.14, 28.34, 29.98, 30.15, 30.5, 30.93, 31.4, 32.18, 32.6, 32.98, 33.23, 33.6, 33.73, 34.13, 34.88, 34.98, 35.18, 35.63, 35.95, 36.65, 39.28, 39.98, 40.43, 40.75, 41.35, 41.48, 41.6, 42.1, 42.4, 42.93, 43.1, 43.25, 43.43, 43.68, 43.8, 44.3, 44.5, 44.7, 45.03, 45.68, 45.83, 46.53, 46.78, 47.25, 48.15, 48.5, 49.03, 49.55, 50.23, 50.35, 52.35, 52.5, 53.3, 53.88, 54.23, 54.5, 54.73, 55.53, 56.13, 56.43, 57.1, 57.7, 58.38, 58.5, 59.15, 61.08, 61.28, 61.43, 62.83, 63.11, 63.51, 63.81, 64.18, 64.46, 64.96, 65.28, 65.66, 65.93, 66.23, 66.71, 67.08, 67.36, 67.66, 68.21, 68.31, 68.66, 69.33, 71.14, 71.39, 71.99, 72.14, 72.27, 72.37, 73.24, 73.52, 73.74, 74.02, 74.22, 74.39, 74.74, 75.07]}, "mime": "audio/webm", "audio": "cab071353f7b", "thumb": {"beat": 2}},{draw:function (t, C) {
+}});CONCEPTS['n10resil']=Object.assign({"W": 960, "H": 440, "dur": 112.22, "beats": [{"t": 0.5, "name": "the hall runs", "cap": "The hall runs"}, {"t": 17.13, "name": "the belt stops", "cap": "The ship doesn't come"}, {"t": 45.53, "name": "two halls", "cap": "Two halls, one late ship"}, {"t": 70.43, "name": "why a shelf", "cap": "Why Tom looks at a shelf"}, {"t": 90.51, "name": "three questions", "cap": "Three questions in one hall"}], "cues": {}, "words": {"w": "Greta|builds|freezers|for|supermarkets|and|the|motor|in|each|one|comes|by|ship|Look|into|her|hall|The|freezers|roll|by|one|after|another|Each|one|gets|its|motor|from|the|shelf|and|leaves|Today|the|ship|doesn't|come|Does|the|hall|notice|Not|at|first|Five|motors|still|lie|on|the|shelf|Four|Three|Two|One|Now|the|shelf's|empty|The|next|freezer|is|finished|except|for|this|one|part|And|the|whole|belt|stops|Now|watch|two|halls|Above|the|shelf|is|full|Below|it's|almost|empty|The|same|ship|is|late|for|both|Below|everything|stands|still|Above|the|belt|still|runs|when|the|new|ship|comes|in|This|is|called|resilience|which|means|how|well|you|keep|going|when|something|goes|wrong|Tom|wants|to|buy|the|firm|Why|does|he|look|at|a|shelf|Because|each|freezer|that|rolls|out|brings|money|If|the|belt|stops|no|more|money|comes|And|the|market|doesn't|wait|forever|After|a|few|weeks|it|buys|from|somebody|else|So|Tom|asks|three|things|Does|the|shelf|hang|on|one|single|rope|How|long|do|the|motors|last|And|how|soon|could|another|ship|come|But|Greta|sells|many|things|to|many|people|Where|does|he|look|first|That's|the|next|film", "t": [0.576, 0.951, 1.301, 1.851, 2.026, 3.126, 3.226, 3.326, 3.551, 3.826, 4.051, 4.276, 4.576, 4.826, 6.495, 6.72, 6.945, 7.095, 8.772, 8.897, 9.347, 9.597, 10.222, 10.472, 10.747, 12.45, 12.7, 12.925, 13.15, 13.35, 13.65, 13.8, 13.95, 14.5, 14.625, 17.202, 17.552, 17.702, 17.952, 18.227, 19.959, 20.159, 20.259, 20.559, 22.454, 22.679, 22.779, 24.645, 24.97, 25.345, 25.595, 25.72, 25.92, 26.07, 27.823, 29.727, 31.605, 33.556, 35.381, 35.606, 35.756, 36.106, 37.964, 38.064, 38.364, 38.714, 38.864, 39.614, 39.964, 40.114, 40.289, 40.539, 42.236, 42.336, 42.436, 42.686, 42.986, 45.669, 45.919, 46.194, 46.369, 48.124, 48.524, 48.674, 48.949, 49.099, 50.796, 51.296, 51.396, 51.796, 53.66, 53.81, 54.135, 54.435, 54.585, 54.86, 55.01, 56.738, 57.163, 57.563, 57.913, 59.623, 60.048, 60.148, 60.423, 60.698, 61.398, 61.523, 61.623, 61.823, 62.073, 62.373, 63.895, 64.12, 64.27, 64.62, 65.645, 65.87, 66.195, 66.42, 66.645, 66.77, 67.02, 67.32, 67.47, 67.795, 68.045, 70.504, 70.854, 71.104, 71.204, 71.429, 71.554, 73.329, 73.529, 73.654, 73.779, 73.929, 73.929, 74.129, 75.886, 76.211, 76.486, 76.986, 77.136, 77.386, 77.636, 77.936, 79.587, 79.712, 79.812, 80.087, 80.737, 80.862, 81.012, 81.237, 82.962, 83.062, 83.162, 83.562, 83.862, 84.137, 85.912, 86.112, 86.262, 86.462, 87.037, 87.162, 87.562, 87.737, 88.162, 90.62, 90.77, 91.095, 91.42, 91.645, 93.378, 93.578, 93.728, 94.053, 94.228, 94.428, 94.703, 95.028, 96.69, 96.94, 97.165, 97.29, 97.39, 97.79, 99.575, 99.7, 99.975, 100.275, 100.375, 100.725, 100.975, 102.564, 102.714, 103.114, 103.439, 103.664, 104.264, 104.339, 104.564, 106.305, 106.43, 106.555, 106.68, 106.88, 108.747, 108.997, 109.072, 109.372]}, "mime": "audio/webm", "audio": "cx19833e5a17d5", "thumb": {"beat": 2}, "say": "Greta builds freezers for supermarkets, and the motor in each one comes by ship. Look into her hall. The freezers roll by, one after another. Each one gets its motor from the shelf, and leaves. Today the ship doesn't come. Does the hall notice? Not at first. Five motors still lie on the shelf. Four. Three. Two. One. Now the shelf's empty. The next freezer is finished, except for this one part. And the whole belt stops. Now watch two halls. Above, the shelf is full. Below, it's almost empty. The same ship is late for both. Below, everything stands still. Above, the belt still runs, when the new ship comes in. This is called resilience, which means how well you keep going when something goes wrong. Tom wants to buy the firm. Why does he look at a shelf? Because each freezer that rolls out brings money. If the belt stops, no more money comes. And the market doesn't wait forever. After a few weeks, it buys from somebody else. So Tom asks three things. Does the shelf hang on one single rope? How long do the motors last? And how soon could another ship come? But Greta sells many things, to many people. Where does he look first? That's the next film."},(function(){const F=({slug:"n10resil",title:"The shelf runs empty",
+scenes:[
+{"cap": "The hall runs", "say": "Greta builds freezers for supermarkets, and the motor in each one comes by ship. Look into her hall. The freezers roll by, one after another. Each one gets its motor from the shelf, and leaves."},
+{"cap": "The ship doesn't come", "say": "Today the ship doesn't come. Does the hall notice? Not at first. Five motors still lie on the shelf. Four. Three. Two. One. Now the shelf's empty. The next freezer is finished, except for this one part. And the whole belt stops."},
+{"cap": "Two halls, one late ship", "say": "Now watch two halls. Above, the shelf is full. Below, it's almost empty. The same ship is late for both. Below, everything stands still. Above, the belt still runs, when the new ship comes in. This is called resilience, which means how well you keep going when something goes wrong."},
+{"cap": "Why Tom looks at a shelf", "say": "Tom wants to buy the firm. Why does he look at a shelf? Because each freezer that rolls out brings money. If the belt stops, no more money comes. And the market doesn't wait forever. After a few weeks, it buys from somebody else."},
+{"cap": "Three questions in one hall", "say": "So Tom asks three things. Does the shelf hang on one single rope? How long do the motors last? And how soon could another ship come? But Greta sells many things, to many people. Where does he look first? That's the next film."}],
+cards:{
+a1:"Each freezer needs one motor, and it comes from the one shelf above the belt. A thousand other parts are there, but without this one nothing leaves. The case is our own example.",
+b1:"The shelf goes down by one with each freezer, five, four, three, two, one. For days nobody sees a problem. Only the sixth freezer finds an empty hook. The numbers are our own example.",
+c1:"The ship is equally late for both halls. The upper shelf had twelve motors, the lower one two. So the difference isn't the accident, but what lay there before. The numbers are our own example.",
+d1:"Each freezer that leaves becomes a coin. The dotted coins stand in the plan, but they don't come while the belt is still. The customer needs a freezer anyway, so she walks to the next store. The case is our own example.",
+e1:"The shelf hangs on one rope, so one cut is enough. Then only two times count, how long the motors last, and how soon others come. The case is our own example."},
+draw(t,C){const {I,MU,GR,RD,GO,BL,PU,LI,TE,cl,mix,R,L,O,D,T,G,at2,H,TM,OPB,mk,tick,cross,maker,scan,bigscan,clinic,hosp,office,ware,factory,heart,exam,pr,report,sheet,cal,bill,ph,lap,srv,notes,scis,baby,waves,lab,tx,bar,line,xray,globe,gel,paper,permit,dots,frg,mkt,cloud:cld,sun,kv,hll,fzr,mtr,shy,cbk,vbr,hbr,gox,ltx,nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK,mnt,hut,soup,flk,stov,log,loaf,bed,sld}=V3,{P,S}=mk(t,C),Q=(n,...a)=>a.map(x=>P(n,x,.8)),OR="#C2703A",coin=(x,y,t,o=1,r=14)=>O(x,y,r,'#E0B04A',{st:'#9A6F12',w:2,o})+lab(x,y+r*.4,t||'$','#7A5708',o,r*1.2),van=V3.van,PK="#B05A6E",BR="#8A5E0C",RC=[PU,"#C2703A",BL,"#7C8698"],RN=["Rota","Wardline","MediShift","spreadsheet"],B1="#F9DDE3",B2="#C5D8EC";let s="";const e1=S(1,.9),e2=S(2,.9),e3=S(3,.9),e4=S(4,.9),a0=1-e1,a1=e1*(1-e2),a2=e2*(1-e3),a3=e3*(1-e4),a4=e4;
+ if(a0>0){const w=P(0,'Look into her hall',.8),dm=x=>Math.max(x,w*.3);const a=P(0,'The freezers roll by',7);const mm=P(0,'and the motor in',1);s+=G(at2(V3.pr({i:3}),72,190,.95)+fzr(145,190,1)+fzr(222,190,1)+G(shy(330,186,.95,1),mm)+mtr(330,142,.8,mm)+G(H('a1',hll(120,860,350,600,400*a,9,{cols:5,slots:10}))+W(735,205,'the motors',BR,P(0,'its motor from the',1),22),w),a0);}
+ /*ZM*/if(a0>0){const z=1-P(0,'Look into her hall',1.2),k=1+0.80*z;s=`<g transform="translate(${220+260*z} ${125+95*z}) scale(${k}) translate(-220 -125)">${s}</g>`}
+ if(a1>0){const w=S(1,.8),dm=x=>Math.max(x,w*.3);const h=Q(1,'Does the hall notice','Not at first'),q=Q(1,'Four Three','Three Two','Two One','One Now','Now the shelf'),a=P(1,'Today the ship doesn',1.2),b=P(1,'is finished except for',1),c=P(1,'the whole belt stops',1);
+  s+=G(H('b1',hll(120,860,340,500,-24+92*(h[0]+h[1]+q[0]+q[1]+q[2]+q[3]+q[4])+54*b,7,{cols:7})+G(shy(800,100,1.1,1),(1-a)*.9+.1)+D('M728 116Q800 146 876 116','none',{st:'#8FB8D0',w:4,d:'9 7',o:a})+(c>0?O(500,318,54,'none',{st:RD,w:7,o:c}):''))+lab(500,120,String(7-Math.round(h[0]+h[1]+q[0]+q[1]+q[2]+q[3]+q[4]))+(q[3]>.5&&q[4]<.5?' motor left':' motors left'),RD,S(1,.8)*(1-0),27),a1);}
+ if(a2>0){const w=S(2,.8),dm=x=>Math.max(x,w*.3);const u=P(2,'Above the shelf is',1),v=P(2,'Below it',1),a=P(2,'The same ship is',11),b=P(2,'Below everything stands still',1),c=P(2,'when the new ship',2),n=P(2,'called resilience',.7),m=P(2,'which means how well',.8);
+  s+=G(H('c1',G(at2(hll(0,900,250,330,-24+600*a,12,{cols:6}),90,4,.68),.3+.7*u)+G(at2(hll(0,900,250,330,-24+600*a,2,{cols:6,slots:6}),90,168,.68),.3+.7*v)+shy(mix(900,800,c),130,1,Math.max(.12,c))+(b>0?O(314,322,40,'none',{st:RD,w:6,o:b}):''))+W(722,185,'still running',GR,c,24)+W(722,345,'stands still',RD,b,24)+TM(110,390,'Resilience','how well you keep going when something goes wrong',GO,n,m,'start',30),a2);}
+ if(a3>0){const w=S(3,.8),dm=x=>Math.max(x,w*.3);const a=P(3,'each freezer that rolls',3.4),b=P(3,'no more money comes',2.6),c=P(3,'And the market',1.2),d=P(3,'it buys from somebody',1.6);
+  s+=G(H('d1',at2(hll(0,520,250,250,-24+330*a,3,{cols:3}),100,40,.8)+[0,1,2,3,4,5,6,7].map(i=>i<4?coin(560+i*40,mix(150,215,cl(a*5-i)),'$',cl(a*5-i),17):O(560+i*40,215,17,'none',{st:GO,w:3,d:'5 4',o:cl(b*5-(i-4))})).join('')+gox(mkt(.95),190,385,c)+kid(1,mix(270,560,d),385,1.05,dm(c))+gox(clk(0,0,24,t*1.5),320,322,c*(1-d))+gox(mkt(.95),660,385,d))+W(730,392,'the other one',RD,d,21)+W(560,262,'it should have come',RD,b,21),a3);}
+ if(a4>0){const w=S(4,.8),dm=x=>Math.max(x,w*.3);const q=Q(4,'on one single rope','do the motors last','could another ship come'),a=P(4,'many things to many',1.6),b=P(4,'Where does he look',1);const sw=Math.sin(t*2.2)*3*q[0];
+  s+=G(H('e1',G(gox(factory('#C9A27E'),170,190,1,.7)+`<g transform="rotate(${sw} 360 70)">${L(360,70,360,150,RD,mix(4,8,q[0]))}${R(290,150,140,92,'#F3E9D6',{st:I,w:4})}${[0,1,2,3,4,5].map(i=>mtr(318+(i%3)*42,182+((i/3)|0)*42,.62,i<6-5*q[1]?1:.15)).join('')}</g>`+D('M225 130Q300 60 360 70','none',{st:RD,w:mix(4,8,q[0])})+gox(clk(0,0,42,Math.PI*1.5*q[1]),520,190,q[1])+shy(mix(900,730,q[2]),200,1,Math.max(.15*w,q[2])),1-a*.7)+[...Array(24).keys()].map(i=>i%3===0?gox(mkt(.32),150+(i%12)*58,300+((i/12)|0)*62,cl(a*25-i)):fzr(150+(i%12)*58,300+((i/12)|0)*62,.4,cl(a*25-i))).join('')+(b>0?R(125+140*Math.sin(t*.9)+140,262,110,52,'none',{st:GO,w:7,o:b}):''))+W(300,275,'one rope?',RD,q[0]*(1-a),22)+W(475,265,'how long?',BR,q[1]*(1-a),22)+W(690,250,'another one?',BL,q[2]*(1-a),22),a4);}
+ return s}});return {draw:function(t,C){return V3.stage(F,t,C)}}})());
+CONCEPTS['n10lens']=Object.assign({"W": 960, "H": 440, "dur": 110.43, "beats": [{"t": 0.5, "name": "too much at once", "cap": "Too much at once"}, {"t": 23.19, "name": "follow the money", "cap": "Follow the money"}, {"t": 46.0, "name": "a chalk line", "cap": "He writes down where he stood"}, {"t": 65.91, "name": "two windows", "cap": "Two people, two windows"}, {"t": 87.33, "name": "hall and till", "cap": "One window, two things to watch"}], "cues": {}, "words": {"w": "Greta|builds|freezers|for|supermarkets|and|the|motor|in|each|one|comes|by|ship|Tom|stands|in|front|of|her|firm|as|in|front|of|a|large|house|Behind|each|window|something|else|is|happening|Large|freezers|small|ones|repairs|Whoever|looks|into|all|of|them|at|once|sees|nothing|properly|So|which|one|first|He|looks|where|the|money|flows|out|of|the|house|Out|of|most|windows|it|drips|Out|of|one|it|pours|Large|freezers|for|the|largest|market|Sixty|of|a|hundred|dollars|come|from|there|If|something|breaks|there|she|feels|it|at|once|Now|he|draws|a|chalk|line|on|the|ground|where|he's|standing|Large|freezers|The|largest|market|This|country|The|last|twelve|months|Whoever|comes|later|stands|on|the|same|line|and|sees|the|same|picture|And|if|they|stand|at|different|windows|One|counts|only|large|freezers|and|says|ninety|of|a|hundred|come|on|time|The|other|counts|the|repairs|too|and|says|ninety-four|Now|they|quarrel|And|both|are|right|They|only|looked|through|different|windows|So|from|now|on|one|window|And|in|it|he|watches|two|things|at|the|same|time|What|happens|in|the|hall|And|what|happens|at|the|till|If|a|motor's|missing|in|the|hall|how|much|less|is|in|the|till|For|that|he|needs|papers|Which|ones|comes|next", "t": [0.576, 0.951, 1.301, 1.851, 2.026, 3.126, 3.226, 3.326, 3.551, 3.826, 4.051, 4.276, 4.576, 4.826, 6.424, 6.849, 7.124, 7.299, 7.474, 7.549, 7.699, 8.249, 8.299, 8.499, 8.649, 8.724, 8.874, 9.249, 10.905, 11.305, 11.555, 12.18, 12.455, 12.68, 12.805, 14.651, 15.026, 15.726, 15.951, 16.176, 18.023, 18.373, 18.573, 18.848, 19.023, 19.098, 19.173, 19.373, 20.023, 20.323, 20.673, 23.312, 23.462, 23.687, 23.937, 25.788, 25.938, 26.188, 26.313, 26.438, 26.813, 27.063, 27.238, 27.288, 27.388, 29.214, 29.364, 29.414, 29.689, 30.164, 30.264, 32.121, 32.296, 32.396, 32.646, 32.746, 34.623, 34.998, 35.673, 35.773, 35.923, 36.398, 38.208, 38.533, 38.833, 38.958, 39.283, 39.733, 39.983, 40.133, 41.709, 41.859, 42.234, 42.584, 43.034, 43.159, 43.384, 43.509, 43.584, 46.127, 46.427, 46.552, 46.752, 46.877, 47.252, 47.402, 47.552, 47.652, 48.352, 48.477, 48.627, 50.47, 50.845, 52.807, 52.957, 53.457, 55.299, 55.499, 57.468, 57.568, 57.893, 58.218, 59.949, 60.224, 60.524, 61.174, 61.474, 61.649, 61.799, 62.074, 62.574, 62.724, 62.999, 63.099, 63.399, 66.002, 66.152, 66.277, 66.477, 66.902, 67.002, 67.277, 69.105, 69.43, 69.755, 70.08, 70.505, 71.405, 71.53, 71.78, 72.005, 72.105, 72.255, 72.68, 72.78, 73.005, 74.628, 74.778, 75.028, 75.328, 75.428, 76.078, 76.653, 76.778, 77.028, 78.999, 79.224, 79.349, 81.22, 81.37, 81.645, 81.77, 83.522, 83.722, 84.072, 84.297, 84.497, 84.797, 87.467, 87.617, 87.742, 87.967, 88.342, 88.592, 90.353, 90.428, 90.653, 90.953, 91.078, 91.503, 91.728, 92.003, 92.078, 92.178, 92.478, 94.173, 94.323, 94.698, 94.898, 94.998, 96.742, 96.892, 97.067, 97.542, 97.617, 97.742, 99.389, 99.439, 99.589, 100.064, 100.289, 100.414, 100.514, 101.139, 101.364, 101.639, 101.939, 101.989, 102.189, 102.289, 103.938, 104.088, 104.388, 104.488, 104.738, 106.653, 106.878, 107.203, 107.528]}, "mime": "audio/webm", "audio": "cxf685a4dedd71", "thumb": {"beat": 2}, "say": "Greta builds freezers for supermarkets, and the motor in each one comes by ship. Tom stands in front of her firm as in front of a large house. Behind each window, something else is happening. Large freezers, small ones, repairs. Whoever looks into all of them at once, sees nothing properly. So which one first? He looks where the money flows out of the house. Out of most windows, it drips. Out of one, it pours. Large freezers, for the largest market. Sixty of a hundred dollars come from there. If something breaks there, she feels it at once. Now he draws a chalk line on the ground, where he's standing. Large freezers. The largest market. This country. The last twelve months. Whoever comes later, stands on the same line, and sees the same picture. And if they stand at different windows? One counts only large freezers, and says ninety of a hundred come on time. The other counts the repairs, too, and says ninety-four. Now they quarrel. And both are right. They only looked through different windows. So from now on, one window. And in it, he watches two things at the same time. What happens in the hall. And what happens at the till. If a motor's missing in the hall, how much less is in the till? For that, he needs papers. Which ones, comes next."},(function(){const F=({slug:"n10lens",title:"Which window does he look through?",
+scenes:[
+{"cap": "Too much at once", "say": "Greta builds freezers for supermarkets, and the motor in each one comes by ship. Tom stands in front of her firm as in front of a large house. Behind each window, something else is happening. Large freezers, small ones, repairs. Whoever looks into all of them at once, sees nothing properly."},
+{"cap": "Follow the money", "say": "So which one first? He looks where the money flows out of the house. Out of most windows, it drips. Out of one, it pours. Large freezers, for the largest market. Sixty of a hundred dollars come from there. If something breaks there, she feels it at once."},
+{"cap": "He writes down where he stood", "say": "Now he draws a chalk line on the ground, where he's standing. Large freezers. The largest market. This country. The last twelve months. Whoever comes later, stands on the same line, and sees the same picture."},
+{"cap": "Two people, two windows", "say": "And if they stand at different windows? One counts only large freezers, and says ninety of a hundred come on time. The other counts the repairs, too, and says ninety-four. Now they quarrel. And both are right. They only looked through different windows."},
+{"cap": "One window, two things to watch", "say": "So from now on, one window. And in it, he watches two things at the same time. What happens in the hall. And what happens at the till. If a motor's missing in the hall, how much less is in the till? For that, he needs papers. Which ones, comes next."}],
+cards:{
+a1:"Twelve windows, and in each something else. The dotted line jumps from one to the next, and nothing stays in the mind. That's how it goes when one wants to see everything at once. The case is our own example.",
+b1:"The coins below each window show how much comes out of it. 60 of 100 fall from one, the other four share 40. If that one breaks, most of the money stops. The numbers are our own example.",
+c1:"What, for whom, where, and since when. The chalk line on the ground is that sentence. As long as nobody moves it, all later pictures fit together. The case is our own example.",
+d1:"90 and 94 for the same firm, on the same day. Repairs come on time more often, so they lift the number. Before one quarrels, one asks, which window do you mean? The numbers are our own example.",
+e1:"On the left the belt, on the right the till, and between them a golden line. When the belt stops, the coins stop, too. Without that line, one repairs things that cost nobody anything. The case is our own example."},
+draw(t,C){const {I,MU,GR,RD,GO,BL,PU,LI,TE,cl,mix,R,L,O,D,T,G,at2,H,TM,OPB,mk,tick,cross,maker,scan,bigscan,clinic,hosp,office,ware,factory,heart,exam,pr,report,sheet,cal,bill,ph,lap,srv,notes,scis,baby,waves,lab,tx,bar,line,xray,globe,gel,paper,permit,dots,frg,mkt,cloud:cld,sun,kv,hll,fzr,mtr,shy,cbk,vbr,hbr,gox,ltx,nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK,mnt,hut,soup,flk,stov,log,loaf,bed,sld}=V3,{P,S}=mk(t,C),Q=(n,...a)=>a.map(x=>P(n,x,.8)),OR="#C2703A",coin=(x,y,t,o=1,r=14)=>O(x,y,r,'#E0B04A',{st:'#9A6F12',w:2,o})+lab(x,y+r*.4,t||'$','#7A5708',o,r*1.2),van=V3.van,PK="#B05A6E",BR="#8A5E0C",RC=[PU,"#C2703A",BL,"#7C8698"],RN=["Rota","Wardline","MediShift","spreadsheet"],B1="#F9DDE3",B2="#C5D8EC";let s="";const e1=S(1,.9),e2=S(2,.9),e3=S(3,.9),e4=S(4,.9),a0=1-e1,a1=e1*(1-e2),a2=e2*(1-e3),a3=e3*(1-e4),a4=e4;
+ if(a0>0){const w=P(0,'Tom stands in front',.8),dm=x=>Math.max(x,w*.3);const a=P(0,'something else is happening',1.4),q=Q(0,'Large freezers small ones','small ones repairs','repairs Whoever'),b=P(0,'into all of them',2.4),z=P(0,'Tom stands in front',.8),bx=t*170%480;const mm=P(0,'and the motor in',1);s+=G(at2(V3.pr({i:3}),72,190,.95)+fzr(145,190,1)+fzr(222,190,1)+G(shy(330,186,.95,1),mm)+mtr(330,142,.8,mm)+G(H('a1',R(470,52,380,290,'#D8C7A6',{st:I,w:6})+D('M456 52L660 12L864 52Z','#8E4A3A',{st:I,w:6})+[0,1,2].map(r=>[0,1,2,3].map(k=>{const X=486+k*90,Y=66+r*90,i=r*4+k,on=b>0&&b<1?(Math.floor(t*7)%12===i?1:.35):.55+.45*a;return R(X,Y,74,72,'#EAF4FA',{st:I,w:4})+G(k===0?fzr(X+37,Y+66,.6):k===1?fzr(X+24,Y+66,.42)+fzr(X+52,Y+66,.42):k===2?gox(D('M-24 0L10 -34M4 -44a14 14 0 1 0 16 16','none',{st:I,w:8,cap:1}),X+37+3*Math.sin(t*3),Y+58,1,.9):kid(r,X+37,Y+68,.6),on)})  .join('')).join('')+kid(0,390,372,1.7)+(b>0&&b<1?D(`M410 ${240}L${486+(Math.floor(t*7)%4)*90+37} ${66+(Math.floor(t*7/4)%3)*90+36}`,'none',{st:GO,w:4,d:'9 7'}):'')),w),a0);}
+ /*ZM*/if(a0>0){const z=1-P(0,'Tom stands in front',1.2),k=1+0.80*z;s=`<g transform="translate(${220+260*z} ${125+95*z}) scale(${k}) translate(-220 -125)">${s}</g>`}
+ if(a1>0){const w=S(1,.8),dm=x=>Math.max(x,w*.3);const a=P(1,'where the money flows',1.4),b=P(1,'it drips',1.2),c=P(1,'it pours',1.4),d=P(1,'Large freezers for the',1),e=P(1,'Sixty of a hundred',2.6),f=P(1,'If something breaks there',1.4);
+  s+=G(H('b1',R(120,40,520,190,'#D8C7A6',{st:I,w:6})+[0,1,2,3,4].map(k=>{const X=140+k*98,m=k===1,fl=m?Math.max(c,a*.5)*(1-f):Math.max(b,a*.5),n=m?9:2;return R(X,60,76,90,'#EAF4FA',{st:m&&c>0?GO:I,w:m?4+5*c:4})+(m?fzr(X+38,144,.8):G(k%2?fzr(X+38,144,.45):fzr(X+24,144,.4)+fzr(X+52,144,.4),1-c*.45))+(fl>0?[...Array(n).keys()].map(i=>{const u=((t*.55+i/n+k*.13)%1);return coin(X+38+(m?((i*17)%46-23):0),150+u*178,'$',fl*Math.min(1,u*6),m?12:9)}).join(''):'')}).join('')+[0,1,2,3,4].map(k=>{const X=178+k*98,h=[10,60,12,10,8][k]*(k===1?Math.max(c*.3,e):b)*1.45;return R(X-36,400-h,72,h,'#E0B04A',{st:'#9A6F12',w:2})}).join('')+L(120,400,640,400,I,5)+(f>0?cross(276,105,RD,2.4,f):'')+gox(mkt(1.1),780,230,Math.max(.25,d))+(d>0?AR(320,250,690,200,GO,d*(1-f*.8),7):''))+W(322,350,'60 of 100',BR,e*(1-f),27),a1);}
+ if(a2>0){const w=S(2,.8),dm=x=>Math.max(x,w*.3);const a=P(2,'a chalk line on',1.6),q=Q(2,'Large freezers','The largest market','This country','The last twelve months'),b=P(2,'Whoever comes later stands',1.6),c=P(2,'sees the same picture',1.2);
+  s+=G(H('c1',R(560,50,250,220,'#D8C7A6',{st:I,w:6})+R(590,74,190,150,'#EAF4FA',{st:GO,w:9})+gox(fzr(0,0,1.3),640,216,q[0])+gox(mkt(.62),728,216,q[1])+gox(L(0,0,0,-74,I,4)+D('M0 -74q18 -10 34 0t34 0v26q-18 10 -34 0t-34 0Z',TE,{st:I,w:3}),716,152,q[2])+G([...Array(12).keys()].map(i=>{const r1=26,an=i/12*Math.PI*2-Math.PI/2+q[3]*2;return O(610+r1*Math.cos(an)*0+i*13.2,250,4.5,i%12<q[3]*12.1?GR:'#fff',{st:I,w:2})}).join(''),Math.max(.25,q[3]))+D(`M150 372Q${150+140*a} ${382+6*Math.sin(a*9)} ${150+300*a} 372`,'none',{st:'#fff',w:0})+[...Array(16).keys()].map(i=>i<a*16.5?L(150+i*19,371+(i%2),163+i*19,372-(i%3),'#8FB8D0',8,{cap:1}):'').join('')+kid(0,mix(230,215,b),366,1.7)+kid(4,mix(20,330,b),366,1.7,b)+D('M250 240L588 100M250 240L588 220','none',{st:GO,w:3,d:'9 8',o:a*(1-c)*.7})+D(`M${340} 240L588 100M340 240L588 220`,'none',{st:TE,w:4,d:'9 8',o:c}))+W(600,300,'the last twelve months',GR,q[3],21),a2);}
+ if(a3>0){const w=S(3,.8),dm=x=>Math.max(x,w*.3);const a=P(3,'One counts only large',1.2),b=P(3,'says ninety of a',1),c=P(3,'counts the repairs too',1.2),d=P(3,'says ninety-four',1),e=P(3,'Now they quarrel',1.6),f=P(3,'And both are right',1),g=P(3,'looked through different windows',1.4);
+  s+=G(H('d1',R(300,40,150,110,'#EAF4FA',{st:g>0?GO:I,w:5+4*g})+R(510,40,150,110,'#EAF4FA',{st:g>0?TE:I,w:5+4*g})+gox(fzr(0,0,1),375,144,a)+gox(fzr(0,0,1),556,144,c)+gox(D('M-24 0L10 -34M4 -44a14 14 0 1 0 16 16','none',{st:I,w:8,cap:1}),624,136,c)+kid(0,230+(e>0&&e<1||e===1&&f<.1?Math.sin(t*16)*4:0),380,1.9)+kid(3,730+(e>0&&f<.1?Math.sin(t*16+1)*4:0),380,1.9)+D(`M268 238L300 150M268 238L450 150`,'none',{st:GO,w:4,d:'9 8',o:Math.max(a*.6,g)})+D(`M692 238L510 150M692 238L660 150`,'none',{st:TE,w:4,d:'9 8',o:Math.max(c*.6,g)})+(e>0&&f<1?[0,1,2].map(i=>L(456+i*16,250+(i%2)*26,470+i*16,276-(i%2)*26,RD,6,{o:e*(1-f)})).join(''):''))+lab(330,290,'90',GO===0?I:BR,b,46)+lab(632,290,'94',TE,d,46),a3);}
+ if(a4>0){const w=S(4,.8),dm=x=>Math.max(x,w*.3);const a=P(4,'What happens in the',1),b=P(4,'what happens at the',1),c=P(4,'missing in the hall',1.2),d=P(4,'less is in the',2),e=P(4,'he needs papers',1.4);
+  s+=G(H('e1',at2(hll(0,520,250,250,c>0?30+92*6+99*c:-24+92*Math.min(5.9,(t-C.beats[4].t)*.75),6,{cols:6}),90,16,.8)+gox(R(-80,-10,160,80,'#5A6478',{st:I,w:5,r:8})+R(-80,40,160,60,'#7A8397',{st:I,w:5})+L(-20,70,20,70,GO,7),720,190,b)+[...Array(12).keys()].map(i=>coin(664+(i%6)*22,176-((i/6)|0)*22,'$',b*(i>=12-9*d?0:1),12)).join('')+D(`M510 ${236}Q590 300 640 240`,'none',{st:GO,w:8,o:Math.min(a,b)*(1-d*.7)})+[0,1,2,3,4,5,6].map(i=>gox(paper(.75,'',3),170+i*88+8*Math.sin(t*1.5+i),410-0*i,cl(e*8-i))).join(''))+W(120,60,'the hall',I,a,23)+W(690,322,'the till',I,b,23),a4);}
+ return s}});return {draw:function(t,C){return V3.stage(F,t,C)}}})());
+CONCEPTS['n10datapk']=Object.assign({"W": 960, "H": 440, "dur": 107.23, "beats": [{"t": 0.5, "name": "which papers", "cap": "Which papers?"}, {"t": 24.87, "name": "factory and ship", "cap": "Factory and ship"}, {"t": 43.53, "name": "shelf and belt", "cap": "Shelf and belt"}, {"t": 60.81, "name": "test and market", "cap": "Test and market"}, {"t": 82.27, "name": "on her desk", "cap": "The seventh lies on her desk"}], "cues": {}, "words": {"w": "Greta|builds|freezers|for|supermarkets|and|the|motor|in|each|one|comes|by|ship|Tom|needs|papers|But|which|ones|He|could|ask|for|hundreds|Instead|he|follows|one|motor|on|its|way|From|the|factory|to|the|market|And|at|each|stop|he|takes|one|paper|with|him|The|first|stop|the|factory|across|the|sea|Who|delivers|And|is|there|a|second|one|The|place|beside|it|is|empty|The|second|stop|the|ship|How|long|does|it|take|and|what|does|the|way|cost|The|third|the|shelf|How|many|motors|lie|there|And|for|how|many|days|are|they|enough|The|fourth|the|belt|How|many|freezers|does|it|manage|in|a|day|And|where|does|it|jam|The|fifth|the|test|Is|it|tight|or|does|air|come|out|What's|bad|flies|into|the|bin|The|sixth|the|market|Did|it|come|on|time|Did|all|of|them|come|One's|missing|And|that|costs|a|fine|The|seventh|lies|on|Greta's|own|desk|The|gray|line|is|what|she|guessed|The|red|line|is|what|really|came|Now|the|bag|is|full|Seven|papers|about|one|motor|He|asks|for|them|once|not|every|day|And|with|which|one|does|he|begin|That's|the|next|film", "t": [0.576, 0.951, 1.301, 1.851, 2.026, 3.126, 3.226, 3.326, 3.551, 3.826, 4.051, 4.276, 4.576, 4.826, 6.427, 6.752, 7.027, 8.953, 9.128, 9.378, 11.213, 11.363, 11.488, 11.763, 11.913, 13.8, 14.375, 14.5, 14.95, 15.175, 15.375, 15.65, 15.825, 17.452, 17.602, 17.752, 18.277, 18.352, 18.452, 20.253, 20.378, 20.528, 20.778, 21.428, 21.553, 21.878, 22.128, 22.453, 22.578, 24.958, 25.108, 25.383, 25.983, 26.083, 26.558, 26.908, 27.058, 28.687, 28.837, 30.928, 31.078, 31.253, 31.378, 31.578, 31.878, 33.486, 33.586, 33.911, 34.286, 34.386, 34.561, 36.439, 36.564, 36.914, 37.289, 37.439, 39.069, 39.319, 39.544, 39.669, 39.769, 40.344, 40.469, 40.619, 40.744, 40.844, 41.069, 43.633, 43.808, 44.133, 44.283, 46.066, 46.216, 46.466, 46.941, 47.166, 48.781, 48.931, 49.081, 49.256, 49.481, 49.831, 49.931, 50.131, 51.862, 52.012, 52.387, 52.487, 54.296, 54.421, 54.696, 55.221, 55.346, 55.446, 55.771, 55.846, 55.971, 57.697, 57.847, 57.972, 58.147, 58.272, 60.913, 61.063, 61.438, 61.588, 63.414, 63.564, 63.689, 64.164, 64.289, 64.514, 64.714, 64.889, 66.509, 66.784, 67.259, 67.634, 67.809, 67.909, 69.586, 69.736, 70.136, 70.236, 72.13, 72.255, 72.355, 72.48, 72.73, 74.567, 74.767, 74.942, 75.017, 75.217, 76.934, 77.259, 79.079, 79.179, 79.379, 79.629, 79.779, 82.313, 82.463, 82.988, 83.238, 83.438, 83.813, 84.038, 85.714, 85.814, 86.114, 86.464, 86.564, 86.714, 86.839, 88.599, 88.724, 88.949, 89.399, 89.549, 89.724, 89.999, 91.727, 91.977, 92.077, 92.327, 92.477, 94.228, 94.528, 95.203, 95.453, 95.678, 97.426, 97.601, 97.901, 98.026, 98.226, 98.801, 99.001, 99.301, 100.929, 101.054, 101.254, 101.504, 101.679, 101.829, 101.929, 103.755, 104.005, 104.08, 104.38]}, "mime": "audio/webm", "audio": "cxa55412249ad5", "thumb": {"beat": 2}, "say": "Greta builds freezers for supermarkets, and the motor in each one comes by ship. Tom needs papers. But which ones? He could ask for hundreds. Instead he follows one motor on its way. From the factory to the market. And at each stop, he takes one paper with him. The first stop, the factory across the sea. Who delivers? And is there a second one? The place beside it is empty. The second stop, the ship. How long does it take, and what does the way cost? The third, the shelf. How many motors lie there? And for how many days are they enough? The fourth, the belt. How many freezers does it manage in a day? And where does it jam? The fifth, the test. Is it tight, or does air come out? What's bad, flies into the bin. The sixth, the market. Did it come on time? Did all of them come? One's missing. And that costs a fine. The seventh lies on Greta's own desk. The gray line is what she guessed. The red line is what really came. Now the bag is full. Seven papers, about one motor. He asks for them once, not every day. And with which one does he begin? That's the next film."},(function(){const F=({slug:"n10datapk",title:"Follow the motor",
+scenes:[
+{"cap": "Which papers?", "say": "Greta builds freezers for supermarkets, and the motor in each one comes by ship. Tom needs papers. But which ones? He could ask for hundreds. Instead he follows one motor on its way. From the factory to the market. And at each stop, he takes one paper with him."},
+{"cap": "Factory and ship", "say": "The first stop, the factory across the sea. Who delivers? And is there a second one? The place beside it is empty. The second stop, the ship. How long does it take, and what does the way cost?"},
+{"cap": "Shelf and belt", "say": "The third, the shelf. How many motors lie there? And for how many days are they enough? The fourth, the belt. How many freezers does it manage in a day? And where does it jam?"},
+{"cap": "Test and market", "say": "The fifth, the test. Is it tight, or does air come out? What's bad, flies into the bin. The sixth, the market. Did it come on time? Did all of them come? One's missing. And that costs a fine."},
+{"cap": "The seventh lies on her desk", "say": "The seventh lies on Greta's own desk. The gray line is what she guessed. The red line is what really came. Now the bag is full. Seven papers, about one motor. He asks for them once, not every day. And with which one does he begin? That's the next film."}],
+cards:{
+a1:"A pile of hundreds of papers falls, and nobody would read it. One motor passes seven places, and each place knows only one part of the story. So seven papers are enough. The case is our own example.",
+b1:"One factory, and beside it an empty place. That empty place is the most important thing on the first paper. On the second stand days and dollars for the way. The case is our own example.",
+c1:"The shelf empties day by day, and the belt pulls freezers only as fast as its slowest place. The circle shows where they pile up. The numbers are our own example.",
+d1:"Bubbles mean, it leaks, so it goes into the bin. At the market two of three stand there, and the third costs a fine. The case is our own example.",
+e1:"The gray line is Greta's guess, the red one the truth, and it's steeper. The seven papers lie around the one motor that connects them. The case is our own example."},
+draw(t,C){const {I,MU,GR,RD,GO,BL,PU,LI,TE,cl,mix,R,L,O,D,T,G,at2,H,TM,OPB,mk,tick,cross,maker,scan,bigscan,clinic,hosp,office,ware,factory,heart,exam,pr,report,sheet,cal,bill,ph,lap,srv,notes,scis,baby,waves,lab,tx,bar,line,xray,globe,gel,paper,permit,dots,frg,mkt,cloud:cld,sun,kv,hll,fzr,mtr,shy,cbk,vbr,hbr,gox,ltx,nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK,mnt,hut,soup,flk,stov,log,loaf,bed,sld}=V3,{P,S}=mk(t,C),Q=(n,...a)=>a.map(x=>P(n,x,.8)),OR="#C2703A",coin=(x,y,t,o=1,r=14)=>O(x,y,r,'#E0B04A',{st:'#9A6F12',w:2,o})+lab(x,y+r*.4,t||'$','#7A5708',o,r*1.2),van=V3.van,PK="#B05A6E",BR="#8A5E0C",RC=[PU,"#C2703A",BL,"#7C8698"],RN=["Rota","Wardline","MediShift","spreadsheet"],B1="#F9DDE3",B2="#C5D8EC";let s="";const e1=S(1,.9),e2=S(2,.9),e3=S(3,.9),e4=S(4,.9),a0=1-e1,a1=e1*(1-e2),a2=e2*(1-e3),a3=e3*(1-e4),a4=e4;
+ if(a0>0){const w=P(0,'Tom needs papers',.8),dm=x=>Math.max(x,w*.3);const road=(cam,k,z={})=>{const st=[200,640,1100,1570,2060,2520,2980],sh=(z.sh||0),n=k.filter(v=>v>=1).length;let g='';
+g+=R(-400,372,3900,10,'#8E9AAF')+R(420,330,440,44,'#CFE3EE')+[0,1,2,3,4,5,6,7,8,9,10].map(i=>D(`M${430+i*39} ${340+3*Math.sin(t*2+i)}q10 -8 20 0t20 0`,'none',{st:'#8FB8D0',w:4})).join('');
+g+=at2(factory('#C9A27E'),200,370,1.15)+R(324,290,84,78,'none',{st:RD,w:5,d:'9 7',o:z.sec||0});
+g+=shy(mix(520,760,sh),344+3*Math.sin(t*2),1.15)+(z.way?[0,1,2,3,4,5].map(i=>i<z.way*6.2?coin(520+i*44,250+10*Math.sin(i),'$',1,13):'').join(''):'');
+g+=R(1010,150,190,150,'#F3E9D6',{st:I,w:5})+[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>i<(z.mot===undefined?12:12-Math.floor(z.mot*9))?mtr(1042+(i%4)*42,190+((i/4)|0)*46,.62):'').join('')+R(1018,300,10,72,I)+R(1182,300,10,72,I);
+g+=at2(hll(0,420,250,210,z.belt===undefined?-24+(t*26)%92:z.belt,99,{cols:1,slots:1}),1400,150,.82);
+g+=R(1960,170,150,202,'#DDEFF7',{st:I,w:7})+fzr(2035,360,1.35)+(z.leak?[0,1,2,3].map(i=>O(2080+i*5,300-((t*40+i*26)%110),5,'none',{st:BL,w:3,o:z.leak})).join(''):'')+D('M2150 300H2220L2212 372H2158Z',MU,{st:I,w:4})+(z.bin?fzr(2186,mix(180,330,z.bin),.6,z.bin<1?1:.35):'');
+g+=at2(mkt(1.7),2600,370)+at2(van(TE),mix(2330,2460,z.van||0),370,1.2)+[0,1,2].map(i=>i<2?fzr(2560+i*44,366,.55,z.van||0):R(2632,322,36,46,'none',{st:RD,w:4,d:'6 5',o:z.gap||0})).join('')+(z.fine?coin(mix(2600,2470,z.fine),mix(250,230,z.fine),'$',1,18):'');
+g+=R(2920,290,220,12,BR,{st:I,w:3})+R(2932,302,10,70,BR)+R(3118,302,10,70,BR)+at2(V3.pr({i:3}),3180,372,1.35)+D('M2940 262L3000 240L3060 220L3110 200','none',{st:MU,w:6,d:'9 7',o:z.gu||.15})+D('M2940 262L3000 226L3060 176L3110 130','none',{st:RD,w:7,o:z.re||.08});
+g=`<g transform="translate(${480-cam} 0)">${g}</g>`;
+g+=k.map((v,i)=>{if(v<=0||v>=1)return '';const x0=st[i]-cam+480,y0=200;return at2(paper(.9,'',3),mix(x0,214,v),mix(y0,322,v)-70*Math.sin(v*Math.PI),1,v*20)}).join('');
+g+=kid(0,170,412,1.5)+[...Array(n).keys()].map(i=>R(198+i*4,300-(i%3)*3,26,34,'#fff',{st:I,w:2.5})).join('')+R(192,322,58,46,'#9A6B3C',{st:I,w:4,r:8})+D('M204 324L186 292','none',{st:'#9A6B3C',w:6});return g};const a=P(0,'could ask for hundreds',1.4),b=P(0,'follows one motor on',1),c=P(0,'From the factory to',3.4),d=P(0,'he takes one paper',1.6);const mm=P(0,'and the motor in',1);s+=G(at2(V3.pr({i:3}),72,190,.95)+fzr(145,190,1)+fzr(222,190,1)+G(shy(330,186,.95,1),mm)+mtr(330,142,.8,mm)+G(H('a1',[...Array(26).keys()].map(i=>{const u=cl(a*30-i);return u<=0?'':gox(paper(.62,'',2),490+(i%9)*40+(i*7)%9,mix(-20,150-((i/9)|0)*8+(i*13)%22,u),u*(1-b))}).join('')+D('M120 392H850','none',{st:MU,w:5,o:Math.max(.2,b)})+[0,1,2,3,4,5,6].map(i=>gox([factory('#C9A27E'),at2(shy(0,0,1),0,0),R(-30,-50,60,34,'#F3E9D6',{st:I,w:4})+mtr(0,-24,.7)+R(-26,-16,5,16,I)+R(21,-16,5,16,I),R(-40,-10,80,8,'#5A6478',{st:I,w:3})+fzr(-14,-10,.42)+fzr(18,-10,.42),R(-24,-60,48,60,'#DDEFF7',{st:I,w:4})+fzr(0,-5,.5),mkt(.62),R(-34,-24,68,6,BR,{st:I,w:3})+R(-30,-18,5,18,BR)+R(25,-18,5,18,BR)][i],150+i*112,388,cl(c*8-i),i===0?.5:i===1?.72:1)+G(at2(paper(.42,'',2),150+i*112,316),cl(d*8-i))).join('')+(b>0?mtr(mix(150,822,c),414,.6,b,RD):'')),w),a0);}
+ /*ZM*/if(a0>0){const z=1-P(0,'Tom needs papers',1.2),k=1+0.80*z;s=`<g transform="translate(${220+260*z} ${125+95*z}) scale(${k}) translate(-220 -125)">${s}</g>`}
+ if(a1>0){const w=S(1,.8),dm=x=>Math.max(x,w*.3);const road=(cam,k,z={})=>{const st=[200,640,1100,1570,2060,2520,2980],sh=(z.sh||0),n=k.filter(v=>v>=1).length;let g='';
+g+=R(-400,372,3900,10,'#8E9AAF')+R(420,330,440,44,'#CFE3EE')+[0,1,2,3,4,5,6,7,8,9,10].map(i=>D(`M${430+i*39} ${340+3*Math.sin(t*2+i)}q10 -8 20 0t20 0`,'none',{st:'#8FB8D0',w:4})).join('');
+g+=at2(factory('#C9A27E'),200,370,1.15)+R(324,290,84,78,'none',{st:RD,w:5,d:'9 7',o:z.sec||0});
+g+=shy(mix(520,760,sh),344+3*Math.sin(t*2),1.15)+(z.way?[0,1,2,3,4,5].map(i=>i<z.way*6.2?coin(520+i*44,250+10*Math.sin(i),'$',1,13):'').join(''):'');
+g+=R(1010,150,190,150,'#F3E9D6',{st:I,w:5})+[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>i<(z.mot===undefined?12:12-Math.floor(z.mot*9))?mtr(1042+(i%4)*42,190+((i/4)|0)*46,.62):'').join('')+R(1018,300,10,72,I)+R(1182,300,10,72,I);
+g+=at2(hll(0,420,250,210,z.belt===undefined?-24+(t*26)%92:z.belt,99,{cols:1,slots:1}),1400,150,.82);
+g+=R(1960,170,150,202,'#DDEFF7',{st:I,w:7})+fzr(2035,360,1.35)+(z.leak?[0,1,2,3].map(i=>O(2080+i*5,300-((t*40+i*26)%110),5,'none',{st:BL,w:3,o:z.leak})).join(''):'')+D('M2150 300H2220L2212 372H2158Z',MU,{st:I,w:4})+(z.bin?fzr(2186,mix(180,330,z.bin),.6,z.bin<1?1:.35):'');
+g+=at2(mkt(1.7),2600,370)+at2(van(TE),mix(2330,2460,z.van||0),370,1.2)+[0,1,2].map(i=>i<2?fzr(2560+i*44,366,.55,z.van||0):R(2632,322,36,46,'none',{st:RD,w:4,d:'6 5',o:z.gap||0})).join('')+(z.fine?coin(mix(2600,2470,z.fine),mix(250,230,z.fine),'$',1,18):'');
+g+=R(2920,290,220,12,BR,{st:I,w:3})+R(2932,302,10,70,BR)+R(3118,302,10,70,BR)+at2(V3.pr({i:3}),3180,372,1.35)+D('M2940 262L3000 240L3060 220L3110 200','none',{st:MU,w:6,d:'9 7',o:z.gu||.15})+D('M2940 262L3000 226L3060 176L3110 130','none',{st:RD,w:7,o:z.re||.08});
+g=`<g transform="translate(${480-cam} 0)">${g}</g>`;
+g+=k.map((v,i)=>{if(v<=0||v>=1)return '';const x0=st[i]-cam+480,y0=200;return at2(paper(.9,'',3),mix(x0,214,v),mix(y0,322,v)-70*Math.sin(v*Math.PI),1,v*20)}).join('');
+g+=kid(0,170,412,1.5)+[...Array(n).keys()].map(i=>R(198+i*4,300-(i%3)*3,26,34,'#fff',{st:I,w:2.5})).join('')+R(192,322,58,46,'#9A6B3C',{st:I,w:4,r:8})+D('M204 324L186 292','none',{st:'#9A6B3C',w:6});return g};const s2=P(1,'The place beside it',1),k1=P(1,'beside it is empty',1.4),m=P(1,'The second stop the',1.6),l=P(1,'How long does it',3),y=P(1,'what does the way',1.2),k2=P(1,'does the way cost',1.6);
+  s+=G(H('b1',road(mix(mix(470,300,S(1,1.2)),700,m),[k1,k2,0,0,0,0,0],{sec:s2,sh:l,way:y})+gox(clk(0,0,40,Math.PI*3*l),480,90,m)),a1);}
+ if(a2>0){const w=S(2,.8),dm=x=>Math.max(x,w*.3);const road=(cam,k,z={})=>{const st=[200,640,1100,1570,2060,2520,2980],sh=(z.sh||0),n=k.filter(v=>v>=1).length;let g='';
+g+=R(-400,372,3900,10,'#8E9AAF')+R(420,330,440,44,'#CFE3EE')+[0,1,2,3,4,5,6,7,8,9,10].map(i=>D(`M${430+i*39} ${340+3*Math.sin(t*2+i)}q10 -8 20 0t20 0`,'none',{st:'#8FB8D0',w:4})).join('');
+g+=at2(factory('#C9A27E'),200,370,1.15)+R(324,290,84,78,'none',{st:RD,w:5,d:'9 7',o:z.sec||0});
+g+=shy(mix(520,760,sh),344+3*Math.sin(t*2),1.15)+(z.way?[0,1,2,3,4,5].map(i=>i<z.way*6.2?coin(520+i*44,250+10*Math.sin(i),'$',1,13):'').join(''):'');
+g+=R(1010,150,190,150,'#F3E9D6',{st:I,w:5})+[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>i<(z.mot===undefined?12:12-Math.floor(z.mot*9))?mtr(1042+(i%4)*42,190+((i/4)|0)*46,.62):'').join('')+R(1018,300,10,72,I)+R(1182,300,10,72,I);
+g+=at2(hll(0,420,250,210,z.belt===undefined?-24+(t*26)%92:z.belt,99,{cols:1,slots:1}),1400,150,.82);
+g+=R(1960,170,150,202,'#DDEFF7',{st:I,w:7})+fzr(2035,360,1.35)+(z.leak?[0,1,2,3].map(i=>O(2080+i*5,300-((t*40+i*26)%110),5,'none',{st:BL,w:3,o:z.leak})).join(''):'')+D('M2150 300H2220L2212 372H2158Z',MU,{st:I,w:4})+(z.bin?fzr(2186,mix(180,330,z.bin),.6,z.bin<1?1:.35):'');
+g+=at2(mkt(1.7),2600,370)+at2(van(TE),mix(2330,2460,z.van||0),370,1.2)+[0,1,2].map(i=>i<2?fzr(2560+i*44,366,.55,z.van||0):R(2632,322,36,46,'none',{st:RD,w:4,d:'6 5',o:z.gap||0})).join('')+(z.fine?coin(mix(2600,2470,z.fine),mix(250,230,z.fine),'$',1,18):'');
+g+=R(2920,290,220,12,BR,{st:I,w:3})+R(2932,302,10,70,BR)+R(3118,302,10,70,BR)+at2(V3.pr({i:3}),3180,372,1.35)+D('M2940 262L3000 240L3060 220L3110 200','none',{st:MU,w:6,d:'9 7',o:z.gu||.15})+D('M2940 262L3000 226L3060 176L3110 130','none',{st:RD,w:7,o:z.re||.08});
+g=`<g transform="translate(${480-cam} 0)">${g}</g>`;
+g+=k.map((v,i)=>{if(v<=0||v>=1)return '';const x0=st[i]-cam+480,y0=200;return at2(paper(.9,'',3),mix(x0,214,v),mix(y0,322,v)-70*Math.sin(v*Math.PI),1,v*20)}).join('');
+g+=kid(0,170,412,1.5)+[...Array(n).keys()].map(i=>R(198+i*4,300-(i%3)*3,26,34,'#fff',{st:I,w:2.5})).join('')+R(192,322,58,46,'#9A6B3C',{st:I,w:4,r:8})+D('M204 324L186 292','none',{st:'#9A6B3C',w:6});return g};const a=P(2,'How many motors lie',1),b=P(2,'for how many days',2.2),k3=P(2,'are they enough',1.5),m=P(2,'The fourth the belt',1.6),c=P(2,'How many freezers does',2.6),j=P(2,'where does it jam',1),k4=P(2,'does it jam',1.6);
+  s+=G(H('c1',road(mix(mix(700,1100,S(2,1.3)),1570,m),[1,1,k3,k4,0,0,0],{mot:b,sh:1,belt:c>0?-24+92*2.6*c:-24})+(a>0&&m<.5?[...Array(9).keys()].map(i=>R(402+i*19,112,14,22,i<b*9?OR:'none',{st:OR,w:2.5})).join(''):'')+(j>0?O(478,300,60,'none',{st:RD,w:7,o:j}):''))+W(400,98,'one bar = one day',BR,a*(1-m*2),19),a2);}
+ if(a3>0){const w=S(3,.8),dm=x=>Math.max(x,w*.3);const road=(cam,k,z={})=>{const st=[200,640,1100,1570,2060,2520,2980],sh=(z.sh||0),n=k.filter(v=>v>=1).length;let g='';
+g+=R(-400,372,3900,10,'#8E9AAF')+R(420,330,440,44,'#CFE3EE')+[0,1,2,3,4,5,6,7,8,9,10].map(i=>D(`M${430+i*39} ${340+3*Math.sin(t*2+i)}q10 -8 20 0t20 0`,'none',{st:'#8FB8D0',w:4})).join('');
+g+=at2(factory('#C9A27E'),200,370,1.15)+R(324,290,84,78,'none',{st:RD,w:5,d:'9 7',o:z.sec||0});
+g+=shy(mix(520,760,sh),344+3*Math.sin(t*2),1.15)+(z.way?[0,1,2,3,4,5].map(i=>i<z.way*6.2?coin(520+i*44,250+10*Math.sin(i),'$',1,13):'').join(''):'');
+g+=R(1010,150,190,150,'#F3E9D6',{st:I,w:5})+[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>i<(z.mot===undefined?12:12-Math.floor(z.mot*9))?mtr(1042+(i%4)*42,190+((i/4)|0)*46,.62):'').join('')+R(1018,300,10,72,I)+R(1182,300,10,72,I);
+g+=at2(hll(0,420,250,210,z.belt===undefined?-24+(t*26)%92:z.belt,99,{cols:1,slots:1}),1400,150,.82);
+g+=R(1960,170,150,202,'#DDEFF7',{st:I,w:7})+fzr(2035,360,1.35)+(z.leak?[0,1,2,3].map(i=>O(2080+i*5,300-((t*40+i*26)%110),5,'none',{st:BL,w:3,o:z.leak})).join(''):'')+D('M2150 300H2220L2212 372H2158Z',MU,{st:I,w:4})+(z.bin?fzr(2186,mix(180,330,z.bin),.6,z.bin<1?1:.35):'');
+g+=at2(mkt(1.7),2600,370)+at2(van(TE),mix(2330,2460,z.van||0),370,1.2)+[0,1,2].map(i=>i<2?fzr(2560+i*44,366,.55,z.van||0):R(2632,322,36,46,'none',{st:RD,w:4,d:'6 5',o:z.gap||0})).join('')+(z.fine?coin(mix(2600,2470,z.fine),mix(250,230,z.fine),'$',1,18):'');
+g+=R(2920,290,220,12,BR,{st:I,w:3})+R(2932,302,10,70,BR)+R(3118,302,10,70,BR)+at2(V3.pr({i:3}),3180,372,1.35)+D('M2940 262L3000 240L3060 220L3110 200','none',{st:MU,w:6,d:'9 7',o:z.gu||.15})+D('M2940 262L3000 226L3060 176L3110 130','none',{st:RD,w:7,o:z.re||.08});
+g=`<g transform="translate(${480-cam} 0)">${g}</g>`;
+g+=k.map((v,i)=>{if(v<=0||v>=1)return '';const x0=st[i]-cam+480,y0=200;return at2(paper(.9,'',3),mix(x0,214,v),mix(y0,322,v)-70*Math.sin(v*Math.PI),1,v*20)}).join('');
+g+=kid(0,170,412,1.5)+[...Array(n).keys()].map(i=>R(198+i*4,300-(i%3)*3,26,34,'#fff',{st:I,w:2.5})).join('')+R(192,322,58,46,'#9A6B3C',{st:I,w:4,r:8})+D('M204 324L186 292','none',{st:'#9A6B3C',w:6});return g};const a=P(3,'does air come out',1),b=P(3,'flies into the bin',1.4),k5=P(3,'into the bin',1.8),m=P(3,'The sixth the market',1.6),c=P(3,'Did it come on',1.4),d=P(3,'Did all of them',1),e=P(3,'that costs a fine',1.4),k6=P(3,'costs a fine',1.7);
+  s+=G(H('d1',road(mix(mix(1570,2090,S(3,1.3)),2540,m),[1,1,1,1,k5,k6,0],{sh:1,leak:a,bin:b,van:c,gap:d,fine:e})),a3);}
+ if(a4>0){const w=S(4,.8),dm=x=>Math.max(x,w*.3);const road=(cam,k,z={})=>{const st=[200,640,1100,1570,2060,2520,2980],sh=(z.sh||0),n=k.filter(v=>v>=1).length;let g='';
+g+=R(-400,372,3900,10,'#8E9AAF')+R(420,330,440,44,'#CFE3EE')+[0,1,2,3,4,5,6,7,8,9,10].map(i=>D(`M${430+i*39} ${340+3*Math.sin(t*2+i)}q10 -8 20 0t20 0`,'none',{st:'#8FB8D0',w:4})).join('');
+g+=at2(factory('#C9A27E'),200,370,1.15)+R(324,290,84,78,'none',{st:RD,w:5,d:'9 7',o:z.sec||0});
+g+=shy(mix(520,760,sh),344+3*Math.sin(t*2),1.15)+(z.way?[0,1,2,3,4,5].map(i=>i<z.way*6.2?coin(520+i*44,250+10*Math.sin(i),'$',1,13):'').join(''):'');
+g+=R(1010,150,190,150,'#F3E9D6',{st:I,w:5})+[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>i<(z.mot===undefined?12:12-Math.floor(z.mot*9))?mtr(1042+(i%4)*42,190+((i/4)|0)*46,.62):'').join('')+R(1018,300,10,72,I)+R(1182,300,10,72,I);
+g+=at2(hll(0,420,250,210,z.belt===undefined?-24+(t*26)%92:z.belt,99,{cols:1,slots:1}),1400,150,.82);
+g+=R(1960,170,150,202,'#DDEFF7',{st:I,w:7})+fzr(2035,360,1.35)+(z.leak?[0,1,2,3].map(i=>O(2080+i*5,300-((t*40+i*26)%110),5,'none',{st:BL,w:3,o:z.leak})).join(''):'')+D('M2150 300H2220L2212 372H2158Z',MU,{st:I,w:4})+(z.bin?fzr(2186,mix(180,330,z.bin),.6,z.bin<1?1:.35):'');
+g+=at2(mkt(1.7),2600,370)+at2(van(TE),mix(2330,2460,z.van||0),370,1.2)+[0,1,2].map(i=>i<2?fzr(2560+i*44,366,.55,z.van||0):R(2632,322,36,46,'none',{st:RD,w:4,d:'6 5',o:z.gap||0})).join('')+(z.fine?coin(mix(2600,2470,z.fine),mix(250,230,z.fine),'$',1,18):'');
+g+=R(2920,290,220,12,BR,{st:I,w:3})+R(2932,302,10,70,BR)+R(3118,302,10,70,BR)+at2(V3.pr({i:3}),3180,372,1.35)+D('M2940 262L3000 240L3060 220L3110 200','none',{st:MU,w:6,d:'9 7',o:z.gu||.15})+D('M2940 262L3000 226L3060 176L3110 130','none',{st:RD,w:7,o:z.re||.08});
+g=`<g transform="translate(${480-cam} 0)">${g}</g>`;
+g+=k.map((v,i)=>{if(v<=0||v>=1)return '';const x0=st[i]-cam+480,y0=200;return at2(paper(.9,'',3),mix(x0,214,v),mix(y0,322,v)-70*Math.sin(v*Math.PI),1,v*20)}).join('');
+g+=kid(0,170,412,1.5)+[...Array(n).keys()].map(i=>R(198+i*4,300-(i%3)*3,26,34,'#fff',{st:I,w:2.5})).join('')+R(192,322,58,46,'#9A6B3C',{st:I,w:4,r:8})+D('M204 324L186 292','none',{st:'#9A6B3C',w:6});return g};const a=P(4,'is what she guessed',1.2),b=P(4,'is what really came',1.2),k7=P(4,'Now the bag is',1.2),c=P(4,'Seven papers about one',1.8),d=P(4,'not every day',1),e=P(4,'with which one does',1.6);
+  s+=G(H('e1',G(road(mix(2540,2960,S(4,1.3)),[1,1,1,1,1,1,k7],{sh:1,van:1,gap:1,gu:a,re:b}),1-c)+(c>0?[0,1,2,3,4,5,6].map(i=>{const an=(-60+i*20)*Math.PI/180,u=cl(c*8-i),jump=e>0?18*Math.max(0,Math.sin(t*4-i*.9)):0;return G(at2(paper(1.15,'',3)+at2([()=>at2(factory('#C9A27E'),0,0,.3),()=>shy(0,-4,.42),()=>mtr(0,0,.6),()=>R(-22,-6,44,6,'#5A6478')+fzr(0,-6,.3),()=>fzr(0,0,.36),()=>mkt(.34),()=>D('M-18 -4L-4 -12L16 -26','none',{st:RD,w:4})][i](),0,-22),mix(480,480+330*Math.sin(an)*1.02,u),mix(330,330-150*(Math.cos(an)-.45)*1.5,u)-jump,1),u)}).join('')+mtr(480,395,1.5,c,RD):'')+(d>0?G(cal('DAY','1',GO,70),d).replace(/^<g/,'<g transform="translate(800 70)"'):''))+W(180,60,'',I,0),a4);}
+ return s}});return {draw:function(t,C){return V3.stage(F,t,C)}}})());
+CONCEPTS['n10service']=Object.assign({"W": 960, "H": 440, "dur": 116.65, "beats": [{"t": 0.5, "name": "an empty spot", "cap": "An empty spot"}, {"t": 27.24, "name": "four times why", "cap": "Four times why"}, {"t": 50.17, "name": "forty lines", "cap": "Forty lines on the wall"}, {"t": 71.91, "name": "what it does", "cap": "What the empty spot does"}, {"t": 91.96, "name": "where it begins", "cap": "Pull at the right end"}], "cues": {}, "words": {"w": "Greta|builds|freezers|for|supermarkets|and|the|motor|in|each|one|comes|by|ship|Tom|has|his|seven|papers|And|he|begins|at|the|end|in|the|market|There's|an|empty|spot|The|market|doesn't|care|about|ships|It|only|sees|the|freezer|isn't|there|So|Tom|asks|a|single|word|Why|Why|is|it|missing|The|truck|came|without|it|Why|It|never|left|the|hall|Why|There|was|no|motor|on|the|shelf|Why|The|ship|came|late|Four|times|why|and|he|stands|where|it|began|How|often|does|that|happen|Of|twenty|markets|one|is|waiting|And|how|long|already|The|oldest|has|been|waiting|for|forty|days|She|draws|a|line|on|the|wall|each|day|This|is|called|a|backorder|which|means|something|that|was|ordered|but|hasn't|come|yet|And|what|does|the|empty|spot|do|First|one|ice|cream|less|is|sold|Then|the|market|wants|a|fine|Then|it|wants|a|discount|And|one|morning|a|freezer|from|somebody|else|stands|there|Now|the|spot|is|full|and|Greta|is|out|So|one|mustn't|repair|at|the|truck|One|repairs|where|the|thread|begins|Tom|puts|more|motors|on|the|shelf|The|belt|runs|The|truck|is|full|The|spot|is|full|and|the|money|comes|back|How|good|a|delivery|is|one|can|also|count|That's|the|next|film", "t": [0.576, 0.951, 1.301, 1.851, 2.026, 3.126, 3.226, 3.326, 3.551, 3.826, 4.051, 4.276, 4.576, 4.826, 6.424, 6.749, 6.899, 7.124, 7.449, 9.397, 9.497, 9.597, 9.972, 10.047, 10.222, 10.472, 10.822, 10.922, 12.727, 12.877, 13.077, 13.452, 15.25, 15.35, 15.775, 16.05, 16.275, 16.575, 18.31, 18.435, 18.735, 19.335, 19.46, 19.71, 20.06, 21.682, 21.832, 22.157, 22.382, 22.557, 22.907, 24.671, 27.346, 27.621, 27.721, 27.821, 29.665, 29.79, 30.115, 30.365, 30.715, 32.27, 34.135, 34.285, 34.56, 34.785, 34.885, 36.612, 38.476, 38.576, 38.776, 39.001, 39.226, 39.476, 39.626, 41.358, 43.248, 43.398, 43.648, 43.848, 45.664, 45.939, 46.314, 46.914, 47.014, 47.139, 47.464, 47.589, 47.664, 50.263, 50.538, 50.863, 51.013, 51.213, 52.999, 53.149, 53.424, 54.024, 54.149, 54.299, 56.119, 56.269, 56.494, 56.769, 58.535, 58.71, 59.185, 59.385, 59.585, 59.935, 60.11, 60.41, 62.171, 62.321, 62.546, 62.671, 62.946, 63.146, 63.246, 63.571, 63.846, 65.437, 65.662, 65.812, 66.037, 66.162, 66.987, 67.212, 67.512, 67.862, 67.962, 68.162, 68.887, 69.037, 69.362, 69.612, 72.023, 72.173, 72.323, 72.473, 72.623, 72.948, 73.298, 74.955, 75.455, 75.68, 75.93, 76.155, 76.38, 76.505, 78.221, 78.446, 78.546, 78.921, 79.071, 79.221, 80.978, 81.103, 81.203, 81.428, 81.553, 83.437, 83.587, 83.787, 84.112, 84.612, 85.012, 85.212, 85.562, 85.787, 86.137, 87.734, 87.959, 88.059, 88.334, 88.484, 88.984, 89.109, 89.484, 89.609, 92.076, 92.226, 92.451, 92.801, 93.176, 93.251, 93.351, 95.072, 95.347, 95.847, 95.972, 96.097, 96.397, 98.21, 98.535, 98.785, 98.96, 99.285, 99.485, 99.635, 101.337, 101.437, 101.737, 103.536, 103.636, 103.886, 104.061, 105.774, 105.899, 106.224, 106.399, 106.924, 107.024, 107.124, 107.424, 107.724, 109.388, 109.613, 109.688, 109.813, 110.288, 110.788, 110.988, 111.088, 111.438, 113.173, 113.423, 113.498, 113.798]}, "mime": "audio/webm", "audio": "cx7bc1068a3272", "thumb": {"beat": 2}, "say": "Greta builds freezers for supermarkets, and the motor in each one comes by ship. Tom has his seven papers. And he begins at the end, in the market. There's an empty spot. The market doesn't care about ships. It only sees, the freezer isn't there. So Tom asks a single word. Why? Why is it missing? The truck came without it. Why? It never left the hall. Why? There was no motor on the shelf. Why? The ship came late. Four times why, and he stands where it began. How often does that happen? Of twenty markets, one is waiting. And how long already? The oldest has been waiting for forty days. She draws a line on the wall each day. This is called a backorder, which means something that was ordered, but hasn't come yet. And what does the empty spot do? First, one ice cream less is sold. Then the market wants a fine. Then it wants a discount. And one morning, a freezer from somebody else stands there. Now the spot is full, and Greta is out. So one mustn't repair at the truck. One repairs where the thread begins. Tom puts more motors on the shelf. The belt runs. The truck is full. The spot is full, and the money comes back. How good a delivery is, one can also count. That's the next film."},(function(){const F=({slug:"n10service",title:"Four times why",
+scenes:[
+{"cap": "An empty spot", "say": "Greta builds freezers for supermarkets, and the motor in each one comes by ship. Tom has his seven papers. And he begins at the end, in the market. There's an empty spot. The market doesn't care about ships. It only sees, the freezer isn't there. So Tom asks a single word. Why?"},
+{"cap": "Four times why", "say": "Why is it missing? The truck came without it. Why? It never left the hall. Why? There was no motor on the shelf. Why? The ship came late. Four times why, and he stands where it began."},
+{"cap": "Forty lines on the wall", "say": "How often does that happen? Of twenty markets, one is waiting. And how long already? The oldest has been waiting for forty days. She draws a line on the wall each day. This is called a backorder, which means something that was ordered, but hasn't come yet."},
+{"cap": "What the empty spot does", "say": "And what does the empty spot do? First, one ice cream less is sold. Then the market wants a fine. Then it wants a discount. And one morning, a freezer from somebody else stands there. Now the spot is full, and Greta is out."},
+{"cap": "Pull at the right end", "say": "So one mustn't repair at the truck. One repairs where the thread begins. Tom puts more motors on the shelf. The belt runs. The truck is full. The spot is full, and the money comes back. How good a delivery is, one can also count. That's the next film."}],
+cards:{
+a1:"Four spots for freezers, one of them is empty. For the market, the ship, the harbor and the hall don't exist. That's why one begins with what the customer sees. The case is our own example.",
+b1:"Four steps back along the red thread, truck, hall, shelf, ship. The fault shows at the right end, but it began at the left end. Whoever stops at the first why, blames the driver. The case is our own example.",
+c1:"One of 20 is 5 of 100, that sounds harmless. Forty lines on a wall don't sound harmless. So one always looks at both, how many wait, and how long. The numbers are our own example.",
+d1:"The coins fall in four steps, one, then three, then four, and in the end all of them. The last step isn't frequent, but it's the largest. The case is our own example.",
+e1:"Shelf, belt, truck, spot. If one repairs at the beginning, all the rest repairs itself, one after another. The money comes last. The case is our own example."},
+draw(t,C){const {I,MU,GR,RD,GO,BL,PU,LI,TE,cl,mix,R,L,O,D,T,G,at2,H,TM,OPB,mk,tick,cross,maker,scan,bigscan,clinic,hosp,office,ware,factory,heart,exam,pr,report,sheet,cal,bill,ph,lap,srv,notes,scis,baby,waves,lab,tx,bar,line,xray,globe,gel,paper,permit,dots,frg,mkt,cloud:cld,sun,kv,hll,fzr,mtr,shy,cbk,vbr,hbr,gox,ltx,nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK,mnt,hut,soup,flk,stov,log,loaf,bed,sld}=V3,{P,S}=mk(t,C),Q=(n,...a)=>a.map(x=>P(n,x,.8)),OR="#C2703A",coin=(x,y,t,o=1,r=14)=>O(x,y,r,'#E0B04A',{st:'#9A6F12',w:2,o})+lab(x,y+r*.4,t||'$','#7A5708',o,r*1.2),van=V3.van,PK="#B05A6E",BR="#8A5E0C",RC=[PU,"#C2703A",BL,"#7C8698"],RN=["Rota","Wardline","MediShift","spreadsheet"],B1="#F9DDE3",B2="#C5D8EC";let s="";const e1=S(1,.9),e2=S(2,.9),e3=S(3,.9),e4=S(4,.9),a0=1-e1,a1=e1*(1-e2),a2=e2*(1-e3),a3=e3*(1-e4),a4=e4;
+ if(a0>0){const w=P(0,'Tom has his seven',.8),dm=x=>Math.max(x,w*.3);const a=P(0,'at the end in',1.2),b=P(0,'an empty spot',1),c=P(0,'care about ships',1.2),d=P(0,'It only sees the',1.4),e=P(0,'asks a single word',1);const mm=P(0,'and the motor in',1);s+=G(at2(V3.pr({i:3}),72,190,.95)+fzr(145,190,1)+fzr(222,190,1)+G(shy(330,186,.95,1),mm)+mtr(330,142,.8,mm)+G(H('a1',R(470,60,390,250,'#F6EBD3',{st:I,w:6,o:dm(a)})+R(470,60,390,34,TE,{st:I,w:6,o:dm(a)})+[0,1,2,3].map(i=>i===2?R(666,170,76,130,'none',{st:RD,w:5+3*Math.max(0,Math.sin(t*5))*d,d:'9 7',o:dm(b)}):fzr(520+i*92,300,1.25,dm(a))).join('')+G(shy(600,130,.7,1),c*(1-d))+G(L(560,140,640,100,RD,7),Math.max(0,c*2-1)*(1-d))+kid(0,420,385,1.55)+(e>0?D('M452 236q14 -46 60 -40q44 6 40 40q-2 24 -30 24h-30l-24 14l4 -18q-18 -4 -20 -20Z','#fff',{st:I,w:4,o:e*0}):''))+W(692,250,'?',RD,e,64),w),a0);}
+ /*ZM*/if(a0>0){const z=1-P(0,'Tom has his seven',1.2),k=1+0.80*z;s=`<g transform="translate(${220+260*z} ${125+95*z}) scale(${k}) translate(-220 -125)">${s}</g>`}
+ if(a1>0){const w=S(1,.8),dm=x=>Math.max(x,w*.3);const road=(cam,k,z={})=>{const st=[200,640,1100,1570,2060,2520,2980],sh=(z.sh||0),n=k.filter(v=>v>=1).length;let g='';
+g+=R(-400,372,3900,10,'#8E9AAF')+R(420,330,440,44,'#CFE3EE')+[0,1,2,3,4,5,6,7,8,9,10].map(i=>D(`M${430+i*39} ${340+3*Math.sin(t*2+i)}q10 -8 20 0t20 0`,'none',{st:'#8FB8D0',w:4})).join('');
+g+=at2(factory('#C9A27E'),200,370,1.15)+R(324,290,84,78,'none',{st:RD,w:5,d:'9 7',o:z.sec||0});
+g+=shy(mix(520,760,sh),344+3*Math.sin(t*2),1.15)+(z.way?[0,1,2,3,4,5].map(i=>i<z.way*6.2?coin(520+i*44,250+10*Math.sin(i),'$',1,13):'').join(''):'');
+g+=R(1010,150,190,150,'#F3E9D6',{st:I,w:5})+[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>i<(z.mot===undefined?12:12-Math.floor(z.mot*9))?mtr(1042+(i%4)*42,190+((i/4)|0)*46,.62):'').join('')+R(1018,300,10,72,I)+R(1182,300,10,72,I);
+g+=at2(hll(0,420,250,210,z.belt===undefined?-24+(t*26)%92:z.belt,99,{cols:1,slots:1}),1400,150,.82);
+g+=R(1960,170,150,202,'#DDEFF7',{st:I,w:7})+fzr(2035,360,1.35)+(z.leak?[0,1,2,3].map(i=>O(2080+i*5,300-((t*40+i*26)%110),5,'none',{st:BL,w:3,o:z.leak})).join(''):'')+D('M2150 300H2220L2212 372H2158Z',MU,{st:I,w:4})+(z.bin?fzr(2186,mix(180,330,z.bin),.6,z.bin<1?1:.35):'');
+g+=at2(mkt(1.7),2600,370)+at2(van(TE),mix(2330,2460,z.van||0),370,1.2)+[0,1,2].map(i=>i<2?fzr(2560+i*44,366,.55,z.van||0):R(2632,322,36,46,'none',{st:RD,w:4,d:'6 5',o:z.gap||0})).join('')+(z.fine?coin(mix(2600,2470,z.fine),mix(250,230,z.fine),'$',1,18):'');
+g+=R(2920,290,220,12,BR,{st:I,w:3})+R(2932,302,10,70,BR)+R(3118,302,10,70,BR)+at2(V3.pr({i:3}),3180,372,1.35)+D('M2940 262L3000 240L3060 220L3110 200','none',{st:MU,w:6,d:'9 7',o:z.gu||.15})+D('M2940 262L3000 226L3060 176L3110 130','none',{st:RD,w:7,o:z.re||.08});
+g+=z.thr?L(z.thr,384,2650,384,RD,8,{cap:1})+O(z.thr,384,9,RD):'';g=`<g transform="translate(${480-cam} 0)">${g}</g>`;
+g+=k.map((v,i)=>{if(v<=0||v>=1)return '';const x0=st[i]-cam+480,y0=200;return at2(paper(.9,'',3),mix(x0,214,v),mix(y0,322,v)-70*Math.sin(v*Math.PI),1,v*20)}).join('');
+g+=kid(0,170,412,1.5)+[...Array(n).keys()].map(i=>R(198+i*4,300-(i%3)*3,26,34,'#fff',{st:I,w:2.5})).join('')+R(192,322,58,46,'#9A6B3C',{st:I,w:4,r:8})+D('M204 324L186 292','none',{st:'#9A6B3C',w:6});return g};const row=(z)=>shy(118+(z.shx||0),246,1.15,z.dim||1)+R(212,128,152,112,'#F3E9D6',{st:I,w:5})+R(218,240,9,16,I)+R(350,240,9,16,I)+[...Array(12).keys()].map(i=>i<z.m*12.01?mtr(238+(i%4)*34,158+((i/4)|0)*36,.52):R(228+(i%4)*34,146+((i/4)|0)*36,22,12,'none',{st:'#C9B48C',w:2,d:'4 3'})).join('')+at2(hll(0,330,250,165,z.pos,z.S||0,{cols:1,slots:1}),392,96,.66)+at2(van(TE),650+42*(z.v||0),256,1.35)+(z.load?fzr(640+42*(z.v||0),214,.62,z.load*(1-(z.full||0))):'')+at2(mkt(1.35),838,256)+R(806,198,38,54,(z.full?'#fff':'#FBFAF7'),{st:z.full?GR:RD,w:4,d:z.full?'':'7 5'})+(z.full?fzr(825,251,.56,z.full):'');const a=P(1,'The truck came without',1.4),b=P(1,'never left the hall',2),c=P(1,'no motor on the',2),d=P(1,'The ship came late',2),e=P(1,'Four times why',1),f=P(1,'he stands where it',2.4),cx=mix(mix(mix(mix(2540,2420,a),1590,b),1110,c),650,d),end=mix(mix(mix(mix(2650,2440,a),1610,b),1105,c),640,d);
+  s+=G(H('b1',G(road(cx,[1,1,1,1,1,1,1],{van:1,gap:1,mot:1.34,sh:.4*d,belt:-24,thr:end}),1-e)+(e>0?G(row({m:0,pos:40,S:0,v:1}),e)+L(840,292,840-720*f,292,RD,9,{o:e,cap:1})+[840,692,500,288,120].map((X,i)=>O(X,292,11,RD,{st:'#fff',w:3,o:cl(f*5.2-i+.2)})).join('')+kid(0,mix(840,120,f),415,1.15,e):''))+[1,2,3,4].map((n,i)=>lab([766,596,394,204][i],340,'why?',RD,cl(f*5-i-.6),24)).join(''),a1);}
+ if(a2>0){const w=S(2,.8),dm=x=>Math.max(x,w*.3);const a=P(2,'Of twenty markets one',2),b=P(2,'waiting for forty days',3.4),n=P(2,'called a backorder',.7),m=P(2,'which means something',.8);
+  s+=G(H('c1',[...Array(20).keys()].map(i=>{const X=130+(i%10)*46,Y=100+((i/10)|0)*56,w1=i===13;return gox(mkt(.4),X,Y,w1?1:cl(a*21-i))}).join('')+(a>.6?O(130+3*46,142,26,'none',{st:RD,w:6,o:cl(a*3-2)}):'')+R(600,60,260,270,'#E9DFCB',{st:I,w:5})+[...Array(40).keys()].map(i=>{const g=(i/5)|0,k=i%5,X=622+(g%4)*58,Y=90+((g/4)|0)*84,o=cl(b*41-i);return o<=0?'':k<4?L(X+k*9,Y,X+k*9,Y+48,'#6B4A2B',4,{o}):L(X-6,Y+40,X+34,Y+8,'#6B4A2B',4,{o})}).join('')+kid(1,560,372,1.6)+(b>0&&b<1?L(578,300,622+((((b*40)|0)/5|0)%4)*58+16,114+(((((b*40)|0)/5|0)/4)|0)*84,'#EDB78F',9,{cap:1}):'')+TM(110,380,'Backorder','ordered, but not here yet',GO,n,m,'start',30))+W(640,318,'40 days',RD,b>=1?1:0,24),a2);}
+ if(a3>0){const w=S(3,.8),dm=x=>Math.max(x,w*.3);const q=Q(3,'one ice cream less','the market wants a','it wants a discount'),d=P(3,'a freezer from somebody',1.6),e=P(3,'Greta is out',1.2);
+  s+=G(H('d1',R(120,60,420,250,'#F6EBD3',{st:I,w:6})+R(120,60,420,34,TE,{st:I,w:6})+[0,1,2,3].map(i=>i===2?(d<1?R(334,170,76,130,'none',{st:RD,w:5,d:'9 7',o:1-d}):'')+G(at2(fzr(0,0,1.25,1,'#6D4B8C'),mix(610,372,d),300),d):fzr(172+i*100,300,1.25)).join('')+G(at2(cone(0,0,1.5),372,250),q[0]*(1-d))+cross(372,240,RD,1.4,q[0]*(1-d))+kid(3,mix(660,900,e),330,1.7,1-e*.4)+[...Array(16).keys()].map(i=>{const gone=i<1?q[0]:i<4?q[1]:i<8?q[2]:e;return G(coin(720+(i%4)*32,mix(320-((i/4)|0)*26,390,gone),'$',1,14),(1-gone))}).join('')+[q[1],q[2]].map((v,i)=>v>0&&v<1?AR(690,250+i*30,570,250+i*30,RD,1,8):'').join(''))+W(600,392,'her money',BR,1-e,21),a3);}
+ if(a4>0){const w=S(4,.8),dm=x=>Math.max(x,w*.3);const row=(z)=>shy(118+(z.shx||0),246,1.15,z.dim||1)+R(212,128,152,112,'#F3E9D6',{st:I,w:5})+R(218,240,9,16,I)+R(350,240,9,16,I)+[...Array(12).keys()].map(i=>i<z.m*12.01?mtr(238+(i%4)*34,158+((i/4)|0)*36,.52):R(228+(i%4)*34,146+((i/4)|0)*36,22,12,'none',{st:'#C9B48C',w:2,d:'4 3'})).join('')+at2(hll(0,330,250,165,z.pos,z.S||0,{cols:1,slots:1}),392,96,.66)+at2(van(TE),650+42*(z.v||0),256,1.35)+(z.load?fzr(640+42*(z.v||0),214,.62,z.load*(1-(z.full||0))):'')+at2(mkt(1.35),838,256)+R(806,198,38,54,(z.full?'#fff':'#FBFAF7'),{st:z.full?GR:RD,w:4,d:z.full?'':'7 5'})+(z.full?fzr(825,251,.56,z.full):'');const a=P(4,'One repairs where the',1.6),b=P(4,'more motors on the',1.6),c=P(4,'The belt runs',1.4),d=P(4,'The truck is full',1.4),e=P(4,'The spot is full',1.2),f=P(4,'the money comes back',2),h=P(4,'one can also count',2.2);
+  s+=G(H('e1',row({m:b,pos:c>0?-24+(t*46)%2000:40,S:c>0?99:0,v:Math.max(d>0?d:.0,0),load:d,full:e})+L(120,292,840,292,RD,9,{cap:1,o:1})+L(288,292,288+552*(b*.05+c*.32+d*.33+e*.3),292,GR,10,{cap:1,o:b>0?1:0})+kid(0,mix(692,288,a),415,1.15,1-h)+(a>0?O(288,292,13,GR,{st:'#fff',w:3,o:a}):'')+kid(3,200,425,1.15,Math.max(.25,f)*(1-h))+[...Array(9).keys()].map(i=>{const u=cl(f*10-i);return u<=0?'':coin(mix(840,340+i*32,u),mix(300,404,u),'$',1-h,14)}).join('')+(h>0?[...Array(10).keys()].map(i=>gox(van(i===6?RD:GR),200+i*66,400,cl(h*11-i),.72)).join(''):'')),a4);}
+ return s}});return {draw:function(t,C){return V3.stage(F,t,C)}}})());
+CONCEPTS['wm10perf']=Object.assign({"W": 960, "H": 440, "dur": 78.12, "beats": [{"t": 0.5, "name": "two ratios", "cap": "On-time-in-full and fill rate are ratios."}, {"t": 39.16, "name": "perfect order", "cap": "The perfect order multiplies four chances."}], "cues": {"a0": 0.55, "a1": 5.4, "a2": 11.23, "a3": 18.12, "a4": 24.04, "a5": 29.98, "b0": 39.28, "b1": 52.35, "b2": 61.08, "b3": 71.14}, "words": {"w": "Behind|every|outcome|on|the|plan|sit|three|service|ratios|On-time-in-full|is|orders|delivered|on|time|and|in|full|over|all|orders|Kelvane|delivered|five|hundred|and|forty|of|six|hundred|Northfield|orders|on|time|and|in|full|That|is|division|five|hundred|and|forty|over|six|hundred|is|ninety|percent|Fill|rate|is|quantity|shipped|over|quantity|ordered|counted|by|line|and|by|order|Of|twelve|thousand|cases|ordered|eleven|thousand|five|hundred|and|twenty|shipped|and|that|division|gives|ninety-six|percent|Ninety-six|percent|sounds|high|but|the|perfect|order|rate|which|is|the|share|of|orders|right|on|every|count||multiplies|four|chances|on|time|in|full|error-free|and|damage-free|For|Kelvane|ninety-four|percent|arrive|on|time|ninety-six|in|full|ninety-eight|error-free|and|ninety-seven|damage-free|That|is|multiplication|point|nine|four|times|point|nine|six|times|point|nine|eight|times|point|nine|seven|is|about|eighty-six|percent|Four|gauges|each|in|the|nineties|still|leave|about|one|order|in|seven|imperfect", "t": [0.55, 1.0, 1.3, 1.7, 2.02, 2.12, 2.57, 2.85, 3.15, 3.52, 5.4, 6.33, 6.5, 6.9, 7.18, 7.43, 8.23, 8.28, 8.55, 8.8, 9.3, 9.48, 11.23, 11.73, 12.2, 12.53, 12.85, 13.0, 13.7, 13.88, 14.08, 14.45, 14.95, 15.25, 15.5, 16.23, 16.28, 16.53, 18.12, 18.4, 18.57, 19.45, 19.75, 20.1, 20.25, 20.6, 21.0, 21.2, 21.73, 21.9, 22.23, 24.04, 24.29, 24.57, 24.74, 25.27, 25.47, 25.74, 26.14, 26.92, 27.29, 27.49, 28.02, 28.14, 28.34, 29.98, 30.15, 30.5, 30.93, 31.4, 32.18, 32.6, 32.98, 33.23, 33.6, 33.73, 34.13, 34.88, 34.98, 35.18, 35.63, 35.95, 36.65, 39.28, 39.98, 40.43, 40.75, 41.35, 41.48, 41.6, 42.1, 42.4, 42.93, 43.1, 43.25, 43.43, 43.68, 43.8, 44.3, 44.5, 44.7, 45.03, 45.68, 45.83, 46.53, 46.78, 47.25, 48.15, 48.5, 49.03, 49.55, 50.23, 50.35, 52.35, 52.5, 53.3, 53.88, 54.23, 54.5, 54.73, 55.53, 56.13, 56.43, 57.1, 57.7, 58.38, 58.5, 59.15, 61.08, 61.28, 61.43, 62.83, 63.11, 63.51, 63.81, 64.18, 64.46, 64.96, 65.28, 65.66, 65.93, 66.23, 66.71, 67.08, 67.36, 67.66, 68.21, 68.31, 68.66, 69.33, 71.14, 71.39, 71.99, 72.14, 72.27, 72.37, 73.24, 73.52, 73.74, 74.02, 74.22, 74.39, 74.74, 75.07]}, "mime": "audio/webm", "audio": "cab071353f7b", "thumb": {"beat": 2}},{draw:function (t, C) {
   CK.peppy(t);
   try {
   const HV = {"ratios": "Six hundred squares are Kelvane's Northfield orders over the last twelve months. Five hundred and forty turn green and lift into a bar on top of the full six hundred: on-time-in-full is that fraction, ninety percent. Below, the ordered-cases bar of twelve thousand has a shipped bar of eleven thousand five hundred and twenty sliding under it: a fill rate of ninety-six percent. The two small lenses show fill rate can be counted line by line or order by order, and the two give different numbers.", "perfect": "A thousand orders pour through four gates in a row: on time, in full, error-free and damage-free. Each gate holds some back, so nine hundred and forty get through the first, about nine hundred and two the second, eight hundred and eighty-four the third and eight hundred and fifty-eight the last. Multiplying the four chances gives about eighty-six percent. Of seven order icons, one turns red: even with every gauge in the nineties, about one order in seven is not perfect. On time times in full alone is about ninety percent, which matches the on-time-in-full figure above."};
