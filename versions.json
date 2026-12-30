@@ -93,20 +93,20 @@
   "cdd1": {
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
-   "version": "d2ec6e3e64a9",
-   "built": "2026-12-30 05:18",
-   "bytes": 467981099,
+   "version": "981382e33f9d",
+   "built": "2026-12-30 05:19",
+   "bytes": 469851242,
    "clips": 699,
    "files": [
     {
      "url": "/cdd1/index.html",
-     "bytes": 11226822,
-     "hash": "a29d70eb3bb9101d"
+     "bytes": 11226618,
+     "hash": "b8e44d10aa7d2f41"
     },
     {
      "url": "/cdd1/clips.json",
-     "bytes": 47912,
-     "hash": "101e7bfdb2a2bc9a"
+     "bytes": 47918,
+     "hash": "c37146694d2a7d6c"
     },
     {
      "url": "/cdd1/s/90-a640028ef4.js",
@@ -114,9 +114,9 @@
      "hash": "a640028ef4308c4f"
     },
     {
-     "url": "/cdd1/s/00-b8457dd1d5.js",
-     "bytes": 2165937,
-     "hash": "b8457dd1d5905f92"
+     "url": "/cdd1/s/00-295bd61cdc.js",
+     "bytes": 2164687,
+     "hash": "295bd61cdc962500"
     },
     {
      "url": "/cdd1/s/01-853ce5da85.js",
@@ -129,9 +129,9 @@
      "hash": "2647544196092e0e"
     },
     {
-     "url": "/cdd1/s/03-ef41c27ac0.js",
-     "bytes": 12614341,
-     "hash": "ef41c27ac0c9cf19"
+     "url": "/cdd1/s/03-8f9d10bd2b.js",
+     "bytes": 12307660,
+     "hash": "8f9d10bd2b320754"
     },
     {
      "url": "/cdd1/s/04-32fed5e33c.js",
@@ -149,9 +149,9 @@
      "hash": "4a5b49b28278d6f5"
     },
     {
-     "url": "/cdd1/s/07-f584115eab.js",
-     "bytes": 5292401,
-     "hash": "f584115eab401e38"
+     "url": "/cdd1/s/07-96196015fb.js",
+     "bytes": 5289553,
+     "hash": "96196015fb2ebca9"
     },
     {
      "url": "/cdd1/s/08-4ac88b33e5.js",
@@ -159,9 +159,9 @@
      "hash": "4ac88b33e558f289"
     },
     {
-     "url": "/cdd1/s/09-d1b039b621.js",
-     "bytes": 1488278,
-     "hash": "d1b039b621f55e6d"
+     "url": "/cdd1/s/09-c5394db1db.js",
+     "bytes": 1488047,
+     "hash": "c5394db1dbf1987b"
     },
     {
      "url": "/cdd1/m/p14c6945534e5e855.bin",
@@ -264,9 +264,9 @@
      "hash": "26a7989ff29f4d36"
     },
     {
-     "url": "/cdd1/m/pd776a10f1e4a31f3.bin",
-     "bytes": 2157258,
-     "hash": "d776a10f1e4a31f3"
+     "url": "/cdd1/m/p15d56ea231d517e9.bin",
+     "bytes": 4338609,
+     "hash": "15d56ea231d517e9"
     }
    ]
   },
