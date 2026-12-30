@@ -150,6 +150,14 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,R,L,O,D,T,G,at2,lab,tx}=V3;
  const permit=(q=1)=>at2(R(-34,-50,68,50,'#fff',{st:I,w:2.5,r:3})+D('M-18 -18V-32L0 -42L18 -32V-18Z','#F6E3B4',{st:GO,w:2.5,cap:1})+T(0,-6,'PERMIT',{s:11,b:800,a:'middle'}),0,0,q);
  const dots=(n,cols,x,y,dx,dy,f)=>[...Array(n).keys()].map(i=>f(i,x+(i%cols)*dx,y+Math.floor(i/cols)*dy)).join('');
  return {line,xray,globe,gel,paper,permit,dots}})());
+Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,R,L,O,D,T,G,at2}=V3;
+ /* store fridge with glass doors, 92 wide 116 high; sm = the simple one */
+ const frg=(q=1,c='#2F5D8C',o={})=>at2(R(-46,-116,92,116,o.gh?'none':'#E4EAF3',{st:o.gh?c:I,w:2.5,r:3,d:o.gh?'7 5':''})+(o.gh?'':R(-46,-116,92,15,c,{st:I,w:2.5})+[0,1].map(i=>R(-40+i*41,-95,39,82,'#D5EAF2',{st:I,w:1.8})).join('')+[0,1,2].map(r=>[-35,-25,-15,6,16,26].map((x,j)=>R(x,-78+r*26,8,12,['#C08A1E','#B8402E','#2F7D4E','#6D4B8C'][(j+r)%4])).join('')+L(-40,-66+r*26,40,-66+r*26,I,1.5)).join('')+R(-46,-10,92,10,'#8A93A6',{st:I,w:2})),0,0,q);
+ const mkt=(q=1,c='#1F7A6D')=>at2(R(-62,-70,124,70,'#F3E6D0',{st:I,w:2.5})+R(-68,-88,136,22,c,{st:I,w:2.5})+T(0,-72,'MARKET',{s:16,b:800,c:'#fff',a:'middle'})+R(-52,-48,44,34,'#D5EAF2',{st:I,w:2})+R(8,-48,40,48,'#D5EAF2',{st:I,w:2})+L(28,-48,28,0,I,2),0,0,q);
+ const cloud=(q=1,c='#8A93A6')=>at2(O(-26,0,22,c)+O(4,-12,28,c)+O(34,2,20,c)+R(-28,0,64,22,c,{r:8}),0,0,q);
+ const sun=(q=1)=>at2(O(0,0,20,'#E9B949',{st:'#9A6F12',w:2.5})+[0,1,2,3,4,5,6,7].map(i=>L(28*Math.cos(i*.785),28*Math.sin(i*.785),40*Math.cos(i*.785),40*Math.sin(i*.785),'#E9B949',5,{cap:1})).join(''),0,0,q);
+ const kv=(q=1)=>V3.maker(q,'KELVANE');
+ return {frg,mkt,cloud,sun,kv}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
 window.CONCEPTS=window.CONCEPTS||{};
