@@ -19,7 +19,7 @@ window.V3=(()=>{
  const OPB=(x,y,name,ex,o,a='start')=>T(x,y,name.toUpperCase(),{s:16,c:GO,b:800,a,o})+T(x,y+27,ex,{s:23,b:750,a,o});
  const mk=(t,C)=>{const W=C.words;if(!W._x){W._x=(Array.isArray(W.w)?W.w:W.w.split('|')).map(key)}
   const T0=(k,ph)=>{const c=C._t||(C._t={}),id=k+'|'+ph;if(id in c)return c[id];const q=ph.split(/\s+/).map(key).filter(Boolean),a=C.beats[k].t-.05,b=C.beats[k+1]?C.beats[k+1].t-.05:1e9;
-    for(let i=0;i+q.length<=W._x.length;i++){if(W.t[i]<a||W.t[i]>=b)continue;let ok=1;for(let j=0;j<q.length;j++)if(W._x[i+j]!==q[j]){ok=0;break}if(ok)return c[id]=W.t[i]}
+    const Q=q.join('');for(let i=0;i<W._x.length;i++){if(W.t[i]<a||W.t[i]>=b)continue;let z='';for(let j=i;j<W._x.length&&z.length<Q.length;j++)z+=W._x[j];if(z.startsWith(Q))return c[id]=W.t[i]}
     throw new Error('not spoken in scene '+k+': '+ph)};
   const P=(k,ph,d=.6,lag=0)=>ez((t-T0(k,ph)-lag+.08)/d);
   const S=(k,d=.8,lag=0)=>ez((t-C.beats[k].t-lag+.1)/d);
@@ -130,6 +130,16 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,R,L,O,D,T,G,at2,pr}=V3,TE='#1F7A6
   +at2(scan(TE,3.6),165,0),0,0,q);
  const sheet=(w,h)=>R(-w/2,-h/2,w,h,'#fff',{st:I,w:2.5,r:3});
  return {TE,scan,bigscan,clinic,hosp,maker,ware,heart,notes,exam,sheet}})());
+Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,R,L,O,D,T,G,at2,scan,cl,mix}=V3;
+ const lab=(x,y,q,c=I,o=1,z=19)=>T(x,y,q,{s:z,b:800,c,a:'middle',o}),tx=(x,y,q,c=I,o=1,z=19,b=750)=>T(x,y,q,{s:z,b,c,o});
+ /* a money or number bar with its label inside */
+ const bar=(x,y,w,h,c,q='',o={})=>R(x,y,w,h,c,{r:o.r||0,st:o.st,w:o.w,d:o.d,o:o.o})+(q?lab(x+w/2,y+h/2+7,q,o.c||'#fff',o.o==null?1:o.o,o.z||21):'');
+ /* the probe sends sound: three arcs that travel */
+ const waves=(x,y,t,k=1)=>[0,1,2].map(i=>{const u=(t*.6+i/3)%1;return D(`M${x+u*36*k} ${y-18*k-u*20*k}Q${x+(10+u*42)*k} ${y} ${x+u*36*k} ${y+18*k+u*20*k}`,'none',{st:BL,w:4,cap:1,o:1-u})}).join('');
+ const report=(q=1,ti='REPORT')=>at2(R(-60,-150,120,150,'#fff',{st:I,w:2.5,r:3})+T(0,-122,ti,{s:15,b:800,a:'middle'})+[0,1,2,3].map(i=>R(-40+i*21,-26-[24,40,54,70][i],15,[24,40,54,70][i],BL)).join('')+L(-44,-25,44,-25,I,2),0,0,q);
+ const scis=(o)=>at2(L(-26,-14,22,10,'#8A93A6',6,{cap:1})+L(-26,14,22,-10,'#5B6478',6,{cap:1})+O(30,15,9,'none',{st:RD,w:5})+O(30,-15,9,'none',{st:RD,w:5}),0,0,o||1);
+ const baby=(q=1)=>at2(R(-26,-14,52,24,'#F7D7C4',{st:I,w:2,r:11})+O(-16,-14,11,'#F0C49B',{st:I,w:2})+R(-30,8,60,7,'#7FB3C9',{st:I,w:1.6,r:3}),0,0,q);
+ return {lab,tx,bar,waves,report,scis,baby}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
 window.CONCEPTS=window.CONCEPTS||{};
