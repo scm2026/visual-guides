@@ -568,15 +568,15 @@
   "stats": {
    "title": "Statistics in Plain English",
    "short": "Statistics",
-   "version": "aa34fd6a7f7b",
-   "built": "2026-12-30 05:28",
-   "bytes": 75366111,
+   "version": "451a5d2196c6",
+   "built": "2026-12-30 06:13",
+   "bytes": 76877285,
    "clips": 166,
    "files": [
     {
      "url": "/stats/index.html",
      "bytes": 1692404,
-     "hash": "50ffbec88f9aa6bd"
+     "hash": "344e9f31e7b8b0be"
     },
     {
      "url": "/stats/clips.json",
@@ -604,9 +604,9 @@
      "hash": "4a5b49b28278d6f5"
     },
     {
-     "url": "/stats/s/04-9b85a23f63.js",
-     "bytes": 521540,
-     "hash": "9b85a23f63413307"
+     "url": "/stats/s/04-1a69f13c78.js",
+     "bytes": 2032714,
+     "hash": "1a69f13c7891b3eb"
     },
     {
      "url": "/stats/m/pee9120ec512dad35.bin",
