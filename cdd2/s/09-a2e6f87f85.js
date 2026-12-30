@@ -1257,7 +1257,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
  film: p => { const a = p.dso + p.dio, c = a - p.dpo; return [
   {h: 'Cash out', say: 'Days to collect plus days on the shelf.', keys: [String(p.dso), 'ENTER', String(p.dio), {k: '+', d: hp(a, 0)}], disp: hp(a, 0), show: [`${p.dso} + ${p.dio} = ${a}`]},
   {h: 'Less what suppliers fund', say: 'Subtract days payable.', keys: [String(p.dpo), {k: '−', d: hp(c, 0)}], disp: hp(c, 0), show: [`${a} − ${p.dpo} = <b>${c}</b> days`]}]; },
- ladder: [{f: 'wm14drcash', b: 'three clocks, one breath', w: 'Days, and the cycle'}, {f: 'tryccc', b: 'days into dollars', w: 'Days into dollars'}]},
+ ladder: [{f: 'wm14drcash', b: 'the tea', w: 'Days, and the cycle'}, {f: 'tryccc', b: 'days into dollars', w: 'Days into dollars'}]},
 
 {id: 'G05', type: 'num', unit: '$', topic: 'Days into dollars',
  gen: () => ({rev: X.rnd(50, 300), d: X.rnd(3, 12)}),
@@ -1386,7 +1386,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Because the IC prefers fewer switches.', why: 'The point is integrity.'},
   {t: 'So scenarios can\'t be changed.', why: 'They can; they just change everywhere at once.'}],
  why: () => 'A model that refuses to lie: one switch, every page, a driver register.',
- ladder: [{f: 'n14drscen', b: 'one pull, all glasses', w: 'One switch, every page'}, {f: 'n14drqa', b: 'bells in the run', w: 'A model that refuses to lie'}]}
+ ladder: [{f: 'n14drscen', b: 'three, and one more', w: 'One switch, every page'}, {f: 'n14drqa', b: 'the scales', w: 'A model that refuses to lie'}]}
 ]};
 })();
 /* Part H exam: value and risk (chapters 15–16). */
