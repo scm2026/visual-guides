@@ -1314,7 +1314,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Every line grows at a fixed rate.', why: 'That is the opposite.'},
   {t: 'It uses monthly periods.', why: 'Helpful, but not the definition.'}],
  why: () => 'One sentence before any formula; revenue from operating drivers; costs from consumption; working capital, debt, tax and FX wired in.',
- ladder: [{f: 'n14drsub', b: 'the jar is not the sale', w: 'Revenue from operating drivers'}, {f: 'n14dropex', b: 'desks instead of percent', w: 'Costs from consumption'}]},
+ ladder: [{f: 'n14drsub', b: 'not earned yet', w: 'Revenue from operating drivers'}, {f: 'n14dropex', b: 'desks instead of percent', w: 'Costs from consumption'}]},
 
 {id: 'G10', type: 'mc', topic: 'Scenarios',
  q: () => 'Which set of scenarios best follows the playbook?',

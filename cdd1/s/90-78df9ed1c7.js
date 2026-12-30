@@ -217,12 +217,15 @@ const bed=(x,y,q=1,o=1)=>G(at2(R(-46,-22,92,14,'#C5D8EC',{st:I,w:3})+R(-46,-42,8
 /* a slider: v -1..1 */
 const sld=(x,y,h,v=0,c=BL,o=1)=>G(R(x-4,y,8,h,'#C9C2B4',{st:I,w:2,r:4})+[0,.25,.5,.75,1].map(k=>L(x-16,y+h*k,x-8,y+h*k,MU,2)).join('')+R(x-18,y+h*(.5-v*.5)-9,36,18,c,{st:I,w:3,r:4}),o);
 
+ const fzr=(x,y,q=1,o=1,c='#DCE9F2')=>G(at2(R(-34,-96,68,96,c,{st:I,w:4,r:4})+R(-26,-88,52,34,'#BFE0EE',{st:I,w:3})+R(-26,-48,52,34,'#BFE0EE',{st:I,w:3})+L(-26,-62,26,-62,I,2)+L(-26,-22,26,-22,I,2)+R(-20,-74,10,12,RD)+R(-4,-74,10,12,GO)+R(-14,-34,10,12,GR)+R(4,-34,10,12,PU),x,y,q),o);
+ const mtr=(x,y,q=1,o=1,c='#8A93A6')=>G(at2(R(-22,-34,44,30,c,{st:I,w:4,r:8})+R(-30,-24,8,10,I)+R(22,-22,14,6,I)+R(-16,-4,8,6,I)+R(8,-4,8,6,I)+L(-10,-28,-10,-10,I,2.5)+L(0,-28,0,-10,I,2.5)+L(10,-28,10,-10,I,2.5),x,y,q),o);
+ const shy=(x,y,q=1,o=1,c=BL)=>G(at2(D('M-56 -18H56L42 6H-44Z',c,{st:I,w:4})+R(-36,-36,22,18,RD,{st:I,w:2})+R(-13,-36,22,18,GO,{st:I,w:2})+R(10,-36,16,18,GR,{st:I,w:2})+R(30,-44,14,26,'#fff',{st:I,w:3})+D('M-64 10Q-48 2 -32 10T0 10T32 10T64 10','none',{st:'#8FB8D0',w:4}),x,y,q),o);
  const cbk=(x,y,q=1,o=1,c=TE)=>G(at2(O(-34,-18,17,'#fff',{st:I,w:4})+O(56,-14,13,'#fff',{st:I,w:4})+D('M-34 -18L-12 -48H8L-4 -18ZM-4 -18L56 -14M8 -48L22 -20','none',{st:RD,w:5,cap:1})+D('M-22 -55H-6M-14 -55V-48M8 -48V-64H-2','none',{st:I,w:4,cap:1})+R(14,-50,46,30,c,{st:I,w:3,r:3}),x,y,q),o);
  const vbr=(x,y,w,h,c,q=1)=>R(x,y-h*Math.max(q,.03),w,h*Math.max(q,.03),c,{o:Math.max(.25,q)});
  const hbr=(x,y,w,h,c,q=1)=>R(x,y,w*Math.max(q,.02),h,c,{o:Math.max(.25,q)});
  const gox=(e,x,y,o=1,k=1)=>G(at2(e,x,y,k),Math.max(.25,o));
  const ltx=(q,L0,x=140,y=90,d=66,z=30)=>L0.map(([n,c],i)=>O(x,y+i*d,z*.7,c,{st:I,w:3,o:Math.max(.25,q[i])})+T(x+z*1.5,y+10+i*d,n,{s:z,b:800,c:I,o:Math.max(.14,q[i])})).join('');
-  return {cbk,vbr,hbr,gox,ltx,nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK,mnt,hut,soup,flk,stov,log,loaf,bed,sld}})());
+  return {fzr,mtr,shy,cbk,vbr,hbr,gox,ltx,nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK,mnt,hut,soup,flk,stov,log,loaf,bed,sld}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
 window.CONCEPTS=window.CONCEPTS||{};
