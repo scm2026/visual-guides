@@ -197,9 +197,15 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,PU,R,L,O,D,T,G,at2,tx,lab}=V3;
  const hal=(q=1)=>at2(D('M-90 0V-70L0 -112L90 -70V0Z','#E3E9F0',{st:I,w:4})+R(-34,-56,68,56,'#fff',{st:I,w:3})+T(0,-70,'KOFI',{s:18,b:800,a:'middle',c:BL}),0,0,q);
  const shp=(q=1)=>at2(R(-46,-58,92,58,'#FFF3D6',{st:I,w:3})+[0,1,2,3,4].map(i=>R(-50+i*20,-74,20,18,i%2?'#fff':TE,{st:I,w:2})).join('')+R(-36,-46,40,30,'#BFD9EE',{st:I,w:2})+R(14,-40,22,40,'#7A4E2A',{st:I,w:2}),0,0,q);
  const shi=(q=1,c='#7A4E2A')=>at2(D('M-80 -20H80L58 10H-58Z',c,{st:I,w:3})+[0,1,2].map(i=>R(-52+i*36,-44,32,24,[RD,GO,BL][i],{st:I,w:2})).join('')+D('M-94 14q15 -8 30 0t30 0t30 0t30 0t30 0t30 0','none',{st:'#8FC1DE',w:4}),0,0,q);
+ /* chapter 13.4: Ines's tea. tin stands on y */
+ const tin=(x,y,q=1,o=1,c='#2E7D6B')=>G(at2(R(-20,-56,40,56,c,{st:I,w:3,r:3})+R(-22,-66,44,12,'#D9B25A',{st:I,w:2.5,r:2})+R(-18,-42,36,22,'#FFF9EA',{st:I,w:1.5})+T(0,-26,'TEA',{s:15,b:800,a:'middle',c:I}),x,y,q),o);
+ const pot=(q=1)=>at2(D('M-34 0Q-46 -44 0 -48Q46 -44 34 0Z','#C9784A',{st:I,w:3})+D('M34 -20Q58 -24 60 -44','none',{st:I,w:8,cap:1})+D('M-36 -12Q-62 -16 -50 -36Q-44 -42 -34 -34','none',{st:I,w:6})+O(0,-52,6,I),0,0,q);
+ const par=(x,y,q=1,o=1,c='#C99A62')=>G(at2(R(-28,-40,56,40,c,{st:I,w:3})+R(-5,-40,10,40,'#E9D3AE',{st:I,w:1}),x,y,q),o);
+ /* line of quarters with its corridor: SPK(x,y,w,h,values,min,max,[bandlow,bandhigh],shown 0..1,colour) */
+ const SPK=(x,y,w,h,V,mn,mx,bd,a=1,c=BL,o=1)=>{const Y=v=>y+h-(v-mn)/(mx-mn)*h,n=V.length,k=Math.max(1,Math.round(a*n));return G((bd?R(x,Y(bd[1]),w,Y(bd[0])-Y(bd[1]),'#CDE5D3'):'')+D('M'+V.slice(0,k).map((v,i)=>`${x+w*i/(n-1)} ${Y(v)}`).join('L')+(k<2?'l1 0':''),'none',{st:c,w:5,cap:1})+O(x+w*(k-1)/(n-1),Y(V[k-1]),7,c,{st:'#fff',w:2}),o)};
  /* row steps, one scale: B(x,y,h,k,[[value,colour,label,shown]..]) */
  const STP=(x,y,h,k,A)=>{let p=x;return A.map(([v,c,l,o=1])=>{const w=v*k,s=R(p,y,Math.max(w*o-2,0),h,c,{o:o>0?1:0})+(l&&o>.5?lab(p+w/2,y+h/2+8,l,'#fff',o,w>60?22:17):'');p+=w;return s}).join('')};
- return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi}})());
+ return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
 window.CONCEPTS=window.CONCEPTS||{};
