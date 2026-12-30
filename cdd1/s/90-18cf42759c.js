@@ -221,7 +221,7 @@ const sld=(x,y,h,v=0,c=BL,o=1)=>G(R(x-4,y,8,h,'#C9C2B4',{st:I,w:2,r:4})+[0,.25,.
  const vbr=(x,y,w,h,c,q=1)=>R(x,y-h*Math.max(q,.03),w,h*Math.max(q,.03),c,{o:Math.max(.25,q)});
  const hbr=(x,y,w,h,c,q=1)=>R(x,y,w*Math.max(q,.02),h,c,{o:Math.max(.25,q)});
  const gox=(e,x,y,o=1,k=1)=>G(at2(e,x,y,k),Math.max(.25,o));
- const ltx=(q,L0,x=140,y=90,d=66,z=30)=>L0.map(([n,c],i)=>O(x,y+i*d,z*.7,c,{st:I,w:3,o:Math.max(.25,q[i])})+T(x+z*1.5,y+10+i*d,n,z,I,800,'start',Math.max(.14,q[i]))).join('');
+ const ltx=(q,L0,x=140,y=90,d=66,z=30)=>L0.map(([n,c],i)=>O(x,y+i*d,z*.7,c,{st:I,w:3,o:Math.max(.25,q[i])})+T(x+z*1.5,y+10+i*d,n,{s:z,b:800,c:I,o:Math.max(.14,q[i])})).join('');
   return {cbk,vbr,hbr,gox,ltx,nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK,mnt,hut,soup,flk,stov,log,loaf,bed,sld}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
