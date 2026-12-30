@@ -140,6 +140,16 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,R,L,O,D,T,G,at2,scan,cl,mix}=V
  const scis=(o)=>at2(L(-26,-14,22,10,'#8A93A6',6,{cap:1})+L(-26,14,22,-10,'#5B6478',6,{cap:1})+O(30,15,9,'none',{st:RD,w:5})+O(30,-15,9,'none',{st:RD,w:5}),0,0,o||1);
  const baby=(q=1)=>at2(R(-26,-14,52,24,'#F7D7C4',{st:I,w:2,r:11})+O(-16,-14,11,'#F0C49B',{st:I,w:2})+R(-30,8,60,7,'#7FB3C9',{st:I,w:1.6,r:3}),0,0,q);
  return {lab,tx,bar,waves,report,scis,baby}})());
+Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,R,L,O,D,T,G,at2,lab,tx}=V3;
+ /* a number line: x0,y,x1, value range, ticks [[v,label,colour]] ; returns [svg, X] */
+ const line=(x0,x1,y,a,b,tk,o=1)=>{const X=v=>x0+(v-a)/(b-a)*(x1-x0);return [G(L(x0,y,x1,y,I,4)+tk.map(([v,q,c])=>L(X(v),y-8,X(v),y+8,I,3)+lab(X(v),y+34,q,c||I,1,18)).join(''),o),X]};
+ const xray=(q=1)=>at2(R(-34,-70,68,70,'#22304F',{st:I,w:2.5,r:4})+D('M-8 -58q8 -8 16 0M-14 -44h28M-12 -34h24M-10 -24h20M0 -56v40','none',{st:'#DDF0F4',w:3}),0,0,q);
+ const globe=(q=1)=>at2(O(0,-28,28,'#CFE3EE',{st:I,w:2.5})+D('M-28 -28H28M0 -56V0M0 -56Q-22 -28 0 0Q22 -28 0 -56','none',{st:I,w:1.8}),0,0,q);
+ const gel=(q=1)=>at2(D('M-16 0V-46L-7 -58V-70H7V-58L16 -46V0Z','#fff',{st:I,w:2.5,cap:1})+R(-13,-42,26,40,'#7FB3C9'),0,0,q);
+ const paper=(q=1,ti='',ln=4)=>at2(R(-40,-104,80,104,'#fff',{st:I,w:2.5,r:3})+(ti?T(0,-82,ti,{s:13,b:800,a:'middle'}):'')+[...Array(ln).keys()].map(i=>L(-28,-64+i*15,[28,18,26,10][i%4],-64+i*15,'#B9C0CE',4,{cap:1})).join(''),0,0,q);
+ const permit=(q=1)=>at2(R(-34,-50,68,50,'#fff',{st:I,w:2.5,r:3})+D('M-18 -18V-32L0 -42L18 -32V-18Z','#F6E3B4',{st:GO,w:2.5,cap:1})+T(0,-6,'PERMIT',{s:11,b:800,a:'middle'}),0,0,q);
+ const dots=(n,cols,x,y,dx,dy,f)=>[...Array(n).keys()].map(i=>f(i,x+(i%cols)*dx,y+Math.floor(i/cols)*dy)).join('');
+ return {line,xray,globe,gel,paper,permit,dots}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
 window.CONCEPTS=window.CONCEPTS||{};
