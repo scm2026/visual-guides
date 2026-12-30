@@ -1366,7 +1366,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Running every scenario overnight.', why: 'That is a stress run.'},
   {t: 'Comparing to last year\'s model.', why: 'Not the test.'}],
  why: () => 'Run the smoke test before any share; watch for decay: slower recalcs, new external links, rising residuals.',
- ladder: [{f: 'n14mqfive', b: 'two knocks for the bridge', w: 'Smoke test and signals'}]},
+ ladder: [{f: 'n14mqfive', b: 'a smoke test', w: 'Smoke test and signals'}]},
 
 {id: 'G15', type: 'mc', topic: 'Cash closes exactly',
  q: () => 'Operating cash flow in the model doesn\'t tie to EBITDA less working-capital change, cash taxes and non-cash items. A "balancing" line makes it close. What\'s the verdict?',
@@ -1376,7 +1376,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Fine, if labeled.', why: 'Labeling doesn\'t make it right.'},
   {t: 'Delete the line and accept the difference.', why: 'The break remains.'}],
  why: () => 'Arithmetic integrity: the balance sheet balances and the cash bridge closes exactly. No silent plugs.',
- ladder: [{f: 'n14mqleft', b: 'the scales of the bridge', w: 'Structure and ties'}]},
+ ladder: [{f: 'n14mqleft', b: 'owned, and paid for', w: 'Structure and ties'}]},
 
 {id: 'G16', type: 'mc', topic: 'One switch, every page',
  q: () => 'Why should a scenario be a single switch that updates every page?',
