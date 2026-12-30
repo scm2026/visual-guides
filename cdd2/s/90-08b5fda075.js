@@ -179,7 +179,15 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,PU,R,L,O,D,T,G,at2,tx,lab}=V3;
  const dor=(x,y,q=1,op=0,c='#7A4E2A')=>at2(R(-30,-104,60,104,'#1E2536',{st:I,w:4})+D(`M-30 -104L${30-34*op} ${-104+10*op}V${-0-10*op*-1}L-30 0Z`,c,{st:I,w:3})+O(20-30*op,-50,4,GO,{st:I,w:1.5}),x,y,q);
  const cam=(x,y,q=1,on=1)=>at2(R(-26,-14,44,26,'#5A6478',{st:I,w:3,r:4})+D('M18 -8L32 -14V12L18 6Z','#33405F',{st:I,w:3})+O(-14,-1,5,on?RD:'#C9C2B4')+L(-4,12,-4,28,I,5),x,y,q);
  const swp=(x,y,q=1,o=1,c=GR)=>G(at2(R(-34,-120,68,120,'#1E2536',{st:I,w:3,r:10})+R(-28,-108,56,92,'#EAF2FA')+R(-22,-100,20,16,TE)+R(2,-100,20,16,GO)+R(-22,-60,44,30,c,{st:I,w:2.5,r:8})+D('M-13 -49H11L5 -54M13 -41H-11L-5 -36','none',{st:'#fff',w:3,cap:1})+O(0,-8,4,'#8A93A6'),x,y,q),o);
- return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp}})());
+ /* chapter 13: Bellini's ice cream */
+ const cone=(x,y,q=1,o=1,c='#F2B8C6')=>G(at2(D('M-13 -26L0 14L13 -26Z','#D9A55A',{st:I,w:2.5})+L(-8,-14,7,-20,'#9A6F30',1.5)+L(-4,-2,9,-14,'#9A6F30',1.5)+O(0,-34,15,c,{st:I,w:2.5}),x,y,q),o);
+ const sun2=(x,y,q=1,o=1)=>G(at2(D('M-20 -34H20L12 0H-12Z','#DCEBF5',{st:I,w:2.5})+R(-12,0,24,5,'#8A93A6',{st:I,w:2})+O(-10,-40,11,'#F2B8C6',{st:I,w:2.5})+O(10,-40,11,'#8B5A3C',{st:I,w:2.5})+O(0,-52,11,'#FFF3D6',{st:I,w:2.5})+O(0,-66,4.5,RD,{st:I,w:1.5}),x,y,q),o);
+ const icv=(q=1,o={})=>at2(R(-74,-92,118,76,'#FFF3D6',{st:I,w:3,r:6})+D('M44 -66H64L80 -40V-16H44Z','#F2B8C6',{st:I,w:3})+D('M50 -60H62L72 -42H50Z','#BFD9EE',{st:I,w:2})+R(-60,-70,62,30,'#BFD9EE',{st:I,w:2.5})+[0,1,2,3,4].map(i=>R(-64+i*14,-80,14,12,i%2?'#fff':RD,{st:I,w:1.5})).join('')+T(-14,-24,'BELLINI',{s:15,b:800,a:'middle',c:RD})+O(-42,-14,13,I)+O(-42,-14,5,'#C9C2B4')+O(56,-14,13,I)+O(56,-14,5,'#C9C2B4')+D('M10 -92l8 -8h16l8 8Z','#D9A55A',{st:I,w:2})+O(26,-108,11,'#F2B8C6',{st:I,w:2.5}),0,0,q);
+ const frz=(q=1)=>at2(R(-46,-56,92,56,'#DCEBF5',{st:I,w:3,r:5})+R(-46,-66,92,14,'#8FB8D0',{st:I,w:3,r:4})+T(0,-20,'ICE',{s:22,b:800,a:'middle',c:BL}),0,0,q);
+ const kid=(i,x,y,q=1,o=1,z={})=>G(at2(V3.pr({i,...z}),x,y,q*.62),o);
+ /* row of steps, one scale: B(x,y,h,k,[[value,colour,label,shown]..]) */
+ const STP=(x,y,h,k,A)=>{let p=x;return A.map(([v,c,l,o=1])=>{const w=v*k,s=R(p,y,Math.max(w*o-2,0),h,c,{o:o>0?1:0})+(l&&o>.5?lab(p+w/2,y+h/2+8,l,'#fff',o,w>60?22:17):'');p+=w;return s}).join('')};
+ return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,kid,STP}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
 window.CONCEPTS=window.CONCEPTS||{};
