@@ -217,7 +217,12 @@ const bed=(x,y,q=1,o=1)=>G(at2(R(-46,-22,92,14,'#C5D8EC',{st:I,w:3})+R(-46,-42,8
 /* a slider: v -1..1 */
 const sld=(x,y,h,v=0,c=BL,o=1)=>G(R(x-4,y,8,h,'#C9C2B4',{st:I,w:2,r:4})+[0,.25,.5,.75,1].map(k=>L(x-16,y+h*k,x-8,y+h*k,MU,2)).join('')+R(x-18,y+h*(.5-v*.5)-9,36,18,c,{st:I,w:3,r:4}),o);
 
- return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK,mnt,hut,soup,flk,stov,log,loaf,bed,sld}})());
+ const cbk=(x,y,q=1,o=1,c=TE)=>G(at2(O(-34,-18,17,'#fff',{st:I,w:4})+O(56,-14,13,'#fff',{st:I,w:4})+D('M-34 -18L-12 -48H8L-4 -18ZM-4 -18L56 -14M8 -48L22 -20','none',{st:RD,w:5,cap:1})+D('M-22 -55H-6M-14 -55V-48M8 -48V-64H-2','none',{st:I,w:4,cap:1})+R(14,-50,46,30,c,{st:I,w:3,r:3}),x,y,q),o);
+ const vbr=(x,y,w,h,c,q=1)=>R(x,y-h*Math.max(q,.03),w,h*Math.max(q,.03),c,{o:Math.max(.25,q)});
+ const hbr=(x,y,w,h,c,q=1)=>R(x,y,w*Math.max(q,.02),h,c,{o:Math.max(.25,q)});
+ const gox=(e,x,y,o=1,k=1)=>G(at2(e,x,y,k),Math.max(.25,o));
+ const ltx=(q,L0,x=140,y=90,d=66,z=30)=>L0.map(([n,c],i)=>O(x,y+i*d,z*.7,c,{st:I,w:3,o:Math.max(.25,q[i])})+T(x+z*1.5,y+10+i*d,n,z,I,800,'start',Math.max(.14,q[i]))).join('');
+  return {cbk,vbr,hbr,gox,ltx,nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK,mnt,hut,soup,flk,stov,log,loaf,bed,sld}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
 window.CONCEPTS=window.CONCEPTS||{};
