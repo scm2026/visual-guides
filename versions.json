@@ -754,6 +754,81 @@
      "hash": "038c886d7b30d14e"
     }
    ]
+  },
+  "isom550": {
+   "title": "ISOM 550 \u00b7 Data and Decision Analytics",
+   "short": "ISOM 550",
+   "version": "eae4ded130a4",
+   "built": "2026-12-30 05:15",
+   "bytes": 89980993,
+   "clips": 135,
+   "files": [
+    {
+     "url": "/isom550/index.html",
+     "bytes": 1568420,
+     "hash": "9763eb831cc50346"
+    },
+    {
+     "url": "/isom550/clips.json",
+     "bytes": 9222,
+     "hash": "cb5c7b91e552e41f"
+    },
+    {
+     "url": "/isom550/s/00-853ce5da85.js",
+     "bytes": 651416,
+     "hash": "853ce5da857ab5e0"
+    },
+    {
+     "url": "/isom550/s/01-f5049b4cf3.js",
+     "bytes": 9426618,
+     "hash": "f5049b4cf37a53eb"
+    },
+    {
+     "url": "/isom550/s/02-ec7a648bff.js",
+     "bytes": 958303,
+     "hash": "ec7a648bff293a54"
+    },
+    {
+     "url": "/isom550/s/03-4a5b49b282.js",
+     "bytes": 660161,
+     "hash": "4a5b49b28278d6f5"
+    },
+    {
+     "url": "/isom550/s/04-3cb4659a7c.js",
+     "bytes": 1364032,
+     "hash": "3cb4659a7c7f7f16"
+    },
+    {
+     "url": "/isom550/s/05-1496301388.js",
+     "bytes": 418943,
+     "hash": "1496301388429eda"
+    },
+    {
+     "url": "/isom550/s/06-aeeb8ca232.js",
+     "bytes": 1089585,
+     "hash": "aeeb8ca23259c814"
+    },
+    {
+     "url": "/isom550/m/p103558330d8954f4.bin",
+     "bytes": 20638097,
+     "hash": "103558330d8954f4"
+    },
+    {
+     "url": "/isom550/m/p801275b62ba8862c.bin",
+     "bytes": 20826267,
+     "hash": "801275b62ba8862c"
+    },
+    {
+     "url": "/isom550/m/p457a8b7d76c2d610.bin",
+     "bytes": 20903520,
+     "hash": "457a8b7d76c2d610"
+    },
+    {
+     "url": "/isom550/m/pead785e745a92f3b.bin",
+     "bytes": 11466409,
+     "hash": "ead785e745a92f3b"
+    }
+   ]
   }
  }
 }
