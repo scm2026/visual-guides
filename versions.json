@@ -3,15 +3,15 @@
   "act513": {
    "title": "ACT 513 \u00b7 Managerial Accounting",
    "short": "ACT 513",
-   "version": "ce8dfc243c2c",
-   "built": "2026-12-29 19:33",
-   "bytes": 128247488,
+   "version": "d346469d36dd",
+   "built": "2026-12-29 20:15",
+   "bytes": 128429532,
    "clips": 236,
    "files": [
     {
      "url": "/act513/index.html",
-     "bytes": 1995088,
-     "hash": "2216a57b8cd9053c"
+     "bytes": 2177132,
+     "hash": "8a5f3e5d0c798479"
     },
     {
      "url": "/act513/clips.json",
@@ -463,20 +463,20 @@
   "act512": {
    "title": "ACT 512 \u00b7 Financial Statement Analysis",
    "short": "ACT 512",
-   "version": "25e538659f20",
-   "built": "2026-12-29 20:04",
-   "bytes": 152509086,
-   "clips": 240,
+   "version": "641fc2f96c65",
+   "built": "2026-12-29 20:16",
+   "bytes": 155254237,
+   "clips": 244,
    "files": [
     {
      "url": "/act512/index.html",
-     "bytes": 2141935,
-     "hash": "16295a41c93539bf"
+     "bytes": 2303410,
+     "hash": "951a0b7ead0deb34"
     },
     {
      "url": "/act512/clips.json",
-     "bytes": 16395,
-     "hash": "24d71d5b41f45c87"
+     "bytes": 16671,
+     "hash": "5afd007da24d5144"
     },
     {
      "url": "/act512/s/00-71802c95db.js",
@@ -489,9 +489,9 @@
      "hash": "853ce5da857ab5e0"
     },
     {
-     "url": "/act512/s/02-2ccd269a9b.js",
-     "bytes": 4690312,
-     "hash": "2ccd269a9b77382e"
+     "url": "/act512/s/02-811b5e6959.js",
+     "bytes": 4750392,
+     "hash": "811b5e69597f5a0f"
     },
     {
      "url": "/act512/s/03-ec7a648bff.js",
@@ -544,24 +544,24 @@
      "hash": "b46976aac5e91b77"
     },
     {
-     "url": "/act512/m/pfe5b23bacc807df2.bin",
-     "bytes": 10503839,
-     "hash": "fe5b23bacc807df2"
+     "url": "/act512/m/p11356396be047241.bin",
+     "bytes": 13027159,
+     "hash": "11356396be047241"
     }
    ]
   },
   "stats": {
    "title": "Statistics in Plain English",
    "short": "Statistics",
-   "version": "52b266b4816b",
-   "built": "2026-12-29 19:33",
-   "bytes": 74730476,
+   "version": "afd3dca68297",
+   "built": "2026-12-29 20:15",
+   "bytes": 74819570,
    "clips": 166,
    "files": [
     {
      "url": "/stats/index.html",
-     "bytes": 1580709,
-     "hash": "968bee6d84ad31aa"
+     "bytes": 1669803,
+     "hash": "7dfa51686b187f1b"
     },
     {
      "url": "/stats/clips.json",
