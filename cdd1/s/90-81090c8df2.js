@@ -205,7 +205,19 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,PU,R,L,O,D,T,G,at2,tx,lab}=V3;
  const SPK=(x,y,w,h,V,mn,mx,bd,a=1,c=BL,o=1)=>{const Y=v=>y+h-(v-mn)/(mx-mn)*h,n=V.length,k=Math.max(1,Math.round(a*n));return G((bd?R(x,Y(bd[1]),w,Y(bd[0])-Y(bd[1]),'#CDE5D3'):'')+D('M'+V.slice(0,k).map((v,i)=>`${x+w*i/(n-1)} ${Y(v)}`).join('L')+(k<2?'l1 0':''),'none',{st:c,w:5,cap:1})+O(x+w*(k-1)/(n-1),Y(V[k-1]),7,c,{st:'#fff',w:2}),o)};
  /* row steps, one scale: B(x,y,h,k,[[value,colour,label,shown]..]) */
  const STP=(x,y,h,k,A)=>{let p=x;return A.map(([v,c,l,o=1])=>{const w=v*k,s=R(p,y,Math.max(w*o-2,0),h,c,{o:o>0?1:0})+(l&&o>.5?lab(p+w/2,y+h/2+8,l,'#fff',o,w>60?22:17):'');p+=w;return s}).join('')};
- return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK}})());
+/* the hut in the mountains (Anna) and what's in it; sliders (Leo) */
+const mnt=(q=1,o=1)=>G(at2(D('M-170 0L-70 -150L-20 -80L60 -190L190 0Z','#A9B7C6',{st:I,w:3})+D('M-90 -120L-70 -150L-50 -122L-62 -112L-72 -120ZM34 -154L60 -190L86 -152L70 -140L58 -152L46 -142Z','#fff',{st:I,w:2}),0,0,q),o);
+const hut=(q=1,sn=0)=>at2(R(-60,-56,120,56,'#A97B45',{st:I,w:3})+[0,1,2].map(i=>L(-60,-42+i*14,60,-42+i*14,'#7A4E2A',2)).join('')+D('M-76 -54L0 -104L76 -54Z','#7A4E2A',{st:I,w:3})+(sn>0?D('M-76 -54L0 -104L76 -54L60 -60L0 -96L-60 -60Z','#fff',{st:I,w:2,o:sn}):'')+R(-12,-36,24,36,'#5A3A1E',{st:I,w:2})+R(-48,-40,22,20,'#FBE7A1',{st:I,w:2})+R(26,-40,22,20,'#FBE7A1',{st:I,w:2}),0,0,q);
+const soup=(x,y,q=1,o=1)=>G(at2(D('M-26 -22H26Q24 0 8 0H-8Q-24 0 -26 -22Z','#E9EDF3',{st:I,w:3})+D('M-24 -22a24 6 0 0 1 48 0a24 6 0 0 1 -48 0',OR,{st:I,w:2.5})+[-8,6].map(a=>D(`M${a} -34q-6 -8 0 -14q6 -7 0 -14`,'none',{st:MU,w:3,cap:1,o:.6})).join(''),x,y,q),o);
+const flk=(x,y,r=8,o=1)=>G(L(x-r,y,x+r,y,BL,3)+L(x-r/2,y-r*.87,x+r/2,y+r*.87,BL,3)+L(x+r/2,y-r*.87,x-r/2,y+r*.87,BL,3),o);
+const stov=(x,y,q=1,fire=1,o=1)=>G(at2(R(-32,-60,64,54,'#5A6478',{st:I,w:3,r:4})+R(-20,-46,40,26,'#1E2536',{st:I,w:2})+(fire>0?D('M-10 -22q-6 -12 4 -20q2 8 8 4q8 8 2 16z',OR,{o:fire}):'')+L(-24,-6,-24,0,I,5)+L(24,-6,24,0,I,5)+R(12,-92,12,32,'#5A6478',{st:I,w:3}),x,y,q),o);
+const log=(x,y,q=1,o=1)=>G(at2([[-22,-10],[0,-10],[22,-10],[-11,-29],[11,-29],[0,-48]].map(([a,b])=>O(a,b,10,'#C99A62',{st:I,w:2.5})+O(a,b,4,'none',{st:'#7A4E2A',w:2})).join(''),x,y,q),o);
+const loaf=(x,y,q=1,o=1)=>G(at2(D('M-26 0q-10 -26 26 -26q36 0 26 26z','#D9A05B',{st:I,w:3})+[-12,0,12].map(a=>L(a-3,-20,a+3,-12,'#7A4E2A',2.5)).join(''),x,y,q),o);
+const bed=(x,y,q=1,o=1)=>G(at2(R(-46,-22,92,14,'#C5D8EC',{st:I,w:3})+R(-46,-42,8,42,'#7A4E2A',{st:I,w:2})+R(38,-30,8,30,'#7A4E2A',{st:I,w:2})+R(-36,-32,26,11,'#fff',{st:I,w:2}),x,y,q),o);
+/* a slider: v -1..1 */
+const sld=(x,y,h,v=0,c=BL,o=1)=>G(R(x-4,y,8,h,'#C9C2B4',{st:I,w:2,r:4})+[0,.25,.5,.75,1].map(k=>L(x-16,y+h*k,x-8,y+h*k,MU,2)).join('')+R(x-18,y+h*(.5-v*.5)-9,36,18,c,{st:I,w:3,r:4}),o);
+
+ return {nur,plan,sv,rota,VB,HB,W,AR,lamp,key,lock,plug,clk,firm,xls,riv,thf,dor,cam,swp,cone,sun2,icv,frz,cafe,kid,STP,nl,hous,hotl,oven,bik,whl,hal,shp,shi,tin,pot,par,SPK,mnt,hut,soup,flk,stov,log,loaf,bed,sld}})());
 V3.stage=(F,t,C)=>{V3.open3(F);const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  return '<rect width="960" height="440" fill="#FBFAF7" pointer-events="none"/>'+F.draw(t,C).replace(/<g data-card="(\w+)">/g,(m,k)=>'<g data-v="'+e(F.cards[k]||'')+'">')};
 window.CONCEPTS=window.CONCEPTS||{};
