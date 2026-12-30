@@ -1,33 +1,6 @@
-<!DOCTYPE html><html lang="en"><head><link rel="manifest" href="/manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Guides"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#0E1D45"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="robots" content="noindex,nofollow"><script>window.VGAPP={slug:"stats"};window.WEBCLIP=function(id){return "/stats/clip/"+encodeURIComponent(id)};if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(function(){});</script><script id="vgxh">if(self!==top&&/[?&]embed\b/.test(location.search)){window.XEMBED=1;try{if(parent.FilmAudio)window.FilmAudio=parent.FilmAudio}catch(e){}document.documentElement.classList.add('xembed')}</script><style id="vgxs">html.xembed aside.side,html.xembed #mapdock,html.xembed #maptab,html.xembed #cwfsx,html.xembed #cwrailbtn,html.xembed #vglib,html.xembed .xbtn,html.xembed #vsrch,html.xembed .crsbb{display:none!important}</style><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Statistics in Plain English, in films</title><script>/* One sound player for all films (2026-12-26). iPad and iPhone let a sound start only from a tap, and remember that permission per player. When every film
-   had a player of its own, autoplay started the next film silently. Here each film holds a light stand-in, and all of them speak through the same real player,
-   which the first tap unlocks for good. A stand-in keeps its own place, so a paused film goes on where it stopped. */
-window.FilmAudio = window.FilmAudio || (() => {
-  let el = null, own = null; const EV = ['ended', 'playing', 'timeupdate', 'pause'];
-  const real = () => { if (el) return el; el = new Audio(); el.preload = 'auto';
-    EV.forEach(n => el.addEventListener(n, () => { const o = own; if (!o) return; if (n === 'ended') { o._t = el.currentTime; o._on = false; } o.dispatchEvent(new Event(n)); }));
-    el.addEventListener('error', () => { const o = own; if (o && el.getAttribute('src')) { o._on = false; o.dispatchEvent(new Event('error')); } });
-    el.addEventListener('loadedmetadata', () => { const o = own; if (o) o._seat(); }); return el; };
-  return class FilmAudio extends EventTarget {
-    constructor() { super(); this._src = ''; this._t = 0; this._on = false; this._vol = 1; this._mute = false; this._rate = 1; this._def = 1; this._wait = false; this.preload = 'auto'; }
-    get _mine() { return own === this; }
-    _seat() { if (this._t > 0 && Math.abs(el.currentTime - this._t) > .03) { try { el.currentTime = this._t; } catch (e) { } } this._wait = false; this._tune(); }
-    _tune() { el.defaultPlaybackRate = this._def; el.playbackRate = this._rate; el.volume = this._vol; el.muted = this._mute; }
-    _claim() { const e = real(); if (this._mine) return e; const o = own; if (o) { if (!o._wait) o._t = e.currentTime; o._wait = false; if (o._on) { o._on = false; } }
-      own = this; this._wait = true; e.pause(); e.src = this._src; this._tune(); return e; }
-    get src() { return this._src; } set src(v) { this._src = v; if (this._mine) { own = null; } }
-    get currentTime() { return this._mine && !this._wait ? el.currentTime : this._t; }
-    set currentTime(v) { this._t = v; if (this._mine && !this._wait) { try { el.currentTime = v; } catch (e) { } } }
-    get paused() { return !this._on; } get ended() { return this._mine && el.ended; } get duration() { return this._mine ? el.duration : NaN; } get readyState() { return this._mine ? el.readyState : 0; }
-    get volume() { return this._vol; } set volume(v) { this._vol = v; if (this._mine) el.volume = v; }
-    get muted() { return this._mute; } set muted(v) { this._mute = v; if (this._mine) el.muted = v; }
-    get playbackRate() { return this._rate; } set playbackRate(v) { this._rate = v; if (this._mine) el.playbackRate = v; }
-    get defaultPlaybackRate() { return this._def; } set defaultPlaybackRate(v) { this._def = v; if (this._mine) el.defaultPlaybackRate = v; }
-    play() { const e = this._claim(); this._on = true; return e.play().then(() => { }, x => { if (this._mine && x && x.name !== 'AbortError') this._on = false; throw x; }); }
-    pause() { if (this._mine) { if (!this._wait) this._t = el.currentTime; el.pause(); } this._on = false; }
-  };
-})();
-</script><style>:root{--navy:#0E1D45;--gold:#8A6622;--gold2:#B8913A;--grey:#6E7380;--line:#DDE1EA;--light:#F4F5F8;--beige:#F4EEDF;--green:#2E6B4A;--red:#A33A2B;--qb:#E7F2EA;--qbl:#9CCBA6}
+<!DOCTYPE html><html lang="en"><head><link rel="manifest" href="/manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Guides"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#0E1D45"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="robots" content="noindex,nofollow"><script>window.VGAPP={slug:"stats"};window.WEBCLIP=function(id){return "/stats/clip/"+encodeURIComponent(id)};if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(function(){});</script><script id="vgxh">if(self!==top&&/[?&]embed\b/.test(location.search)){window.XEMBED=1;try{if(parent.FilmAudio)window.FilmAudio=parent.FilmAudio}catch(e){}document.documentElement.classList.add('xembed')}</script><style id="vgxs">html.xembed aside.side,html.xembed #mapdock,html.xembed #maptab,html.xembed #cwfsx,html.xembed #cwrailbtn,html.xembed #vglib,html.xembed .xbtn,html.xembed #vsrch,html.xembed .crsbb{display:none!important}</style><script>window.EXCMP = window.EXCMP || ((a, b) => { const f = k => { const m = /^m([dpcirs])(\d+)(.*)$/.exec(k); return m ? 'm' + m[2] + 'dpcirs'.indexOf(m[1]) + m[3] : k; }; const x = f(a), y = f(b); return x < y ? -1 : x > y ? 1 : 0; });   // the order of the exams of a chapter (2026-12-28, Sid): definitions, purpose (30 Dec 2026), concepts, intuition, reasoning, case
+</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statistics in Plain English, in films</title><style>:root{--navy:#0E1D45;--gold:#8A6622;--gold2:#B8913A;--grey:#6E7380;--line:#DDE1EA;--light:#F4F5F8;--beige:#F4EEDF;--green:#2E6B4A;--red:#A33A2B;--qb:#E7F2EA;--qbl:#9CCBA6}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;font:16px/1.55 "Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:#1B2233;background:#fff;display:flex}
 a{color:var(--navy)}
@@ -2455,7 +2428,7 @@ F.addTabs=(name,o)=>{const cur=F[name];if(!cur)return;const list=cur._list?cur._
     // ── film playback
     let t = 0, playing = false, raf = 0, t0 = 0, base = 0, started = false, mine = false, rate = RATE.get();
     P.follow(spd, r => { if (playing) { base = t; t0 = performance.now(); } rate = r; spd.textContent = r + '×'; au.defaultPlaybackRate = r; if (src) au.playbackRate = r; });
-    const au = new (window.FilmAudio || Audio)(); let src = null, wantAudio = !!C.audio; if (P.volume) P.volume(spd, au);
+    const au = new Audio(); let src = null, wantAudio = !!C.audio; if (P.volume) P.volume(spd, au);
     const beatAt = x => { let k = 0; C.beats.forEach((b, i) => { if (x >= b.t - 1e-3) k = i; }); return k; };
     let lastSig = '';
     function show(x) {
@@ -3526,7 +3499,7 @@ F.addTabs=(name,o)=>{const cur=F[name];if(!cur)return;const list=cur._list?cur._
       if (k === 'rad') { const x = host.querySelector(`.wctl input[type=radio][name="${id}"][value="${val}"]`); if (!x || x.checked) return null; x.checked = true; return x; }
       const x = inp(id), before = x.value; x.value = String(val); return x.value !== before ? x : null; };
     const v0 = readVals();
-    const au = new (window.FilmAudio || Audio)(); let src = null, wantAudio = !!C.audio;
+    const au = new Audio(); let src = null, wantAudio = !!C.audio;
     let t = 0, playing = false, raf = 0, t0 = 0, base = 0, started = false, rate = RATE.get();
     follow(spd, r => { if (playing) { base = t; t0 = performance.now(); } rate = r; spd.textContent = r + '×'; au.defaultPlaybackRate = r; if (src) au.playbackRate = r; });
     volume(spd, au);
@@ -3882,7 +3855,7 @@ F.addTabs=(name,o)=>{const cur=F[name];if(!cur)return;const list=cur._list?cur._
           seek = box.querySelector('.cwseek'), tm = box.querySelector('.cwt'), chips = [...box.querySelectorAll('.cwbeats button')];
     let spd = box.querySelector('.cwspd');
     if (!spd) { spd = document.createElement('button'); spd.type = 'button'; spd.className = 'cwspd'; spd.title = 'playback speed'; play.after(spd); }
-    const au = new (window.FilmAudio || Audio)(); let src = null, wantAudio = !!C.audio;
+    const au = new Audio(); let src = null, wantAudio = !!C.audio;
     const key = 'cw:' + box.dataset.concept;
     let t = 0, playing = false, raf = 0, t0 = 0, base = 0, rate = RATE.get(), saved = 0;
     let wide = 0; const W0 = C.W || 960, H0 = C.H || 440;   // 16:9 layout in theatre (box._wide)
@@ -5816,7 +5789,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
     function strip(ended) { let cd = stage.querySelector(':scope > .bpcard'); if (!cd) { cd = document.createElement('div'); cd.className = 'bpcard'; stage.appendChild(cd); } clearTimeout(stage._bpt);
       const W = basics(show).filter(x => bWord(x)), at = () => bplay ? W.findIndex(x => x.j === bplay.j && x.k === bplay.k) : -1, k = at(), cur0 = W[k], nb = W[k + 1];
       if (!cur0) { cd.hidden = true; return; } const cw = bWord(cur0), nw = nb && bWord(nb), auto = all2 || bAuto();
-      if (ended && !nb) { cd.innerHTML = '<small>That was the last word</small><b>' + esc(cw.w) + '</b><span>Your film carries on in the other window.</span>'; cd.hidden = false; cd.onclick = null; bDone(false); stage._bpt = setTimeout(() => { cd.hidden = true; }, 5000); return; }
+      if (ended && !nb) { cd.innerHTML = '<small>That was the last word</small><b>' + esc(cw.w) + '</b><span>' + (show <= -100 ? 'Pick another lesson in the other window.' : 'Your film carries on in the other window.') + '</span>'; cd.hidden = false; cd.onclick = null; bDone(false); stage._bpt = setTimeout(() => { cd.hidden = true; }, 5000); return; }
       cd.classList.toggle('now', !ended);
       cd.innerHTML = ended ? `<small>Next · ${k + 2} of ${W.length}</small><b>${esc(nw.w)}</b><span>${esc(nw.p)}</span>${auto ? '<i class="bpbar"><i></i></i>' : ''}<button data-nx>▶ ${auto ? 'Now' : 'Next'}</button><button data-st>Stop here</button>`
         : `<small>Now · ${k + 1} of ${W.length}</small><b>${esc(cw.w)}</b><span>${esc(cw.p)}</span>${k > 0 ? '<button data-pv class="g">◀ Previous</button>' : ''}${nb ? `<button data-nx>▶ Next: ${esc(nw.w)}</button>` : ''}<button data-st>Stop here</button>`;
@@ -5861,7 +5834,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
       const RB = basics(i), RW = RB.filter(b => bWord(b)), RD = RB.filter(b => !bWord(b)), isOn = b => bplay && bplay.j === b.j && bplay.k === b.k;
       rail.hidden = false; document.body.style.setProperty('--ccrw', '318px');
       const keep = rail.querySelector('.bsrch'), had = keep && document.activeElement === keep;
-      rail.innerHTML = `<div class="rh">Words in this film <small>${RW.length}</small></div>` + (RW.length > 3 ? `<input class="bsrch" type="search" placeholder="Find a word" aria-label="Find a word" value="${esc(bq2)}">` : '') +
+      rail.innerHTML = `<div class="rh">${i <= -100 ? 'In this lesson' : 'Words in this film'} <small>${RW.length}</small></div>` + (RW.length > 3 ? `<input class="bsrch" type="search" placeholder="Find a word" aria-label="Find a word" value="${esc(bq2)}">` : '') +
         (RW.length > 1 ? `<button class="rall" data-ball2>${all2 ? '■ Stop Play all' : '▶ Play all ' + RW.length}</button>` : '') +
         RW.map(b => { const w = bWord(b); return `<button data-rw="${RB.indexOf(b)}" data-w="${esc(w.w)}" class="${isOn(b) ? 'on' : ''}" title="Play this word's scene"><i class="${bSeen(b) ? 'ok' : ''}">${isOn(b) ? '▶' : bSeen(b) ? '✓' : '○'}</i>${esc(w.w)}<small>${esc(w.p)}</small></button>`; }).join('') +
         (RD.length ? `<div class="rd">${RW.length ? 'Deeper: earlier films' : ''}</div><div class="rd2">` + RD.map(b => `<button data-rw="${RB.indexOf(b)}" title="${esc(b.why)}">${esc(bLab(b))}</button>`).join('') + '</div>' : '') +
@@ -5924,13 +5897,13 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
     rail.addEventListener('input', e => { if (!e.target.matches('.bsrch')) return; bq2 = e.target.value; bFilter(rail, bq2); });
     stage.addEventListener('cwword', e => { const W = basics(show).filter(x => bWord(x)), k = bplay ? W.findIndex(x => x.j === bplay.j && x.k === bplay.k) : -1, nb = W[k + e.detail]; if (nb) startB(nb, false); });
     rail.addEventListener('keydown', e => { if (!e.target.matches('.bsrch')) return; e.stopPropagation(); if (e.key === 'Enter') { const r = [...rail.querySelectorAll('[data-rw]')].find(x => !x.hidden); if (r) r.click(); } }, true);
-    addEventListener('message', e => { const d = e.data; if (!d || d.crs !== 'basicall' || !(d.i >= 0) || !L[d.i]) return; view = 'basics'; show = d.i; pin = false; extra = null; const W = basics(show).filter(x => bWord(x)); if (W[0]) { all2 = true; startB(W[0], false); } else paintC(); });
+    addEventListener('message', e => { const d = e.data; if (!d || d.crs !== 'basicall') return; if (d.pack) BASMOD.take(d.i, d.pack); if (!(d.i >= 0 || d.i <= -100) || !L[d.i]) return; view = 'basics'; show = d.i; if (d.i <= -100) live = d.i; pin = false; extra = null; const W = basics(show).filter(x => bWord(x)); if (W[0]) { all2 = true; startB(W[0], false); } else paintC(); });
     function startB(pick, ask) { const s0 = keySpan(pick.j, pick.k); if (ask) { try { if (window.opener) window.opener.postMessage({crs: 'basicstart'}, '*'); } catch (e) { } }   // the main film pauses: one narration at a time
       onBasic({j: pick.j, k: pick.k, a: s0.a, e: s0.e}); }
     // Basics sent from the main window (course.js secondTrip): show its board, play its key moment, then hand the film back
     function bDone(stopIt, next) { if (!bplay) return; const bx = L[bplay.j].box; clearInterval(bplay.tm); bplay = null; if (stopIt && bx._stop) bx._stop(); if (stopIt && cc) { try { cc._stop(); } catch (e) { } } if (next) return; all2 = false;   // next: another word follows at once
       try { if (window.opener) window.opener.postMessage({crs: 'basicdone'}, '*'); } catch (e) { } const was = show; pin = false; show = live; extra = null; if (show !== was) stage.innerHTML = ''; paintC(); }
-    addEventListener('message', e => { const d = e.data; if (!d || d.crs !== 'basic' || !L[d.j]) return; onBasic(d); });
+    addEventListener('message', e => { const d = e.data; if (!d || d.crs !== 'basic' || !L[d.j]) return; if (d.les) { BASMOD.take(d.les, d.pack); if (bplay) bDone(true, true); view = 'basics'; live = show = d.les; pin = false; extra = null; all2 = false; } onBasic(d); });
     function onBasic(d) { if (bplay) bDone(true, true);
       if (view === 'basics') { const pk = basics(show).find(b => b.j === d.j && b.k === d.k) || {j: d.j, k: d.k}; bMark(pk); bplay = {j: d.j, k: d.k, b: pk, until: d.e}; paintC();
         const c = clipLoad(d, armed); if (!c) { bDone(false); return; } if (!armed) armCard(c); else strip(false);
@@ -5971,6 +5944,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
     // a word's own scene, start to end (2026-12-18, Sid: "abrupt/rough start and ends in the basics series"): the 3-second lead-in
     // began inside the previous scene's last sentence and the 25-second cap stopped mid-sentence; now it starts where the scene starts
     // and stops where the next one begins (at most 60 s), with a fade at both ends (bSoft)
+    if (k >= 1000 && window.BSPAN && BSPAN[k - 1000]) { const q = BSPAN[k - 1000]; return {a: q[0], e: Math.min(q[1], d)}; }
     if (k >= 0 && B[k]) { const a = B[k].t, e = Math.min(k + 1 < B.length ? B[k + 1].t : d, a + 60); return {a: Math.max(0, a - .05), e: Math.max(e, Math.min(d, a + 6))}; }
     const kb = keyBeat(j); return {a: Math.max(0, kb.a - KLEAD), e: Math.min(kb.e + 4, kb.a + 25, d)}; }
   const BSC = [];
@@ -5986,10 +5960,10 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
   function prePick(i) { const P = window.PREREQ, x = L[i]; if (!P || !x) return null; const slug = x.box && x.box.dataset && x.box.dataset.concept, T = P[x.uno + '|' + x.board];
     const E = Array.isArray(P['film:' + slug]) ? P['film:' + slug].concat((Array.isArray(T) ? T : []).filter(e => !/^basics:/.test(e.w || ''))) : T; if (!Array.isArray(E)) return null;
     const M = preIdx(); return E.map(e => { const j = M.get(e.f); if (j == null || j === i) return null; const C = L[j].box._C || (window.CONCEPTS || {})[L[j].box.dataset.concept] || {}, B = C.beats || [];
-      let k = typeof e.b === 'number' ? e.b : B.findIndex(b => (b.name || '') === e.b); if (!(k >= 0 && B[k])) k = -1;
+      let k = typeof e.b === 'number' ? e.b : B.findIndex(b => (b.name || '') === e.b); if (!((k >= 0 && B[k]) || (k >= 1000 && window.BSPAN && BSPAN[k - 1000]))) k = -1;
       return {j, k, kind: 'pre', why: e.w || 'it builds on this'}; }).filter(Boolean); }
   function basics(i) {
-    if (BSC[i]) return BSC[i]; { const pp = prePick(i); if (pp) return (BSC[i] = pp); } const x = L[i]; if (!x || isPrimer(i)) return (BSC[i] = []);
+    if (i <= -100) return window.BASMOD ? BASMOD.list(i) : []; if (BSC[i]) return BSC[i]; { const pp = prePick(i); if (pp) return (BSC[i] = pp); } const x = L[i]; if (!x || isPrimer(i)) return (BSC[i] = []);
     const text = filmText(x) + ' ' + x.board, N = ((window.NAVPLAN || {}).levels || {}).primer_needs || {}, pr = [];
     primerIndex().forEach(p => { const need = (N[p.b] || []).some(([u, pre]) => String(x.uno) === String(u) && x.board.startsWith(pre));
       const ms = p.re ? (text.match(p.re) || []) : []; if (!need && !ms.length) return;
@@ -6032,7 +6006,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
   // Basics for a film on the page (2026-12-14, Sid: "for each video (other than the basics series), include the button that routes to the
   // relevant basics video, with the popup screen and 2nd screen option"): js/autoplay.js puts "◇ Basics (n)" beside Play and calls
   // COURSE.pageBas(box). The list, the side panel (popup) and the second screen then serve that film; 'Here' means the popup on the page.
-  let pgI = -1; const BI = () => (on && cur >= 0) ? cur : (pgI >= 0 ? pgI : cur);
+  let pgI = -1; const BI = () => window.BASMOD && BASMOD.ctx <= -100 ? BASMOD.ctx : (on && cur >= 0) ? cur : (pgI >= 0 ? pgI : cur);
   function basClose() { bc = -1; bq = ''; if (bbox) { bbox.remove(); bbox = null; } }
   // a click or tap anywhere outside the Basics list closes it (2026-12-11, Sid); the buttons that open it toggle it themselves
   addEventListener('pointerdown', e => { if (!bbox || !e.target || !e.target.closest) return; const t = e.target;
@@ -6089,7 +6063,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
   // Play all (2026-12-18: two places only): one word after another in the popup, or on the second screen, a card between each
   function basAll() { const items = basics(BI()).filter(b => bWord(b)); if (!items.length || !L[BI()]) return; basClose();
     if (bWhere(bAlt) === 'second') { const main = mainBox(), was = !!(main && main._playing && main._playing()); if (was) main._stop(); secWas = was ? main : null; compSend(true);
-      const msg = {crs: 'basicall', i: BI()}; if (!compLive()) { pendB = msg; compOpen(); note('Opening the second screen for Basics…'); return; }
+      const msg = {crs: 'basicall', i: BI(), pack: BI() <= -100 ? BASMOD.pack(BI()) : 0}; if (!compLive()) { pendB = msg; compOpen(); note('Opening the second screen for Basics…'); return; }
       try { comp.postMessage(msg, '*'); } catch (e) { } note('Basics: all ' + items.length + ' words on your second screen · your film carries on after'); return; }
     const [first, ...rest] = items; basSide(first); if (side) side.queue = rest; }
   function basicGo(b, alt) { if (!b) return; bMark(b); const d = bWhere(alt || bAlt); bAlt = false;
@@ -6160,7 +6134,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
     setHome(i, 0, 'Slow down'); return qStart('slow', B.map(bItem), {then: i, res: i}); }
   const mainBox = () => (on && cur >= 0 && L[cur] ? L[cur].box : null) || [...document.querySelectorAll('.cwatch')].find(o => o._playing && o._playing()) || null;
   function sideResume() { if (!side || !side.main || !side.was) return; const m = side.main; side.was = false; if (m.isConnected && m._toggle && !(m._playing && m._playing())) m._toggle(); }
-  function sideClose() { if (!side) return; const sd = side; sideResume(); side = null; clearInterval(sd.tm); try { if (sd.c && sd.c._stop) sd.c._stop(); } catch (e) { } if (sd.el) { if (sd.el._ico) sd.el._ico.remove(); sd.el.remove(); } }
+  function sideClose() { if (!side) return; const sd = side; try { sideResume(); } catch (e) { } side = null; clearInterval(sd.tm); try { if (sd.c && sd.c._stop) sd.c._stop(); } catch (e) { } if (sd.el) { if (sd.el._ico) sd.el._ico.remove(); sd.el.remove(); } }
   // The side panel (update 45, 2026-12-11, Sid: "it shows all the basics films associated with a particular film. It
   // automatically updates when the film changes"). One window: a header you drag, a row with every Basics film of the film
   // it serves (click one to play its key moment there), the film itself, and the corner grip. When the course moves to the
@@ -6180,7 +6154,8 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
     if (side && side.el && side.el.isConnected) return side;
     const el = document.createElement('div'); el.className = 'crsside' + (ls.get('sidepos') === 'l' ? ' l' : '');
     el.innerHTML = `<div class="sh"><span class="ml">Basics</span><b></b><button data-s="all" title="Play the whole film">▶ All</button><button data-s="out" title="Move Basics to its own window, which you can drag to another screen">⧉ Other screen</button><button data-s="min" title="Fold the panel to its header bar">–</button><button data-s="flip" title="Move the panel back to a side (left or right) at its usual size">⇆</button><button data-s="x" title="Close and go back to your film">✕</button></div><div class="pkr"></div><div class="sbc"></div><div class="sb"></div>`;
-    document.body.appendChild(el); const fit = winify(el, el.querySelector('.sh'), 'sidewin', {ico: '<b>◇</b><span>Basics</span><i></i>', tip: 'Basics: click to open, drag to move'});
+    document.body.appendChild(el); el.addEventListener('touchend', e => { if (!e.target.closest('[data-s="x"]')) return; e.preventDefault(); e.stopPropagation(); sideClose(); }, {passive: false});   // iPad: ✕ acts on the touch itself, not on the click that may follow (2026-12-26)
+    const fit = winify(el, el.querySelector('.sh'), 'sidewin', {ico: '<b>◇</b><span>Basics</span><i></i>', tip: 'Basics: click to open, drag to move'});
     side = Object.assign(side || {}, {el, fit, c: null, of: sideOf()});
     // another film's Basics, and catching up with what plays (2026-12-14): the picker row from js/autoplay.js (window.CWPICK)
     if (window.CWPICK) side.pk = CWPICK.bar(el.querySelector('.pkr'), side.pkst = {follow: (() => { const pb = CWPICK.playing(); return !pb || !!(L[side.of] && pb === L[side.of].box); })(), box: () => side && L[side.of] ? L[side.of].box : null,
@@ -6197,7 +6172,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
       if (t.dataset.sb != null) { side.queue = null; sideLoad(basics(side.of)[+t.dataset.sb], true); return; }
       const a = t.dataset.s;
       if (a === 'out') { const b = side.b; sideClose(); if (b) secondTrip(b); else compOpen(); return; }   // a page can't leave its browser window: a real window can (2026-12-14)
-      if (a === 'x') sideClose(); else if (a === 'min') { const sh = el.classList.toggle('shade'); t.textContent = sh ? '▢' : '–'; t.title = sh ? 'Open the panel again' : 'Fold the panel to its header bar'; }   // folds to its title bar (2026-12-14, Sid) else if (a === 'flip') { if (el.classList.contains('fr')) { winReset(el, 'sidewin'); return; } el.classList.toggle('l'); ls.set('sidepos', el.classList.contains('l') ? 'l' : 'r'); }
+      if (a === 'x') sideClose(); else if (a === 'min') { const sh = el.classList.toggle('shade'); t.textContent = sh ? '▢' : '–'; t.title = sh ? 'Open the panel again' : 'Fold the panel to its header bar'; }   /* folds to its title bar (2026-12-14, Sid) */ else if (a === 'flip') { if (el.classList.contains('fr')) { winReset(el, 'sidewin'); return; } el.classList.toggle('l'); ls.set('sidepos', el.classList.contains('l') ? 'l' : 'r'); }
       else if (a === 'all' && c) { const m = mainBox(); if (m && m !== c && m._playing && m._playing()) { side.main = m; side.was = true; } side.until = null; el.classList.remove('done'); c._jump(0); if (!c._playing()) c._toggle(); } };
     return side; }
   function sideChips() { if (!side || !side.el) return; const Bs = basics(side.of), row = side.el.querySelector('.sbc');
@@ -6229,11 +6204,11 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
     let band = host.querySelector(':scope > .bpspan'); if (!band) { band = document.createElement('i'); band.className = 'bpspan'; band.innerHTML = '<b></b>'; band.title = 'This word\'s scene: it stops at the tick'; host.appendChild(band); }
     const place = () => { if (!band.isConnected) { removeEventListener('resize', place); return; } const w = sk.offsetWidth, x = sk.offsetLeft, y = sk.offsetTop + sk.offsetHeight / 2;
       band.style.left = (x + w * a / d) + 'px'; band.style.width = Math.max(3, w * (Math.min(e, d) - a) / d) + 'px'; band.style.top = (y - 7) + 'px'; };
-    place(); setTimeout(place, 300); addEventListener('resize', place); }
+    place(); [300, 1000, 2000, 3500].forEach(t => setTimeout(place, t)); addEventListener('resize', place); }   // the row of buttons fills up in steps, and a small window wraps it
   function bCard(host, o) {
     if (!host) return; let cd = host.querySelector(':scope > .bpcard'); if (!cd) { cd = document.createElement('div'); cd.className = 'bpcard'; host.appendChild(cd); } clearTimeout(host._bpt);
     const w = o.next && bWord(o.next);
-    if (!o.next) { cd.innerHTML = '<b>That was the last word for this film.</b><small>Your film carries on.</small>'; cd.hidden = false; o.end(); host._bpt = setTimeout(() => { cd.hidden = true; }, 4000); return; }
+    if (!o.next) { cd.innerHTML = side && side.of <= -100 ? '<b>That was the last one in this lesson.</b><small>Pick another lesson, or close the window.</small>' : '<b>That was the last word for this film.</b><small>Your film carries on.</small>'; cd.hidden = false; o.end(); host._bpt = setTimeout(() => { cd.hidden = true; }, 4000); return; }
     cd.innerHTML = `<small>Next · ${o.k + 1} of ${o.n}</small><b>${esc(w ? w.w : short(L[o.next.j].board, 50))}</b>${w ? `<span>${esc(w.p)}</span>` : ''}` +
       (o.auto ? '<i class="bpbar"><i></i></i><button data-bpn>▶ Now</button><button data-bpx>Stop here</button>' : '<button data-bpn>▶ Next</button><button data-bpx>Stop here</button>');
     cd.hidden = false; const done = go => { clearTimeout(host._bpt); cd.hidden = true; if (go) o.go(); else o.end(); };
@@ -6253,7 +6228,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
     if (auto) c._toggle();   // starting it stops your film: one narration at a time
     const fin = () => { if (!side || side.c !== c) return; side.until = null;
       const Bs = basics(side.of).filter(x => bWord(x)), k = Bs.findIndex(x => x.j === b.j && x.k === b.k), nb = side.queue && side.queue.length ? side.queue[0] : k >= 0 ? Bs[k + 1] : null;
-      bCard(side.el.querySelector('.sb'), {next: nb, k: k + 1, n: Bs.length, auto: !!(side.queue && side.queue.length) || bAuto(), go: () => { if (side && side.queue && side.queue.length) side.queue.shift(); if (side) { bMark(nb); sideLoad(nb, true); } },
+      bCard(side.el.querySelector('.sb'), {next: nb, k: k + 1, n: Bs.length, auto: side.el.classList.contains('bmex') ? bAuto() : !!(side.queue && side.queue.length) || bAuto(), go: () => { if (side && side.queue && side.queue.length) side.queue.shift(); if (side) { bMark(nb); sideLoad(nb, true); } },
         end: () => { if (side) { side.queue = null; side.el.classList.add('done'); sideResume(); } } }); };
     sd.tm = setInterval(() => { if (!side || side.c !== c || !side.until || !c._playing()) return; if (c._time() >= side.until) { c._stop(); fin(); } }, 200);
     c.addEventListener('cwend', () => { if (side && side.c === c && side.until) fin(); else if (side && side.c === c) { side.el.classList.add('done'); sideResume(); } });
@@ -6325,7 +6300,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
   addEventListener('resize', () => { if (side && side.fit) side.fit(); });
   function secondTrip(b) {
     if (ONEWIN) { basSide(b); return; }   // one window: the popup instead
-    basClose(); const main = mainBox(), was = !!(main && main._playing && main._playing()), s = keySpan(b.j, b.k), msg = {crs: 'basic', j: b.j, k: b.k, a: s.a, e: s.e}; compSend(true);
+    basClose(); const main = mainBox(), was = !!(main && main._playing && main._playing()), s = keySpan(b.j, b.k), msg = {crs: 'basic', j: b.j, k: b.k, a: s.a, e: s.e, les: BI() <= -100 ? BI() : 0, pack: BI() <= -100 ? BASMOD.pack(BI()) : 0}; compSend(true);
     if (was) main._stop(); secWas = was ? main : null;
     if (!compLive()) { pendB = msg; compOpen(); note('Opening the second screen for Basics…'); return; }
     try { comp.postMessage(msg, '*'); } catch (e) { } note('Basics is playing on your second screen · your film carries on when it ends');
@@ -6338,7 +6313,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
   // t: word, p: plain meaning}}): the hover offers that scene first, the plain meaning beside it
   function termBasic(term) { const T = window.TERMBASICS || {}, e = T[String(term || '').toLowerCase().trim()]; if (!e) return '';
     const j = preIdx().get(e.f); if (j == null) return ''; const C = L[j].box._C || (window.CONCEPTS || {})[L[j].box.dataset.concept] || {}, B = C.beats || [];
-    const k = B.findIndex(x => (x.name || '') === e.b);
+    const k = typeof e.b === 'number' ? e.b : B.findIndex(x => (x.name || '') === e.b);
     return `<div class="gprim"><button type="button" data-prim="${j}|${k}">▶ basics: ${esc(e.t)}, ${esc(short(e.p, 60))}</button></div>`; }
   window.GLOSSX = term => { if (!L.length) return ''; const tb = termBasic(term); if (tb) return tb; const hits = primerIndex().filter(p => p.re && (p.re.lastIndex = 0, p.re.test(term))); if (!hits.length) return '';
     return '<div class="gprim">' + hits.slice(0, 2).map(p => { const j = p.ids[0], k = beatFor(j, term); return `<button type="button" data-prim="${j}|${k}">▶ 1-min primer: ${esc(short(p.b, 46))}</button>`; }).join('') + '</div>'; };
@@ -6359,7 +6334,7 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
   function begin(i) { if (!bar) mkBar(); on = true; fol = ls.get('focus') === '1' || document.body.classList.contains('fsmode'); stopOn = ls.get('stop') === '1'; away = false; curMod = null; document.body.classList.add('crson'); cur = -1; card(i); }
   function end() { Q = null; qbarPaint(); hpClose(); basClose(); if (th) thOff(); trip = null; bbarPaint(); partClose(); on = false; away = false; curMod = null; document.body.classList.remove('crsmodon', 'thpiece', 'thnocur'); waiting = false; clearInterval(timer); close('.crscard'); document.body.classList.remove('crson'); document.querySelectorAll('.cwatch').forEach(o => o._stop && o._stop()); }
   function init() {
-    build(); if (!L.length) return;
+    build(); if (!L.length) return; if (window.BASMOD) BASMOD.seat(L);
     if (location.hash === '#crscomp') { compInit(); return; }   // the second screen
     { const sm = +(ls.get('short') || 0); if (sm > 0) try { SC = planShort(sm, window.CWRATE ? window.CWRATE.get() : 1); } catch (e) { SC = null; } }   // the short course chosen last time
     { const lv = ls.get('lvl'); if (lv) { const [k, m] = lv.split('|'); try { SC = applyTL(planLevel(+k, m)); } catch (e) { SC = null; } } }   // or the level
@@ -6387,12 +6362,12 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
     new MutationObserver(() => { if (!on || moving) return; const m = document.body.classList.contains('fsmode'); if (m !== fol) { fol = m; ls.set('focus', m ? '1' : '0'); paint(); paintMods(); } })
       .observe(document.body, {attributes: true, attributeFilter: ['class']});
     setInterval(() => { if (on) paint(); }, 1000);
-    window.COURSE = {winify: (el, hd, key, opt) => winify(el, hd, key, opt), winReset: (el, key) => winReset(el, key), pageMods: box => { const i = L.findIndex(x => x.box === box); if (i < 0) return []; const out = mods(L[i]).slice(1).map(m => Object.assign({}, m, {fbox: m.fi != null && L[m.fi] ? L[m.fi].box : null}));
+    window.COURSE = {basAll: () => basAll(), winify: (el, hd, key, opt) => winify(el, hd, key, opt), winReset: (el, key) => winReset(el, key), pageMods: box => { const i = L.findIndex(x => x.box === box); if (i < 0) return []; const out = mods(L[i]).slice(1).map(m => Object.assign({}, m, {fbox: m.fi != null && L[m.fi] ? L[m.fi].box : null}));
         // every module of the film's session too (2026-12-14, Sid: "the pieces must have all the modules, including the newly added
         // definitions"): the session's Key definitions board and its exams (definitions, reasoning, chapter, the week's)
         const f = box.closest('figure.board'), sec = f && f.closest('section.session'); if (!sec) return out;
         const dfg = sec.querySelector('[data-defmod]'), dfig = dfg && dfg.closest('figure.board'); if (dfig) out.push({el: dfig, kind: 'defs', lab: 'Key definitions'});
-        const EX = window.EXAMS || {}, wk = (sec.id.match(/^s(\d+)-/) || [])[1], ks = Object.keys(EX).sort().filter(k => EX[k].sessionOf === sec.id || (wk && (k === 'wk' + wk.padStart(2, '0') || k === 'bw' + wk.padStart(2, '0'))));
+        const EX = window.EXAMS || {}, wk = (sec.id.match(/^s(\d+)-/) || [])[1], ks = Object.keys(EX).sort(window.EXCMP).filter(k => EX[k].sessionOf === sec.id || (wk && (k === 'wk' + wk.padStart(2, '0') || k === 'bw' + wk.padStart(2, '0'))));
         if (ks.length) out.push({el: null, kind: 'exams', lab: 'Exams', keys: ks});
         return out; },   // the film's pieces, for the page (js/autoplay.js)
       pageBasics: box => { const i = L.findIndex(x => x.box === box); return i < 0 ? [] : basics(i).filter(b => L[b.j] && L[b.j].box !== box); }, pageIdx: box => L.findIndex(x => x.box === box), pageBoard: box => { const x = L.find(y => y.box === box); return x ? x.board : ''; },
@@ -6415,7 +6390,10 @@ body.ccbv .ccrail .rall{display:block;width:100%;margin:0 0 8px;border:0;border-
   const KEY = (window.GID || 'vg') + ':autoplay';
   let on = (() => { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } })();
   const save = () => { try { localStorage.setItem(KEY, on ? '1' : '0'); } catch (e) { } };
-  window.CWAUTOON = () => on;   // js/course.js: Basics clips carry on to the next word when Autoplay is on (2026-12-18)
+  let exOn = (() => { try { return localStorage.getItem(KEY + 'x') !== '0'; } catch (e) { return true; } })();   // the exam window has its own Autoplay, on until it is turned off there (2026-12-26, Sid)
+  const inEx = () => { const s = window.COURSE && COURSE.side && COURSE.side(); return !!(s && s.el && s.el.classList.contains('bmex')); }, eff = () => inEx() ? exOn : on;
+  window.CWAUTOPAINT = () => paint();
+  window.CWAUTOON = () => eff();   // js/course.js: Basics clips carry on to the next word when Autoplay is on (2026-12-18)
   const COPY = '.crsside, .ccplay, .exsq';   // working copies: the Basics popup, the second screen's stage, the exam scenes
   const films = () => (window.CWA ? CWA() : [...document.querySelectorAll( '.cwatch, .watch')]).filter(b => b._play0 && !b.closest(COPY));
   // a Basics copy gets the same controls as the main player (2026-12-18, Sid: "I just want the same player, with the same controls");
@@ -6446,7 +6424,7 @@ body.cwstaged .crsbas{bottom:96px}
 body.cwstaged .cwtip,body.cwstaged #shp,body.cwstaged #pop,body.cwstaged .cwprev,body.cwstaged .cwtoast,body.cwstaged #bzlb{z-index:9900!important}   /* hover cards above the full-screen stage (2026-12-15, Sid: hovers did nothing in full screen) */
 body.cwstaged.cwrail #sidegrip{z-index:9650;display:block}body.cwstaged:not(.cwrail) #sidegrip{display:none}`;
   document.head.appendChild(css);
-  function paint() { document.querySelectorAll('.cwap').forEach(a => { a.textContent = on ? '⏭ Autoplay on' : '⏭ Autoplay off'; a.classList.toggle('on', on); a.setAttribute('aria-pressed', on); }); }
+  function paint() { document.querySelectorAll('.cwap').forEach(a => { const v = a.closest('.bmex') ? exOn : on; if (a._v === v) return; a._v = v; a.textContent = v ? '⏭ Autoplay on' : '⏭ Autoplay off'; a.classList.toggle('on', v); a.setAttribute('aria-pressed', v); }); }
   function decorate() {
     films().concat(copies()).forEach(b => { if (b._apd) return; const p = b.querySelector('.cwplay'); if (!p) return; b._apd = 1; const cp = !!b.closest(COPY);
       const a = document.createElement('button'); a.type = 'button'; a.className = 'cwap'; a.title = 'Autoplay: when this film ends, go straight to the next one';
@@ -6461,7 +6439,7 @@ body.cwstaged.cwrail #sidegrip{z-index:9650;display:block}body.cwstaged:not(.cwr
       if (cp) { pv.title = 'The previous word'; nx.title = 'The next word'; }
       pv.onclick = e => { e.stopPropagation(); if (cp) b.dispatchEvent(new CustomEvent('cwword', {bubbles: true, detail: -1})); else goFilm(b, prevOf(b)); };
       nx.onclick = e => { e.stopPropagation(); if (cp) b.dispatchEvent(new CustomEvent('cwword', {bubbles: true, detail: 1})); else goFilm(b, nextOf(b)); };
-      a.onclick = e => { e.stopPropagation(); on = !on; save(); paint(); }; f.onclick = e => { e.stopPropagation(); fsToggle(b); }; });
+      a.onclick = e => { e.stopPropagation(); if (a.closest('.bmex')) { exOn = !exOn; try { localStorage.setItem(KEY + 'x', exOn ? '1' : '0'); } catch (er) { } } else { on = !on; save(); } paint(); }; f.onclick = e => { e.stopPropagation(); fsToggle(b); }; });
     // ◇ Basics (n): the films this one rests on, in the course's list → popup (side panel) or 2nd screen (js/course.js COURSE.pageBas)
     const CO = window.COURSE; if (CO && CO.pageBasics) films().forEach(b => { if (b._bas || !b._apd) return; b._bas = 1;
       if (/^(basics\b|(week\s*\d+\s+)?basics\b|the words (chapter|week) \d+ uses)/i.test(CO.pageBoard(b) || '')) return;   // not on the Basics series itself
@@ -7645,7 +7623,7 @@ body.navc #sidegrip{display:none}@media(max-width:980px){#sidegrip{display:none}
   window.NAVLABEL = (a, k) => byAnchor[a] ? stopLabel(byAnchor[a], k) : '';
   // exams in the rail: a section's own exams under that section, a chapter's exam and its basics exam under the chapter
   function examMap() { const E = window.EXAMS || {}, out = {}; const put = (k, key) => (out[k] = out[k] || []).push(key);
-    Object.keys(E).sort().forEach(key => { const x = E[key]; if (!document.getElementById('exam-' + key)) return;
+    Object.keys(E).sort(window.EXCMP).forEach(key => { const x = E[key]; if (!document.getElementById('exam-' + key)) return;
       if (x.sessionOf && byAnchor[x.sessionOf]) put('S:' + x.sessionOf, key);
       else if (x.basicsOf) { const r = LIST.find(y => y.sec.id === x.basicsOf || y.s.anchor === x.basicsOf); if (r) put('P:' + r.part, key); }
       else if (typeof x.chapter === 'number') { const r = LIST.find(y => String(y.s.code || '').split('.')[0] === String(x.chapter)); if (r) put('P:' + r.part, key); }
@@ -7767,9 +7745,10 @@ body.navc #sidegrip{display:none}@media(max-width:980px){#sidegrip{display:none}
       h += `<div class="pkids">` + partBasics(p);
       grp.forEach(x => {
         const a = x.s.anchor, st = a === cur ? 'cur' : stateOf(x), n = lessonN(x), so = sOpen(a), fc = F ? FL.filter(y => y.a === a).length : 0;
-        const ct = a === cur && x.stops[curK] ? x.stops[curK] : null, sub = !ct ? '' : ct.dep ? 'In depth' : isBasics(ct) ? 'Basics' : n ? `${LB.Topic.toLowerCase()} ${lessonNo(x, curK)} of ${n}` : '';
-        h += `<a class="st ${st}${F && !fc ? ' fz' : ''}" data-go="${a}" data-sx="1"${F && fc ? ` data-fi="${FL.findIndex(y => y.a === a)}"` : ''} title="${so ? 'Fold this section' : 'Show this section\'s lessons'}"><span class="dot"></span>${x.stops.length ? `<span class="car">${so ? '▾' : '▸'}</span>` : ''}${F && fc ? `<span class="fc">${fc}</span>` : ''}${x.s.code ? `<b>${esc(x.s.code)}</b>` : ''}${esc(x.s.title)}${sub ? `<span class="sub">${esc(sub)}</span>` : ''}</a>`;
-        if (so && x.stops.length) h += `<div class="tps">${sessionKids(x, EM)}</div>`;
+        const k1 = x.stops.findIndex(t => !isBasics(t)), bare = v => String(v || '').replace(/^\s*\d+(\.\d+)*[\s·.:]*/, '').trim().toLowerCase(); const one = !F && x.stops.length === 1 + Math.max(0, k1) && k1 >= 0 && !x.stops[k1].dep && bare(x.stops[k1].title) === bare(x.s.title) && !(EM['S:' + a] || []).length && (FILMS[a + ':' + k1] || []).length < 2;   // one film of the same name (Basics lessons aside): one line, and it goes to the film
+        const ct = !one && a === cur && x.stops[curK] ? x.stops[curK] : null, sub = !ct ? '' : ct.dep ? 'In depth' : isBasics(ct) ? 'Basics' : n ? `${LB.Topic.toLowerCase()} ${lessonNo(x, curK)} of ${n}` : '';
+        h += `<a class="st ${st}${F && !fc ? ' fz' : ''}" data-go="${a}"${one ? ((FILMS[a + ":" + k1] || []).length ? ` data-film="${FILMS[a + ":" + k1][0]}"` : ` data-k="${k1}"`) : ' data-sx="1"'}${F && fc ? ` data-fi="${FL.findIndex(y => y.a === a)}"` : ''} title="${one ? 'Go to this film' : so ? 'Fold this section' : 'Show this section\'s lessons'}"><span class="dot"></span>${x.stops.length && !one ? `<span class="car">${so ? '▾' : '▸'}</span>` : ''}${F && fc ? `<span class="fc">${fc}</span>` : ''}${x.s.code ? `<b>${esc(x.s.code)}</b>` : ''}${esc(x.s.title)}${sub ? `<span class="sub">${esc(sub)}</span>` : ''}</a>`;
+        if (so && x.stops.length && !one) h += `<div class="tps">${sessionKids(x, EM)}</div>`;
       });
       h += group('E:P:' + p, 'Exams', (EM['P:' + p] || []).length + '', (EM['P:' + p] || []).map(exRow).join(''), false);
       { const XX = Object.entries(window.EXERCISES || {}).filter(([k, E]) => grp.some(x => String(x.s.code || '').split('.')[0] === String(E.chapter)));   // the chapter's exercise (2026-12-18)
@@ -8251,7 +8230,33 @@ body.navc #sidegrip{display:none}@media(max-width:980px){#sidegrip{display:none}
   window.FitKit = {toggle, setH};
   if (document.readyState !== 'loading') init(); else document.addEventListener('DOMContentLoaded', init);
 })();
-</script><script>/* exam.js (update 48, 2026-12-11, Sid: "an exam after each section ... reasoning heavy, 15-20 questions ... for calculations, in the
+</script><script>/* examlib.js (update 48, 2026-12-11): the math and formatting a guide's section exams use (data/exams.js builds on it as window.XM; window.XL is xlkit.js).
+   TVM follows the HP 12C: PV + PMT·(1+r·beg)·a(n,r) + FV·(1+r)^-n = 0, so money in and money out carry opposite signs. */
+(function () {
+  const X = {};
+  X.r2 = (x, d = 2) => { const m = Math.pow(10, d); return Math.round(x * m) / m; };
+  X.num = (x, d = 0) => (x < 0 ? '−' : '') + Math.abs(x).toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});
+  X.money = (x, d = 0) => (x < 0 ? '−$' : '$') + Math.abs(x).toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});
+  X.pct = (x, d = 2) => X.num(x * 100, d) + '%';
+  X.mm = (x, d = 2) => X.money(x / 1e6, d) + 'M';
+  X.hp = (x, d = 2) => (x < 0 ? '-' : '') + Math.abs(x).toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});   // the HP display
+  X.ann = (r, n) => r === 0 ? n : (1 - Math.pow(1 + r, -n)) / r;
+  X.pv = (r, n, pmt, fv = 0, beg = 0) => -(pmt * (1 + r * beg) * X.ann(r, n) + fv * Math.pow(1 + r, -n));
+  X.pmt = (r, n, pv, fv = 0, beg = 0) => -(pv + fv * Math.pow(1 + r, -n)) / ((1 + r * beg) * X.ann(r, n));
+  X.fv = (r, n, pv, pmt = 0, beg = 0) => -(pv + pmt * (1 + r * beg) * X.ann(r, n)) * Math.pow(1 + r, n);
+  X.bal = (r, n, pv, k) => -X.fv(r, k, pv, X.pmt(r, n, pv));   // balance after k payments, a positive number for a positive loan
+  X.rate = (n, pmt, pv, fv = 0, beg = 0) => { let lo = -0.05, hi = 1;   /* per period; a wider low end overflows on long loans */ const f = r => pv + pmt * (1 + r * beg) * X.ann(r, n) + fv * Math.pow(1 + r, -n);
+    let flo = f(lo), fhi = f(hi); for (let i = 0; i < 200; i++) { const m = (lo + hi) / 2, fm = f(m); if ((fm > 0) === (flo > 0)) { lo = m; flo = fm; } else { hi = m; fhi = fm; } } return (lo + hi) / 2; };
+  X.npv = (r, cfs) => cfs.reduce((s, c, t) => s + c / Math.pow(1 + r, t), 0);
+  X.irr = cfs => { let lo = -0.99, hi = 10; const f = r => X.npv(r, cfs); let flo = f(lo);
+    for (let i = 0; i < 300; i++) { const m = (lo + hi) / 2, fm = f(m); if ((fm > 0) === (flo > 0)) { lo = m; flo = fm; } else hi = m; } return (lo + hi) / 2; };
+  /* random draws: each exam attempt gets new numbers */
+  X.rnd = (a, b, step = 1) => a + step * Math.floor(Math.random() * (Math.floor((b - a) / step) + 1));
+  X.pick = a => a[Math.floor(Math.random() * a.length)];
+  X.shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  window.XM = X;
+  window.EXAMS = window.EXAMS || {};
+})();</script><script src="/stats/s/04-9b85a23f63.js"></script><script>/* exam.js (update 48, 2026-12-11, Sid: "an exam after each section ... reasoning heavy, 15-20 questions ... for calculations, in the
    films, please also include the calculator steps"). A guide's data/exams.js fills window.EXAMS = {A: {title, qs: [...]}, ...}.
    Each part gets an exam card before the next part's divider. A question can be multiple choice (mc), a number (num) or an order
    (order). Every attempt draws new numbers (q.gen). After an answer: the reasoning, a solution film (scenes drawn on a board with
@@ -8281,11 +8286,11 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
 .exq .stem{font-size:16.5px;line-height:1.55;margin-bottom:14px}.exq .tp{font-size:12px;color:#8a6a1f;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
 .exch{display:flex;flex-direction:column;gap:8px}.exch label{display:flex;gap:10px;border:1px solid #d6dae3;border-radius:10px;padding:10px 12px;cursor:pointer;line-height:1.45;font-size:15px}
 .exch label:hover{border-color:#1f2b4a}.exch label.ok{border-color:#2f7d4f;background:#eef8f1}.exch label.no{border-color:#b23b3b;background:#fbefef}
-.exch label small{display:block;color:#555;margin-top:4px;font-size:13px}.exnum{display:flex;gap:8px;align-items:center;font-size:16px}.exnum input{font:inherit;padding:7px 10px;border:1px solid #b8bfcc;border-radius:8px;width:200px}
+.exch label small{display:block;color:#555;margin-top:4px;font-size:13px}.exch label>span{flex:1;min-width:0}.exp:has(.xrsn){max-width:1340px}.xrsn{display:inline;font-size:14.5px;line-height:1.7}.xrsn>span{white-space:nowrap;color:#33415c}.xrsn>span:not(:last-child){border-right:1px solid #c3cad8;padding-right:10px;margin-right:6px}.xrsn b{color:#1f2b4a;font-variant-numeric:tabular-nums;margin-right:3px}.exdone .xrsn>.bk,.exdone .xrsn>.bk b{color:#b23b3b}.exdone .xrsn>.bk::after{content:" ✕";font-weight:800}@media(max-width:1200px){.xrsn{font-size:13.5px;letter-spacing:-.01em}.xrsn>span:not(:last-child){padding-right:6px;margin-right:2px}}@media(max-width:600px){.xrsn>span{white-space:normal}}.exnum{display:flex;gap:8px;align-items:center;font-size:16px}.exnum input{font:inherit;padding:7px 10px;border:1px solid #b8bfcc;border-radius:8px;width:200px}
 .exord{display:flex;flex-direction:column;gap:6px}.exord button{text-align:left;background:#fff!important;color:#1b2333!important;border:1px solid #d6dae3!important;font-weight:500!important}
 .exord button.on{opacity:.45}.exord .picked{font-size:14px;color:#333;margin-top:6px}
 .exerr{color:#b23b3b;font-size:13px;margin-top:6px;min-height:16px}.exact{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-.exdg{margin-top:14px}.exdg h4{margin:0 0 8px;font-size:14px;color:#33415c}.exdr{display:flex;gap:10px;align-items:center;border:1px solid #e1e5ee;border-radius:10px;padding:8px 10px;margin:6px 0;background:#fff}.exdr.me{border-color:#b23b3b;background:#fdf6f6}.exdr.ok{border-color:#2f7d4f}.exdr.ok.me{background:#eef8f1}.exdr>div{flex:1}.exdr small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#6b7690;font-weight:700}.exdr p{margin:2px 0 0;font-size:14px;line-height:1.45}.exdr button{white-space:nowrap;border:0;border-radius:8px;padding:7px 11px;background:#24385f;color:#fff;font-weight:700;cursor:pointer}.crsside.exsq{z-index:9100;width:min(620px,46vw)}.exsq .sqm{padding:8px 14px;font-size:13.5px;line-height:1.45;background:#f4f6fa;color:#24304a}.exsq .sql{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px}.exsq .sql button{border:1px solid #cfd6e4;border-radius:7px;background:#fff;padding:4px 9px;font-size:12px;cursor:pointer}.exsq .sql button i{font-style:normal;font-weight:800;margin-right:5px;color:#8A6622}.exsq .sql button.on{background:#24385f;color:#fff;border-color:#24385f}.exsq .sql button.on i{color:#E8C877}.exsq .sql button.done:not(.on){opacity:.65}.exsq .sqc{display:flex;gap:8px;justify-content:center;padding:8px}.exsq .sqc button{border:0;border-radius:8px;padding:6px 12px;background:#e8ecf3;font-weight:700;cursor:pointer}.exsq .sqc button:disabled{opacity:.4;cursor:default}.exsq{position:fixed}.exsq .sqcard{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(14,29,69,.92);color:#fff;border-radius:12px;padding:14px 20px;text-align:center;max-width:80%;z-index:6}.exsq .sqcard small{display:block;color:#E8C877;font-weight:700;margin-bottom:4px}.exsq .sqcard b{font-size:16px}
+@media(any-pointer:coarse){.crsside .sh button[data-s="x"],.exsq .sh button[data-q="x"]{min-width:46px;min-height:42px;font-size:17px;position:relative;z-index:9}.crsside .crsrz-ne,.crsside .crsrz-n{display:none}}.exdg{margin-top:14px}.exdg h4{margin:0 0 8px;font-size:14px;color:#33415c}.exdr{display:flex;gap:10px;align-items:center;border:1px solid #e1e5ee;border-radius:10px;padding:8px 10px;margin:6px 0;background:#fff}.exdr.me{border-color:#b23b3b;background:#fdf6f6}.exdr.ok{border-color:#2f7d4f}.exdr.ok.me{background:#eef8f1}.exdr>div{flex:1}.exdr small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#6b7690;font-weight:700}.exdr p{margin:2px 0 0;font-size:14px;line-height:1.45}.exdr button{white-space:nowrap;border:0;border-radius:8px;padding:7px 11px;background:#24385f;color:#fff;font-weight:700;cursor:pointer}.crsside.exsq{z-index:9100;width:min(620px,46vw)}.exsq .sqm{padding:8px 14px;font-size:13.5px;line-height:1.45;background:#f4f6fa;color:#24304a}.exsq .sql{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px}.exsq .sql button{border:1px solid #cfd6e4;border-radius:7px;background:#fff;padding:4px 9px;font-size:12px;cursor:pointer}.exsq .sql button i{font-style:normal;font-weight:800;margin-right:5px;color:#8A6622}.exsq .sql button.on{background:#24385f;color:#fff;border-color:#24385f}.exsq .sql button.on i{color:#E8C877}.exsq .sql button.done:not(.on){opacity:.65}.exsq .sqc{display:flex;gap:8px;justify-content:center;padding:8px}.exsq .sqc button{border:0;border-radius:8px;padding:6px 12px;background:#e8ecf3;font-weight:700;cursor:pointer}.exsq .sqc button:disabled{opacity:.4;cursor:default}.exsq{position:fixed}.exsq .sqcard{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(14,29,69,.92);color:#fff;border-radius:12px;padding:14px 20px;text-align:center;max-width:80%;z-index:6}.exsq .sqcard small{display:block;color:#E8C877;font-weight:700;margin-bottom:4px}.exsq .sqcard b{font-size:16px}
 .exres{margin-top:14px;border-radius:10px;padding:12px 14px;font-size:15px;line-height:1.55}.exres.ok{background:#eef8f1;border:1px solid #2f7d4f}.exres.no{background:#fbefef;border:1px solid #b23b3b}
 .exk{margin-top:10px;background:#fff;border:1px solid #D5DAE5;border-radius:10px;padding:8px 10px;font-size:13.5px}.exk summary{cursor:pointer;font-weight:800;color:#0E1D45}.exk .exkh{font-weight:800;color:#0E1D45}
 .exks{display:grid;grid-template-columns:minmax(230px,auto) 128px 1fr;gap:10px;align-items:center;padding:5px 0;border-top:1px solid #EEF1F6}
@@ -8295,7 +8300,7 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
 .exks .kn{font:800 14px ui-monospace,Consolas,monospace;color:#0E1D45;margin-right:2px}
 .exks .kd{font:700 14px ui-monospace,Consolas,monospace;background:#C9D1B9;color:#1E2418;border-radius:4px;padding:3px 8px;text-align:right}
 .exks .kt{color:#4A5674;font-size:12.5px}.exk .exkn{color:#6B7489;font-size:12px;margin-top:6px}
-.exres .slip{margin-top:8px;font-size:14px;background:#fff7e6;border-left:3px solid #c98a12;padding:6px 10px}
+.exres h4{margin:12px 0 4px;font-size:14px}.exwk{margin:0;padding-left:24px}.exdr p.exrs{font-weight:600;margin-bottom:3px}.exdr p.exrs .xrsn>span{font-weight:400}.exdr p.exrs .bk{color:#b23b3b}.exwk li{margin:7px 0}.exwk li>div{margin-top:2px;font-size:14px;color:#555}.exwk li.br>div{color:#8f1f1f}.exres .slip{margin-top:8px;font-size:14px;background:#fff7e6;border-left:3px solid #c98a12;padding:6px 10px}
 .exfilm{margin-top:14px;border:1px solid #d6dae3;border-radius:12px;overflow:hidden}.exst{display:flex;min-height:300px;background:#fbfcfe}
 .exbd{flex:1;padding:16px 18px;font-size:15px}.exbd .sc{opacity:.38;margin-bottom:10px;transition:opacity .3s}.exbd .sc.cur{opacity:1}.exbd .sc.done{opacity:.75}
 .exbd .sc h4{margin:0 0 4px;font-size:14px;color:#1f2b4a}.exbd .sc div{font-family:ui-monospace,Consolas,monospace;font-size:14px;line-height:1.6}
@@ -8315,6 +8320,9 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
 .exlv{display:inline-block;width:18px;height:18px;border-radius:50%;color:#fff;font-size:11px;text-align:center;line-height:18px;margin-right:7px;vertical-align:1px}.exlv.l1{background:#2F6F73}.exlv.l2{background:#24386E}.exlv.l3{background:#8a6a1f}.exlv.l4{background:#6E4A7E}
 .exch .exl{display:inline-block;width:18px;color:#8a93a6;font-weight:700}
 .exlvl{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}.exlvl span{background:#f4f6fa;border-radius:8px;padding:4px 10px}
+.exnav{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:6px;background:#fff;border-bottom:1px solid #D5DAE5;padding:6px 0;margin:0 0 14px}.exnl{display:flex;align-items:center;gap:5px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}.exnl::-webkit-scrollbar{display:none}.exng{flex:none;width:1px;height:18px;background:#C5CCDB;margin:0 4px}
+.exw .exnav button{flex:none;min-width:32px;height:32px;padding:0 6px;border:1px solid #C5CCDB;background:#fff;color:#33415C;border-radius:7px;font-size:13.5px;line-height:1}.exw .exnav button:hover:not(:disabled){border-color:#1f2b4a}.exw .exnav button:disabled{opacity:.35;cursor:default}.exw .exnav button:focus-visible{outline:3px solid #B8913A;outline-offset:1px}.exw .exnav button.g{background:#e3f3e8;border-color:#7db894;color:#1f5c38}.exw .exnav button.r{background:#f8e3e3;border-color:#d79a9a;color:#8f2d2d}.exw .exnav button.p{border-style:dashed;border-color:#8A6622}.exw .exnav button.on{box-shadow:0 0 0 2px #1f2b4a;border-color:#1f2b4a}.exw .exnav .exx{border:0;font-size:16px}.exnl{padding:3px}.exleft{padding:3px 10px!important;margin:2px}
+@media(any-pointer:coarse){.exw .exnav button{min-width:40px;height:40px}}@media(max-width:700px){.exnav{flex-wrap:wrap}.exnl{order:2;flex:1 0 100%}.exnav .exsc{margin-left:auto}.exw .exnl button{min-width:36px;height:38px;padding:0 4px}}
 .exmap{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.exmap i{font-style:normal;font-size:12.5px;padding:4px 9px;border-radius:12px;background:#eceef3;color:#555}.exmap i.g{background:#e3f3e8;color:#1f5c38}.exmap i.r{background:#f8e3e3;color:#8f2d2d}
 .exrw{background:#fff7e6;border-left:3px solid #c98a12;padding:8px 12px;font-size:14px}.exrw.ok{background:#eef8f1;border-left-color:#2f7d4f}
 @media(max-width:760px){.exst{flex-direction:column}.excal{width:auto}}`;
@@ -8345,13 +8353,14 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
     /* section exams in a book deck (2026-12-17, CDD): a section is a navigation station, not a page element, so the card goes after the
        section's last visual (NAVPLAN.sessions[].stops/depth), the section's exams in key order (definitions, reasoning, section) */
     const NPS = ((window.NAVPLAN || {}).sessions) || [];
-    Object.keys(EX).sort().filter(k => EX[k].sessionOf && !document.getElementById(EX[k].sessionOf)).forEach(key => {
+    /* 2026-12-25: in a film deck the section's anchor is its card (a figure), not a page section, so it takes this path too */
+    Object.keys(EX).sort(window.EXCMP).filter(k => { const e = EX[k].sessionOf && document.getElementById(EX[k].sessionOf); return EX[k].sessionOf && !(e && e.matches('section')); }).forEach(key => {
       const S = NPS.find(s => s.anchor === EX[key].sessionOf); if (!S) return;
       const ids = [].concat(...(S.stops || []).map(t => [t.main].concat((t.more || []).map(x => x && x.id || x))), S.depth || []), els = ids.map(i => document.getElementById(i)).filter(Boolean); if (!els.length) return;
       let at = els[els.length - 1]; while (at.nextElementSibling && at.nextElementSibling.classList.contains('exsec')) at = at.nextElementSibling;
       const card = document.createElement('div'); card.className = 'exc exch5 exsec'; card.id = 'exam-' + key; card.dataset.exam = key; at.insertAdjacentElement('afterend', card); paint(card);
       /* no head button here: three per section would crowd the section's first board; the sidebar links and the card itself are the ways in */ });
-    Object.keys(EX).filter(k => EX[k].chapter != null && !EX[k].basicsOf).forEach(key => { if (document.getElementById('exam-' + key)) return;   // chapter exams (update 61): the last thing in their chapter
+    Object.keys(EX).sort(window.EXCMP).filter(k => EX[k].chapter != null && !EX[k].basicsOf).forEach(key => { if (document.getElementById('exam-' + key)) return;   // chapter exams (update 61): the last thing in their chapter
       /* a book deck's chapter is a run of navigation sections (2026-12-18, Sid: "this exam bar ... comes on each page -- it should come in
          the sequence of where it falls in the main deck"): the card goes after the chapter's last section, after that section's own exams */
       const CH = typeof EX[key].chapter === 'number' && !EX[key].secs ? NPS.filter(s => /\./.test(String(s.code || '')) && String(s.code).split('.')[0] === String(EX[key].chapter)) : [];
@@ -8385,10 +8394,13 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
       const inRail = k => root.classList.contains('mr') && window.NAVEXAMS && window.NAVEXAMS.has(k);   /* the course-map rail lists these itself, under an Exams heading (2026-12-18) */
       const last = {};
       items.forEach(a => { const id = a.dataset.go || (a.getAttribute('href') || '').slice(1); const k = partOf[id]; if (k && EX[k] && !inRail(k) && !a.classList.contains('tp')) last[k] = a; });
-      Object.entries(last).forEach(([k, a]) => { let at = a; if (at.nextElementSibling && at.nextElementSibling.classList.contains('tps')) at = at.nextElementSibling; at.insertAdjacentHTML('afterend', linkHtml(k)); });
+      Object.entries(last).forEach(([k, a]) => { let at = a; if (at.nextElementSibling && at.nextElementSibling.classList.contains('tps')) at = at.nextElementSibling; /* 2026-12-25: three exams can close one chapter; the sidebar lists all of them, in key order */
+        const same = EX[k].secs ? Object.keys(EX).sort(window.EXCMP).filter(x => EX[x].secs && EX[x].secs.join() === EX[k].secs.join() && !EX[x].sessionOf && !inRail(x)) : typeof EX[k].chapter === 'number' ? Object.keys(EX).sort(window.EXCMP).filter(x => EX[x].chapter === EX[k].chapter && !EX[x].secs && !EX[x].sessionOf && !EX[x].basicsOf && !inRail(x)) : [k];
+        at.insertAdjacentHTML('afterend', same.map(linkHtml).join('')); });
       /* chapter exams (2026-12-14, Sid: "one after each chapter, not just each week"): right after their session's link, before the week's */
-      Object.keys(EX).sort().filter(k => EX[k].sessionOf && document.getElementById('exam-' + k) && !inRail(k)).forEach(k => { const id = EX[k].sessionOf;
-        const a = items.find(x => (x.dataset.go || (x.getAttribute('href') || '').slice(1)) === id && !x.classList.contains('tp')); if (!a) return;
+      Object.keys(EX).sort(window.EXCMP).filter(k => EX[k].sessionOf && document.getElementById('exam-' + k) && !inRail(k)).forEach(k => { const id = EX[k].sessionOf;
+        const a = items.find(x => (x.dataset.go || (x.getAttribute('href') || '').slice(1)) === id && !x.classList.contains('tp')) || items.find(x => (x.dataset.go || (x.getAttribute('href') || '').slice(1)) === 'ch' + EX[k].chapter && !x.classList.contains('tp'));   /* a film deck's sidebar lists chapters, not sections (2026-12-25) */
+        if (!a) return;
         let at = a; if (at.nextElementSibling && at.nextElementSibling.classList.contains('tps')) at = at.nextElementSibling;
         while (at.nextElementSibling && at.nextElementSibling.classList.contains('exlinkc')) at = at.nextElementSibling;   /* keep key order: definitions, reasoning, chapter (2026-12-14) */
         at.insertAdjacentHTML('afterend', linkHtml(k).replace('class="exlink"', 'class="exlink exlinkc"')); });
@@ -8410,7 +8422,7 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
   }
   document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-exam-open]'); if (!b || !EX[b.dataset.examOpen]) return; e.preventDefault(); e.stopPropagation(); open(b.dataset.examOpen, null); }, true);
   function paint(card) { const key = card.dataset.exam, E = EX[key], R = ls.get(key, {}); const n = E.qs.length;
-    const blurb = E.chapter != null ? `${n} questions that climb from what things are to what you would do: Define, Apply, Diagnose, Judge. Every question has five options, and the last, “None of these is correct”, is sometimes the answer. Every option explains itself after you answer, and each question links to the film scene that teaches it. Retakes reshuffle and draw new numbers.`
+    const blurb = E.chapter != null ? `${n} questions that climb from what things are to what you would do: Define, Apply, Diagnose, Judge. Every question has five options, and the last, “None of these is correct”, is sometimes the answer. Every option explains itself after you answer, and each question links to the film scene that teaches it. Retakes reshuffle.`.replace(E.fixed ? /questions that climb.*?Judge\./ : /^$/, 'questions about one company, in the order of its story.')
       : `${n} questions, reasoning first. New numbers every attempt. A solution film, calculator keys and the building blocks behind every question.`;
     card.innerHTML = `<div><h3>${esc(LBL(key))} · ${esc(E.title)}</h3><p>${blurb}</p>
       <div class="exs">${R.best != null ? `Best ${R.best}/${n} · last ${R.last}/${n}${R.missed && R.missed.length ? ' · ' + R.missed.length + ' to redo' : ''}` : 'Not taken yet'}</div></div>
@@ -8422,44 +8434,57 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
   /* ---- the exam ---- */
   let S = null;   // {key, list, i, res: [{id, ok}], p}
   function open(key, only) { const E = EX[key]; let qs = E.qs; if (only && only.length) qs = qs.filter(q => only.includes(q.id));
-    S = {key, qs, i: 0, res: [], only: !!(only && only.length)};
+    if (!EX[key].fixed) qs = qs.map(q => [q.level || 0, Math.random(), q]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);   // the levels climb, but inside a level every attempt has a new order (2026-12-25)
+    S = {key, qs, i: 0, res: [], sv: [], only: !!(only && only.length)};
     const w = document.createElement('div'); w.className = 'exw'; w.innerHTML = '<div class="exp"></div>'; document.body.appendChild(w); S.w = w;
     w.addEventListener('click', e => { if (e.target === w) close(); }); show(); }
   function close() { seqClose(); if (S && S.w) { stopFilm(); S.w.remove(); } S = null; }
   document.addEventListener('keydown', e => { if (S && e.key === 'Escape') { e.stopPropagation(); if (SQ) seqClose(); else close(); } }, true);
-  function header() { const E = EX[S.key]; return `<div class="exhd"><h2>${esc(LBL(S.key))} · ${esc(E.title)}${S.only ? ' · the ones you missed' : ''}</h2><span>${Math.min(S.i + 1, S.qs.length)} / ${S.qs.length}</span><button class="x g" data-e="close">✕ Close</button></div><div class="exbar"><i style="width:${100 * S.i / S.qs.length}%"></i></div>`; }
+  function header() { const E = EX[S.key]; return `<div class="exhd"><h2>${esc(LBL(S.key))} · ${esc(E.title)}${S.only ? ' · the ones you missed' : ''}</h2></div>${navbar()}`; }
+  /* the thin header: every question one click away, in any order; a question keeps its options, your pick and its explanation (2026-12-28, Sid) */
+  function navbar() { return `<nav class="exnav" aria-label="Questions"><button type="button" data-g="${S.i - 1}" ${S.i ? '' : 'disabled'} aria-label="Previous question">‹</button><div class="exnl">${S.qs.map((q, k) => { const r = S.res[k], v = S.sv[k] || {}, st = r ? (r.ok ? 'right' : 'wrong') : v.pick != null || v.val ? 'picked, not checked' : 'open';
+    return `${k && q.level !== S.qs[k - 1].level ? '<i class="exng"></i>' : ''}<button type="button" data-g="${k}" class="${r ? (r.ok ? 'g' : 'r') : v.pick != null || v.val ? 'p' : ''}${k === S.i ? ' on' : ''}" ${k === S.i ? 'aria-current="true"' : ''} title="Question ${k + 1}${q.lname ? ' · ' + esc(q.lname) : ''} · ${st}" aria-label="Question ${k + 1}, ${st}">${k + 1}</button>`; }).join('')}</div><button type="button" data-g="${S.i + 1}" ${S.i < S.qs.length ? '' : 'disabled'} aria-label="${S.i + 1 < S.qs.length ? 'Next question' : 'My score'}">›</button><button type="button" class="exsc${S.i >= S.qs.length ? ' on' : ''}" data-g="${S.qs.length}">Score</button><button type="button" class="exx" data-e="close" aria-label="Close the exam">✕</button></nav>`; }
+  function navred() { const o = S && S.w && S.w.querySelector('.exnav'); if (o) { const x = o.querySelector('.exnl').scrollLeft; o.outerHTML = navbar(); S.w.querySelector('.exnl').scrollLeft = x; } }
+  function keep() { if (!S || S.i >= S.qs.length) return; const P = S.w.querySelector('.exp'), v = S.sv[S.i] = S.sv[S.i] || {}, r = P.querySelector('input[name="exc"]:checked'), n = P.querySelector('.exnum input'); v.p = S.p; v.ch = S.ch; v.items = S.items; v.ord = S.ord; if (!v.done) { v.pick = r ? +r.value : null; v.val = n ? n.value : ''; } }
+  function go(k) { if (!S || k < 0 || k > S.qs.length || k === S.i) return; keep(); seqClose(); S.i = k; show(); S.w.scrollTop = 0; }
   function show() { stopFilm(); const P = S.w.querySelector('.exp'); if (S.i >= S.qs.length) return summary(P);
-    const q = S.qs[S.i]; S.p = q.gen ? q.gen() : {}; S.done = false; S.ord = [];
-    const p = S.p, tag = q.lname ? `${esc(q.lname)} · ${esc(q.section || '')} · ${esc(q.topic || '')}` : esc(q.topic || ''); let body = `<div class="exq"><div class="tp">${q.level ? `<span class="exlv l${q.level}">${q.level}</span>` : ''}${tag}</div>${q.ctx ? `<div class="ctx">${H(q.ctx(p))}</div>` : ''}<div class="stem">${H(q.q(p))}</div>`;
-    if (q.type === 'mc') { const all = q.choices(p).map((c, k) => Object.assign({k}, c)); S.ch = X.shuffle(all.filter(c => !c.last)).concat(all.filter(c => c.last));   // None stays last
-      body += `<div class="exch">${S.ch.map((c, k) => `<label data-c="${k}"><input type="radio" name="exc" value="${k}"><span><b class="exl">${'abcde'[k]}</b> ${H(c.t)}<small hidden></small></span></label>`).join('')}</div>`; }
+    const q = S.qs[S.i]; const v = S.sv[S.i]; S.p = v ? v.p : q.gen ? q.gen() : {}; S.done = false; S.ord = v && v.ord || [];
+    const p = S.p, tag = q.lname ? `${esc(q.lname)} · ${esc(q.section || '')}<span class="extpc" hidden> · ${esc(q.topic || '')}</span>` : `<span class="extpc" hidden>${esc(q.topic || '')}</span>`; let body = `<div class="exq"><div class="tp">${q.level ? `<span class="exlv l${q.level}">${q.level}</span>` : ''}${tag}</div>${q.ctx ? `<div class="ctx">${H(q.ctx(p))}</div>` : ''}<div class="stem">${H(q.q(p))}</div>`;
+    if (q.type === 'mc') { const all = q.choices(p).map((c, k) => Object.assign({k}, c)); S.ch = v && v.ch || X.shuffle(all.filter(c => !c.last)).concat(all.filter(c => c.last));   // None stays last
+      body += `<div class="exch">${S.ch.map((c, k) => `<label data-c="${k}"><input type="radio" name="exc" value="${k}"><span><b class="exl">${'abcde'[k]}</b> ${c.steps ? `<span class="xrsn">${c.steps.map(s => `<span${s[2] ? ' class="bk"' : ''}><b>${H(s[0])}</b> ${H(s[1])}</span>`).join(' ')}</span>` : H(c.t)}<small hidden></small></span></label>`).join('')}</div>`; }
     else if (q.type === 'num') body += `<div class="exnum">${q.unit === '$' ? '$' : ''}<input type="text" inputmode="decimal" placeholder="your answer" aria-label="your answer">${q.unit === '%' ? '%' : q.unit && q.unit !== '$' ? esc(q.unit) : ''}</div>`;
-    else if (q.type === 'order') { S.items = X.shuffle(q.items(p).map((t, k) => ({t, k})));
+    else if (q.type === 'order') { S.items = v && v.items || X.shuffle(q.items(p).map((t, k) => ({t, k})));
       body += `<div class="exord">${S.items.map((it, k) => `<button data-o="${k}">${H(it.t)}</button>`).join('')}<div class="picked">Your order: <span></span> <a href="#" data-e="reset">reset</a></div></div>`; }
     body += `<div class="exerr"></div><div class="exact"><button data-e="check">Check</button><button class="g" data-e="skip">I don't know: show me</button></div><div class="exout"></div></div>`;
-    P.innerHTML = header() + body; wire(P, q); }
+    P.innerHTML = header() + body; wire(P, q);
+    if (v) { const r = v.pick != null && P.querySelector(`input[name="exc"][value="${v.pick}"]`), n = P.querySelector('.exnum input'); if (r) r.checked = true; if (n && v.val) n.value = v.val;
+      if (q.type === 'order') { S.ord.forEach(k => P.querySelector(`[data-o="${k}"]`).classList.add('on')); P.querySelector('.picked span').textContent = S.ord.map(k => S.items[k].t.replace(/<[^>]+>/g, '')).join(' → '); }
+      if (v.done) grade(P, q, v.gave, true); }
+    const on = P.querySelector('.exnl .on'), nl = P.querySelector('.exnl'); if (on) nl.scrollLeft = on.offsetLeft - nl.offsetLeft - nl.clientWidth / 2 + on.offsetWidth / 2; }
   function wire(P, q) {
-    P.onclick = e => { const a = e.target.closest('[data-e],[data-o]'); if (!a) return;
+    P.onclick = e => { const a = e.target.closest('[data-e],[data-o],[data-g]'); if (!a) return; if (a.dataset.g != null) return go(+a.dataset.g);
       if (a.dataset.o != null) { if (S.done) return; const k = +a.dataset.o; if (!S.ord.includes(k)) { S.ord.push(k); a.classList.add('on'); } P.querySelector('.picked span').textContent = S.ord.map(k => S.items[k].t.replace(/<[^>]+>/g, '')).join(' → '); P.querySelector('.exerr').textContent = ''; return; }
       const x = a.dataset.e; if (x === 'close') return close(); if (x === 'reset') { e.preventDefault(); S.ord = []; P.querySelectorAll('.exord button').forEach(b => b.classList.remove('on')); P.querySelector('.picked span').textContent = ''; return; }
-      if (x === 'check') return grade(P, q, false); if (x === 'skip') return grade(P, q, true); if (x === 'next') { seqClose(); S.i++; return show(); }
+      if (x === 'check') return grade(P, q, false); if (x === 'skip') return grade(P, q, true); if (x === 'next') return go(S.i + 1);
       if (x === 'film') return film(P, q); if (x === 'steps') return steps(P, q); if (x === 'ladder') return ladder(P, q, -1); if (x === 'stepcheck') return stepGrade(P, q);
-      if (x === 'rung') return rung(q, +a.dataset.r); if (x === 'seq') return seqOpen(S.ch[+a.dataset.s], +a.dataset.s, false); };   /* the scenes wait for Play (2026-12-18, Sid: "can we not have it such that the videos start playing automatically") */
-    P.oninput = () => { const er = P.querySelector('.exerr'); if (er) er.textContent = ''; }; }
+      if (x === 'rung') return rung(q, +a.dataset.r); if (x === 'seq') return seqOpen(S.ch[+a.dataset.s], +a.dataset.s, true); };   /* the scenes wait for Play (2026-12-18, Sid: "can we not have it such that the videos start playing automatically") */
+    P.oninput = () => { const er = P.querySelector('.exerr'); if (er) er.textContent = ''; if (!S.done) { keep(); navred(); } }; }
   function parseNum(s) { s = String(s).trim().replace(/[$,%\s]/g, '').replace(/−/g, '-'); if (!/^-?\d*\.?\d+$/.test(s)) return null; return parseFloat(s); }
   function near(v, a, q) { if (q.unit === '%') v = v / 100; const tol = q.abs != null ? q.abs : Math.abs(a) * (q.tol != null ? q.tol : 0.005) + 1e-9; return Math.abs(v - a) <= Math.max(tol, q.unit === '%' ? 0.00005 : 0.005); }
   function fmtAns(q, p) { if (q.fmt) return q.fmt(p); const a = q.ans(p); return q.unit === '%' ? X.pct(a) : q.unit === '$' ? X.money(a, Math.abs(a) < 1000 ? 2 : 0) : X.num(a, 2); }
-  function grade(P, q, gaveUp) { if (S.done) return; const p = S.p, er = P.querySelector('.exerr'); let ok = false;
+  function grade(P, q, gaveUp, again) { if (S.done) return; const p = S.p, er = P.querySelector('.exerr'); let ok = false;
     if (!gaveUp) {
       if (q.type === 'mc') { const r = P.querySelector('input[name="exc"]:checked'); if (!r) { er.textContent = 'Pick an answer first.'; return; } ok = !!S.ch[+r.value].ok; }
       else if (q.type === 'num') { const v = parseNum(P.querySelector('.exnum input').value); if (v == null) { er.textContent = 'Enter a number first.'; return; } ok = near(v, q.ans(p), q); }
       else if (q.type === 'order') { if (S.ord.length !== S.items.length) { er.textContent = 'Click every item, in order.'; return; } ok = S.ord.every((k, n) => S.items[k].k === n); } }
-    S.done = true; S.res[S.i] = {id: q.id, ok};
-    if (q.type === 'mc') P.querySelectorAll('.exch label').forEach((l, k) => { const c = S.ch[k]; const cl = c.ok ? 'ok' : (l.querySelector('input').checked ? 'no' : ''); if (cl) l.classList.add(cl); const sm = l.querySelector('small'); if (c.why) { sm.hidden = false; sm.textContent = c.why; } l.querySelector('input').disabled = true; });
+    keep(); Object.assign(S.sv[S.i], {done: true, gave: gaveUp}); S.done = true; S.res[S.i] = {id: q.id, ok}; navred(); P.querySelectorAll('.extpc').forEach(x => { x.hidden = false; });
+    if (q.type === 'mc') P.querySelectorAll('.exch label').forEach((l, k) => { const c = S.ch[k]; const cl = c.ok ? 'ok' : (l.querySelector('input').checked ? 'no' : ''); if (cl) l.classList.add(cl); l.classList.add('exdone'); const sm = l.querySelector('small'); if (c.why && !S.ch.some(x => x.seq)) { sm.hidden = false; sm.textContent = c.why; } l.querySelector('input').disabled = true; });
     const ans = q.type === 'num' ? `The answer is <b>${esc(fmtAns(q, p))}</b>. ` : q.type === 'order' ? `The order is: <b>${q.items(p).map(t => t.replace(/<[^>]+>/g, '')).map(esc).join(' → ')}</b>. ` : '';
     P.querySelector('.exact').innerHTML = `${q.film ? '<button data-e="film">▶ Solution film</button>' : ''}${q.steps ? '<button class="g" data-e="steps">Step check</button>' : ''}${q.ladder ? '<button class="g" data-e="ladder">Building blocks</button>' : ''}<button class="g" data-e="next">${S.i + 1 < S.qs.length ? 'Next question →' : 'See my score →'}</button>`;
-    P.querySelector('.exout').innerHTML = `<div class="exres ${ok ? 'ok' : 'no'}"><b>${ok ? 'Right.' : gaveUp ? 'Here is how it works.' : 'Not quite.'}</b> ${ans}${H(q.why ? q.why(p) : '')}${q.slip ? `<div class="slip"><b>The trap:</b> ${H(q.slip(p))}</div>` : ''}${q.keys ? keysHTML(q.keys(p)) : ''}</div>`;
-    if (!ok && q.film) film(P, q);
+    const pk = q.type === 'mc' && !gaveUp ? S.ch[+P.querySelector('input[name="exc"]:checked').value] : null, wy = q.why ? q.why(p) : '';   // the way to the answer in order, and what was missed, after a right answer too (2026-12-26, Sid)
+    const wk = q.wk ? `<h4>Step by step</h4><ol class="exwk">${q.wk.map((s, i) => { const br = pk && pk.steps && pk.steps[i] && pk.steps[i][2]; return `<li${br ? ' class="br"' : ''}><b>${H(s[0])}${/[?.!]$/.test(s[0]) ? "" : ":"}</b> ${H(s[1])}${s[2] ? `<div>${br ? '<b>You missed this.</b> You took' : 'Easy to take instead:'} “${H(s[2])}, ${H(s[3])}”. ${H(s[4])}</div>` : ''}</li>`; }).join('')}</ol>${q.ez ? `<div class="slip"><b>${q.ezl || 'Easy to miss'}:</b> ${H(q.ez)}</div>` : ''}` : '';
+    P.querySelector('.exout').innerHTML = `<div class="exres ${ok ? 'ok' : 'no'}"><b>${ok ? 'Right.' : gaveUp ? 'Here is how it works.' : 'Not quite.'}</b> ${ans}${pk && !ok && !pk.steps && pk.why && !pk.last ? `<b>What your answer missed:</b> ${H(pk.why)} <b>The right answer:</b> ` : ''}${H(wy)}<div class="exwhy">${q.pic && window.EXPIC ? EXPIC(q.pic) : ''}<div>${wk}</div></div>${q.slip ? `<div class="slip"><b>The trap:</b> ${H(q.slip(p))}</div>` : ''}${q.keys ? keysHTML(q.keys(p)) : ''}</div>`;
+    if (!ok && q.film && !again) film(P, q);
     if (q.type === 'mc' && S.ch.some(c => c.seq)) diag(P, q, gaveUp ? -1 : +((P.querySelector('input[name="exc"]:checked') || {}).value ?? -1)); }
 
   /* ---- what each option says (2026-12-17, Sid: "for each option, we have a series of videos (from the already built ones) that
@@ -8469,19 +8494,34 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
      suggests, and its list of film scenes (tools/examkit.py X20: built up from the missing block to the idea under test). Your
      pick's row comes first and, if it was wrong, its list starts playing in the popup. ---- */
   function span(r) { const j = filmIdx(r.f); if (j < 0) return null; const x = COURSE.list()[j], C = (x.box && x.box._C) || (window.CONCEPTS || {})[x.box.dataset.concept] || {}, B = C.beats || [];
-    const k = beatIdx(j, r.b); if (k < 0 || !B[k]) return null; return {j, k, a: B[k].t, e: k + 1 < B.length ? B[k + 1].t : C.dur, box: x.box, C}; }
+    if (r.b >= 1000 && window.BSPAN && BSPAN[r.b - 1000]) return {j, k: r.b, a: BSPAN[r.b - 1000][0], e: BSPAN[r.b - 1000][1], box: x.box, C}; const k = beatIdx(j, r.b); if (k < 0 || !B[k]) return null; return {j, k, a: B[k].t, e: k + 1 < B.length ? B[k + 1].t : C.dur, box: x.box, C}; }
   const mmss = v => `${Math.floor(v / 60)}:${String(Math.round(v % 60)).padStart(2, '0')}`;
+  /* the text under a restated option: what is wrong with it, then the mistake behind it, three sentences at most (2026-12-26, Sid: "instead of
+     'if you had picked this' can you restate the option ... explain a bit more (max 3 sentences) and make the explanation more straightforward") */
+  const sents = t => String(t || '').trim().split(/(?<=[a-z0-9)%’'”"][.?!]['”"]?)\s+(?=[A-Z0-9“"'$€+−-])/).filter(Boolean);
+  const ing = v => /^(put|let|stop|cut|set|drop|split|plan|get|swap|trim|spot|skip|tag|forget|sum|defer|prefer|run|plug|map|lag|cap|beg)$/.test(v) ? v + v.slice(-1) + 'ing' : /^(tie|lie)$/.test(v) ? v.slice(0, -2) + 'ying' : /[^aeio]e$/.test(v) ? v.slice(0, -1) + 'ing' : v + 'ing';
+  function slip(m) { const L = sents(m).map(x => /^You may (also )?(.*?)\.?$/.exec(x)); if (!L.length || L.some(x => !x)) return m || '';
+    return 'This answer comes from ' + L.map(x => { let t = x[2].replace(/ and (miss|forget|overlook)\b/g, (a, v) => ' and ' + ing(v)).replace(/ but have\b/g, ' but having');
+      if (/^be [a-z-]+ing\b/.test(t)) return t.slice(3); if (/^be /.test(t)) return 'being ' + t.slice(3); return t.replace(/^(only |not |well |just )?([a-z-]+)/, (a, o, v) => (o || '') + ing(v)); }).join(', and from ') + '.'; }
+  function told(c, q) { const nm = t => String(t).toLowerCase().replace(/[^a-z0-9]+/g, ''), R = S.ch.find(x => x.ok);
+    if (c.ok) { const i = /^This rests on (one idea: )?(.*)$/.exec(c.miss || ''), w = sents(c.why); if (i && !nm(w.join(' ')).includes(nm(i[2]).slice(0, 60))) w.push((i[1] ? 'The idea behind it: ' : 'The answer rests on ') + i[2]); if (w.length < 2 && q.ez && !c.steps) w.push(sents(q.ez)[0]); return w.join(' '); }
+    if (c.last) return R && !R.last ? 'One of the four does hold: “' + (R.steps ? R.steps.map(s => s[0]).join(', ') : R.t.replace(/[.]$/, '')) + '”. ' + R.why : c.miss || '';
+    const B = c.steps ? c.steps.map((s, i) => s[2] ? [s[0], ((q.wk || [])[i] || [])[4]] : 0).filter(x => x && x[1]) : [];
+    if (B.length > 1) return B.slice(0, 3).map(x => '“' + x[0] + '” is wrong: ' + sents(x[1])[0]).join(' ');
+    return sents(c.why).length > 2 ? c.why : sents(c.why).join(' ') + ' ' + slip(c.miss); }
+  const again = c => c.steps ? '<span class="xrsn">' + c.steps.map(s => '<span' + (s[2] ? ' class="bk"' : '') + '><b>' + H(s[0]) + '</b> ' + H(s[1]) + '</span>').join(' ') + '</span>' : H(c.t);
   function diag(P, q, mine) { const L = S.ch.map((c, k) => ({c, k})).filter(o => o.c.seq);
     if (mine >= 0) L.sort((x, y) => (y.k === mine) - (x.k === mine));
     let box = P.querySelector('.exdg'); if (!box) { box = document.createElement('div'); box.className = 'exdg'; P.querySelector('.exout').appendChild(box); }
-    const lab = o => o.c.ok ? (o.k === mine ? 'your pick · right' : 'the right answer') : (o.k === mine ? 'your pick' : 'if you had picked this');
+    const lab = o => o.c.ok ? (o.k === mine ? 'your pick · right' : 'the right answer') : (o.k === mine ? 'your pick' : '');
     box.innerHTML = `<h4>What each option says, and the scenes that set it right</h4>` + L.map(o => { const sp = o.c.seq.map(span), d = sp.reduce((t, x) => t + (x ? x.e - x.a : 0), 0);
-      return `<div class="exdr ${o.c.ok ? 'ok' : ''} ${o.k === mine ? 'me' : ''}"><b class="exl">${'abcde'[o.k]}</b><div><small>${esc(lab(o))}</small><p>${H(o.c.miss || '')}</p></div>` +
+      return `<div class="exdr ${o.c.ok ? 'ok' : ''} ${o.k === mine ? 'me' : ''}"><b class="exl">${'abcde'[o.k]}</b><div>${lab(o) ? `<small>${esc(lab(o))}</small>` : ''}<p class="exrs">${again(o.c)}</p><p>${H(told(o.c, q))}</p></div>` +
         `<button data-e="seq" data-s="${o.k}" title="${esc(o.c.seq.map((r, n) => (n + 1) + '. ' + r.w).join('\n'))}">▶ ${o.c.seq.length} scene${o.c.seq.length > 1 ? 's' : ''} · ${mmss(d)}</button></div>`; }).join('');
-    if (mine >= 0 && !S.ch[mine].ok) seqOpen(S.ch[mine], mine, false); }
+    if (window.BASMOD) BASMOD.seg(box); }   // nothing opens by itself, on no screen: the ▶ button does (tablet 2026-12-26, everywhere since the picture stands beside the text, 2026-12-28)
+  const PAD = () => matchMedia('(pointer:coarse)').matches || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
   let SQ = null;
-  function seqClose() { if (!SQ) return; clearInterval(SQ.tm); clearTimeout(SQ.nx); try { SQ.c && SQ.c._stop && SQ.c._stop(); } catch (e) { } if (SQ.el._ico) SQ.el._ico.remove(); SQ.el.remove(); SQ = null; }
-  function seqOpen(c, k, play) { if (!window.COURSE || !window.CWMOUNT) return;
+  function seqClose() { if (window.BASMOD) BASMOD.optClose(); if (!SQ) return; clearInterval(SQ.tm); clearTimeout(SQ.nx); try { SQ.c && SQ.c._stop && SQ.c._stop(); } catch (e) { } if (SQ.el._ico) SQ.el._ico.remove(); SQ.el.remove(); SQ = null; }
+  function seqOpen(c, k, play) { if (!window.COURSE || !window.CWMOUNT) return; if (window.BASMOD && BASMOD.option(c.head || `Option ${'abcde'[k].toUpperCase()} · ${c.ok ? 'why it is right' : 'what it may mean'}`, c.seq.map(r => [span(r), r.w]), H(c.miss || ''), play)) return;
     if (!SQ) { const el = document.createElement('div'); el.className = 'crsside exsq';
       el.innerHTML = `<div class="sh"><span class="ml">Scenes</span><b></b><button data-q="x" title="Close (the exam stays open)">✕</button></div><div class="sqm"></div><div class="sql"></div><div class="sb"></div><div class="sqc"><button data-q="back">◀ Back</button><button data-q="pp">❚❚ Pause</button><button data-q="next">Next ▶</button></div><div class="sqcard" hidden></div>`;
       document.body.appendChild(el); COURSE.winify(el, el.querySelector('.sh'), 'exsqwin', {ico: '<b>▶</b><span>Scenes</span><i></i>', tip: 'Scenes for this option: click to open, drag to move'});
@@ -8590,7 +8630,7 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
     try { if (prev && prev !== 'side') COURSE.bdest(prev); } catch (e) {} }
 
   /* ---- the score ---- */
-  function summary(P) { const key = S.key, E = EX[key], n = S.res.filter(Boolean).length, right = S.res.filter(r => r && r.ok).length;
+  function summary(P) { const key = S.key, E = EX[key], n = S.qs.length, left = S.qs.map((q, k) => S.res[k] ? 0 : k + 1).filter(Boolean), right = S.res.filter(r => r && r.ok).length;
     const R = ls.get(key, {}); const missed = S.res.filter(r => r && !r.ok).map(r => r.id);
     if (!S.only) { R.last = right; R.best = Math.max(R.best || 0, right); R.missed = missed; }
     else { R.missed = (R.missed || []).filter(id => !S.res.some(r => r && r.id === id && r.ok)); }
@@ -8600,13 +8640,13 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
       const by = {}; S.qs.forEach((q, k) => { const L = q.lname || '—'; by[L] = by[L] || [0, 0]; if (S.res[k]) { by[L][1]++; if (S.res[k].ok) by[L][0]++; } });
       const pct = n ? Math.round(100 * right / n) : 0;
       const miss = S.qs.filter((q, k) => S.res[k] && !S.res[k].ok);
-      extra = `<p class="exlvl">${['Define', 'Apply', 'Diagnose', 'Judge'].filter(L => by[L]).map(L => `<span><b>${L}</b> ${by[L][0]}/${by[L][1]}</span>`).join('')}</p>
+      extra = `<p class="exlvl">${['Define', 'Apply', 'Diagnose', 'Judge'].filter(L => by[L] && by[L][1]).map(L => `<span><b>${L}</b> ${by[L][0]}/${by[L][1]}</span>`).join('')}</p>
         <div class="exmap">${S.qs.map((q, k) => `<i class="${S.res[k] ? (S.res[k].ok ? 'g' : 'r') : ''}" title="${esc(q.topic)}">${esc(q.topic)}</i>`).join('')}</div>
-        ${pct < 80 && miss.length ? `<p class="exrw"><b>${pct}%: below the 80% bar.</b> Rewatch first: ${[...new Set(miss.map(q => (q.ladder && q.ladder[0] ? q.ladder[0].w : q.topic)))].slice(0, 4).map(esc).join(' · ')}. “Study what I missed” lines them up as a route.</p>` : pct >= 80 ? `<p class="exrw ok"><b>${pct}%: at or above the 80% bar.</b></p>` : ''}`; }
-    P.innerHTML = header() + `<div class="exsum"><div class="big">${right} / ${n}</div>${extra}<p>${right === n ? 'Every question right.' : `${n - right} to revisit. “Redo what I missed” brings them back with new numbers; “Study what I missed” makes a course route of their topics.`}</p>
+        ${left.length ? '' : pct < 80 && miss.length ? `<p class="exrw"><b>${pct}%: below the 80% bar.</b> Rewatch first: ${[...new Set(miss.map(q => (q.ladder && q.ladder[0] ? q.ladder[0].w : q.topic)))].slice(0, 4).map(esc).join(' · ')}. “Study what I missed” lines them up as a route.</p>` : pct >= 80 ? `<p class="exrw ok"><b>${pct}%: at or above the 80% bar.</b></p>` : ''}`; }
+    P.innerHTML = header() + `<div class="exsum"><div class="big">${right} / ${n}</div>${extra}<p>${left.length ? `${left.length} not answered yet. Pick a number: ${left.map(k => `<button type="button" class="g exleft" data-g="${k - 1}">${k}</button>`).join(' ')}` : right === n ? 'Every question right.' : `${n - right} to revisit. “Redo what I missed” brings them back with new numbers; “Study what I missed” makes a course route of their topics.`}</p>
       ${E2.chapter != null ? '' : `<table>${S.qs.map((q, k) => `<tr><td>${S.res[k] ? (S.res[k].ok ? '✓' : '✗') : '·'}</td><td>${esc(q.topic || q.id)}</td></tr>`).join('')}</table>`}
       <div class="exact">${R.missed && R.missed.length ? '<button data-e="redo">Redo what I missed</button><button class="g" data-e="route">Study what I missed</button>' : ''}<button class="g" data-e="close">Close</button></div></div>`;
-    P.onclick = e => { const a = e.target.closest('[data-e]'); if (!a) return; if (a.dataset.e === 'close') return close();
+    P.onclick = e => { const a = e.target.closest('[data-e],[data-g]'); if (!a) return; if (a.dataset.g != null) return go(+a.dataset.g); if (a.dataset.e === 'close') return close();
       if (a.dataset.e === 'redo') { const m = ls.get(key, {}).missed; close(); return open(key, m); }
       if (a.dataset.e === 'route') { const m = ls.get(key, {}).missed; close(); return studyMissed(key, m); } };
     const card = document.getElementById('exam-' + key); if (card) paint(card); }
@@ -9048,6 +9088,66 @@ body.navon:not(.navv) main>.exc,body.navv.navf main>.exc{display:none}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
   window.DEFS = { show, bar };
 })();
+</script><style>/* Basics lessons: a wall of moments, one picture per word */
+.basmod .bmbar{display:flex;gap:10px;align-items:center;margin:4px 0 14px;flex-wrap:wrap}
+.basmod .bmbar>button{background:#0E1D45;color:#fff;border:0;border-radius:9px;padding:10px 16px;font:700 14.5px Inter,Segoe UI,Arial,sans-serif;cursor:pointer}
+.bmseg{display:inline-flex;border:1.5px solid #0E1D45;border-radius:9px;overflow:hidden}
+.bmseg button{border:0;background:#fff;color:#0E1D45;padding:8px 13px;font:600 13.5px Inter,Segoe UI,Arial,sans-serif;cursor:pointer}.bmseg button.on{background:#0E1D45;color:#fff}
+.onewin .bmseg{display:none}
+.bmg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.bmc{display:flex;flex-direction:column;text-align:left;gap:4px;background:#fff;border:1.5px solid #D5DAE5;border-radius:12px;padding:0 0 11px;cursor:pointer;overflow:hidden;font-family:Inter,Segoe UI,Arial,sans-serif;color:#0E1D45}
+.bmc:hover,.bmc:focus-visible{border-color:#2F6F73;box-shadow:0 3px 14px rgba(14,29,69,.13);outline:0}
+.bmc.on{border-color:#B8892B;box-shadow:0 0 0 2px #B8892B}
+.bmc b{font-size:16.5px;padding:7px 13px 0}.bmc .bmm{font-size:14px;line-height:1.42;color:#36415C;padding:0 13px}.bmc small{font-size:12.5px;color:#66708A;padding:3px 13px 0;margin-top:auto}
+.bmt{position:relative;display:block;aspect-ratio:960/440;background:#F4F6FA center/cover no-repeat;border-bottom:1px solid #E4E8F0}
+.bmt i{position:absolute;left:10px;bottom:9px;width:34px;height:34px;border-radius:50%;background:rgba(14,29,69,.88);color:#fff;font:14px/34px Arial;text-align:center;text-indent:2px;font-style:normal}
+.bmt em{position:absolute;right:9px;bottom:9px;background:rgba(14,29,69,.82);color:#fff;border-radius:6px;font:600 12.5px Inter,Arial,sans-serif;padding:3px 7px}
+.bmc.seen .bmt:after{content:"✓ seen";position:absolute;right:9px;top:9px;background:#2E6B4A;color:#fff;border-radius:6px;font:600 12px Inter,Arial,sans-serif;padding:3px 7px}
+.bmc.bmw{background:#F1F6F6}
+.basmod>.cwatch{margin-top:18px}
+@media(max-width:620px){.bmg{grid-template-columns:repeat(2,1fr);gap:9px}.bmc b{font-size:15px;padding:6px 9px 0}.bmc .bmm{font-size:13px;padding:0 9px}.bmc small{padding:3px 9px 0}}
+.bmnote{padding:9px 13px;font:14px/1.45 Inter,Segoe UI,Arial,sans-serif;color:#fff;background:#2F4B8A}.bmnote b{color:#F1D48A;margin-right:5px}
+.exdg h4 .bmseg{margin-left:12px;vertical-align:middle}
+.crsside .sbw{max-width:62%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+</style><script>window.BSPAN=[];window.BASLES=[];window.BASOPT={};</script><script>/* Basics lessons (basics.py). A card plays its snippet through the player's own Basics window: COURSE.basicGo -> popup or second window.
+   A lesson is not a film, so it carries the number -100 - n where the player expects a film's number, and seat() gives it a place in the film list. */
+(() => {
+  const LES = window.BASLES || [], $ = (q, r) => [...(r || document).querySelectorAll(q)]; let idx = null, F = null; const made = [];
+  const items = n => { if (!F || !LES[n]) return []; if (!idx) { idx = new Map(); F.forEach((x, j) => { const s = x.box.dataset.concept; if (s && !idx.has(s)) idx.set(s, j); }); }
+    return made[n] || (made[n] = LES[n].items.map(e => ({j: idx.get(e.f), k: e.b, kind: 'pre', why: e.w})).filter(b => b.j != null)); };
+  const M = window.BASMOD = {ctx: 0, list: i => items(-100 - i), play, all, lessons: LES,
+    seat: L => { F = L; LES.forEach((l, n) => { const b = items(n)[0]; if (b) L[-100 - n] = Object.assign({}, L[b.j], {board: l.title, label: l.title}); });
+      Object.values(window.EXAMS || {}).forEach(x => (Array.isArray(x.qs) ? x.qs : []).forEach(q => (Array.isArray(q.ch) ? q.ch : []).forEach((c, k) => { const o = (window.BASOPT || {})[q.id + '|' + k]; if (o) c.seq = o; }))); },
+    pack: i => { const n = -100 - i; return {title: LES[n].title, list: items(n), note: LES[n].note || ''}; },
+    take: (i, p) => { if (!p) return; const n = -100 - i; LES[n] = {title: p.title, items: [], note: p.note}; made[n] = p.list; F[i] = Object.assign({}, F[p.list[0].j], {board: p.title, label: p.title}); },
+    option, optClose, seg};
+  function within(n, fn) { M.ctx = -100 - n; try { fn(); } finally { M.ctx = 0; } }
+  function play(n, k) { const b = items(n)[k]; if (!b) return; const s = COURSE.side(); if (s && s.of !== -100 - n) COURSE.sideClose(); if (s) s.queue = null; within(n, () => COURSE.basicGo(b)); }
+  function all(n) { COURSE.sideClose(); within(n, () => COURSE.basAll()); }
+  // an exam option's own film list: the same window, with what the pick may mean printed above the film
+  const FIX = LES.length; let on = null;
+  function option(title, spans, note, go) { const L = spans.filter(x => x[0]).map(([s, w]) => ({j: s.j, k: s.k, kind: 'pre', why: 'basics: ' + String(w || F[s.j].label).replace(/,/g, '') + ', ' + (F[s.j].label || F[s.j].board)})); if (!L.length) return false;
+    const n = FIX + (on && on.n === FIX ? 1 : 0); COURSE.sideClose(); M.take(-100 - n, {title, list: L, note}); if (COURSE.bcache) COURSE.bcache(); on = {n};
+    if (where() === 'second' && !go) return true;   // nothing starts by itself on the other screen
+    within(n, () => { if (L.length > 1) COURSE.basAll(); else COURSE.basicGo(L[0]); }); const s = COURSE.side(); if (s && s.el) { s.el.classList.add('bmex'); s.el.querySelector('.sh .ml').textContent = 'Exam'; if (window.CWAUTOPAINT) CWAUTOPAINT(); const h = s.el.querySelector('.pkr'); if (h) { h.hidden = true; h.style.display = 'none'; h.insertAdjacentHTML('beforebegin', `<div class="bmnote"><b>${title}</b> ${note}</div>`); } if (go !== true) { s.queue = null; if (s.c && s.c._playing()) s.c._toggle(); s.queue = L.slice(1); } }
+    return true; }
+  const where = () => COURSE.bWhere ? COURSE.bWhere(false) : COURSE.bdest();
+  function optClose() { if (on && COURSE.side() && COURSE.side().el.classList.contains('bmex')) COURSE.sideClose(); on = null; }
+  function seg(box) { const h = box.querySelector('h4'); if (!h || h.querySelector('.bmseg')) return; h.insertAdjacentHTML('beforeend', ' <span class="bmseg"><button type="button" data-bmd="side">Popup</button><button type="button" data-bmd="second">2nd screen</button></span>'); paint(); }
+  document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('[data-bm],[data-bma],[data-bmd]'); if (!t || !window.COURSE) return; e.preventDefault();
+    if (t.dataset.bm) { const [n, k] = t.dataset.bm.split('|').map(Number); play(n, k); } else if (t.dataset.bma) all(+t.dataset.bma); else { COURSE.bdest(t.dataset.bmd); paint(); } });
+  function paint() { if (!window.COURSE || !COURSE.bdest) return; const d = COURSE.bdest(); $('[data-bmd]').forEach(b => b.classList.toggle('on', b.dataset.bmd === d));
+    const s = COURSE.side(), seen = new Set(); try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (/bseen$/.test(k)) JSON.parse(localStorage.getItem(k) || '[]').forEach(x => seen.add(x)); } } catch (e) { }
+    $('.bmc').forEach(c => { const [n, k] = c.dataset.bm.split('|').map(Number), it = LES[n].items[k]; c.classList.toggle('on', !!(s && s.b && s.b.k === it.b && F && F[s.b.j].box.dataset.concept === it.f)); c.classList.toggle('seen', seen.has(it.f + '|' + it.b)); }); }
+  const T = window.BASTH || {}; $('.bmt').forEach(b => { const u = T[b.dataset.bt]; if (u) b.style.backgroundImage = `url(${u})`; });
+  setInterval(paint, window.VGAPP ? 2500 : 700);
+})();
+</script><script>/* EXPICF: the picture beside an exam's explanation in a deck without slides: the end of the scene that shows the point; a click plays the film (30 Dec 2026) */
+(function () { const old = window.EXPIC, esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  window.EXPIC = q => { if (!q || q.t == null) return old ? old(q) : ''; const C = (window.CONCEPTS || {})[q.f], K = window.CK; if (!C || !K || !K.frame) return ''; let g = ''; try { g = K.frame(C, q.t); } catch (e) { return ''; }
+    const box = document.querySelector(`.cwatch[data-concept="${q.f}"]`), fig = box && box.closest('figure'), m = fig && /(\d+\.\d+ [^\n]+)/.exec(fig.innerText || fig.textContent);
+    return `<figure class="expic"><svg viewBox="0 0 ${C.W || 960} ${C.H || 440}" xmlns="http://www.w3.org/2000/svg" font-family="Inter,Segoe UI,Arial,sans-serif">${g}</svg><figcaption><b>${esc(q.n)}</b><small>${m ? esc(m[1].trim()) : ''}</small></figcaption></figure>`; };
+  if (!document.getElementById('expicf')) { const s = document.createElement('style'); s.id = 'expicf'; s.textContent = '.exwhy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}.exwhy>div:only-child{grid-column:1/-1}.expic{margin:0;border:1px solid #D5DAE5;border-radius:10px;overflow:hidden;background:#fff}.expic svg{display:block;width:100%;height:auto}.expic figcaption{padding:8px 12px;font-size:14px}.expic small{display:block;color:#667}@media(max-width:760px){.exwhy{grid-template-columns:1fr}}'; document.head.appendChild(s); } })();
 </script><!-- the app build (py/webbuild.py): a way back to the library, and a note when a guide that is not downloaded is opened offline -->
 <a href="/" id="vglib" aria-label="Back to the library">‹ Library</a>
 <style>#vglib{position:fixed;left:calc(10px + env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));z-index:9000;background:rgba(14,29,69,.88);color:#fff;

@@ -563,20 +563,20 @@
   "stats": {
    "title": "Statistics in Plain English",
    "short": "Statistics",
-   "version": "afd3dca68297",
-   "built": "2026-12-29 20:15",
-   "bytes": 74819570,
+   "version": "aa34fd6a7f7b",
+   "built": "2026-12-30 05:28",
+   "bytes": 75366111,
    "clips": 166,
    "files": [
     {
      "url": "/stats/index.html",
-     "bytes": 1669803,
-     "hash": "7dfa51686b187f1b"
+     "bytes": 1692404,
+     "hash": "50ffbec88f9aa6bd"
     },
     {
      "url": "/stats/clips.json",
      "bytes": 11357,
-     "hash": "4737a03b52f5b464"
+     "hash": "0d36e99ee7c226c6"
     },
     {
      "url": "/stats/s/00-853ce5da85.js",
@@ -599,19 +599,24 @@
      "hash": "4a5b49b28278d6f5"
     },
     {
-     "url": "/stats/m/p936fb253079e6251.bin",
-     "bytes": 20826176,
-     "hash": "936fb253079e6251"
+     "url": "/stats/s/04-9b85a23f63.js",
+     "bytes": 521540,
+     "hash": "9b85a23f63413307"
     },
     {
-     "url": "/stats/m/p725da399ee46c37f.bin",
-     "bytes": 20871731,
-     "hash": "725da399ee46c37f"
+     "url": "/stats/m/pee9120ec512dad35.bin",
+     "bytes": 20826918,
+     "hash": "ee9120ec512dad35"
     },
     {
-     "url": "/stats/m/p7649062cc5991402.bin",
-     "bytes": 20463204,
-     "hash": "7649062cc5991402"
+     "url": "/stats/m/pa83cdb8e56e89842.bin",
+     "bytes": 20873037,
+     "hash": "a83cdb8e56e89842"
+    },
+    {
+     "url": "/stats/m/p84d260ac48c3dc94.bin",
+     "bytes": 20463556,
+     "hash": "84d260ac48c3dc94"
     }
    ]
   },
