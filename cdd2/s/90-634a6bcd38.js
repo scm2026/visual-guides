@@ -40,7 +40,7 @@ window.V3=(()=>{
  const bank=()=>D('M-70 -86L0 -126L70 -86Z','#E9EDF6',{st:I,w:2.5,cap:1})+R(-62,-86,124,14,'#E9EDF6',{st:I,w:2.5})+[-46,-16,14,44].map(q0=>R(q0-7,-72,14,58,'#fff',{st:I,w:2})).join('')+R(-70,-14,140,14,'#E9EDF6',{st:I,w:2.5});
  const cup=(c='#fff')=>D('M-20 -30H20L15 14Q14 18 9 18H-9Q-14 18 -15 14Z',c,{st:I,w:2.5,cap:1})+D('M19 -22Q36 -22 33 -8Q30 4 17 2','none',{st:I,w:2.5})+D('M-8 -38q-5 -7 0 -14M6 -38q-5 -7 0 -14','none',{st:MU,w:2.2,cap:1});
  const plane=(c='#E9EDF6')=>D('M-92 -6Q-92 -18 -76 -18H52Q88 -14 94 0Q88 8 52 10H-70Q-88 10 -92 -6Z',c,{st:I,w:2.5,cap:1})+D('M-90 -8L-104 -44H-84L-60 -18Z','#2F5D8C',{st:I,w:2.5,cap:1})+D('M-14 2L-46 42H-26L22 4Z','#C7D1E1',{st:I,w:2.5,cap:1})+D('M-8 -18L-26 -40H-14L16 -18Z','#C7D1E1',{st:I,w:2.2,cap:1})+[-44,-28,-12,4,20,36].map(x=>O(x,-7,3.4,'#6FA3C7',{st:I,w:1.2})).join('')+D('M64 -12Q78 -10 82 -4H64Z','#CFE3EE',{st:I,w:1.6});
- const cal=(d,h,c='#B8402E',w=70)=>R(-w/2,-w/2,w,w,'#fff',{st:I,w:2.5,r:6})+D(`M${-w/2} ${-w/2+20}V${-w/2+6}Q${-w/2} ${-w/2} ${-w/2+6} ${-w/2}H${w/2-6}Q${w/2} ${-w/2} ${w/2} ${-w/2+6}V${-w/2+20}Z`,c,{st:I,w:2.5})+T(0,-w/2+15,d,{s:13,b:800,c:'#fff',a:'middle'})+T(0,w*.3,h,{s:w*.38,b:800,a:'middle'});
+ const cal=(d,h,c='#B8402E',w=70)=>R(-w/2,-w/2,w,w,'#fff',{st:I,w:2.5,r:6})+D(`M${-w/2} ${-w/2+20}V${-w/2+6}Q${-w/2} ${-w/2} ${-w/2+6} ${-w/2}H${w/2-6}Q${w/2} ${-w/2} ${w/2} ${-w/2+6}V${-w/2+20}Z`,c,{st:I,w:2.5})+T(0,w/2+15,d,{s:15,b:800,a:'middle'})+T(0,w*.3,h,{s:w*.38,b:800,a:'middle'});
  const brace=(x1,x2,y,h,c,o=1)=>D(`M${n(x1)} ${y}v${h}H${n(x2)}v${-h}`,'none',{st:c,w:2.5,o,cap:1});
  return {tick,cross,arr,man,bank,cup,plane,cal,oven,sack,cash,I,MU,GR,RD,GO,BL,PU,PA,LI,cl,ez,out,mix,n,R,L,O,D,T,G,at2,H,TM,OP,OPB,mk,loaf,coin,shop,van,brace}})();
 /* record: a vinyl disc, bottom-centre at 0,0; ten records stand for 10 each */
@@ -153,7 +153,7 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,R,L,O,D,T,G,at2,lab,tx}=V3;
 Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,R,L,O,D,T,G,at2}=V3;
  /* store fridge with glass doors, 92 wide 116 high; sm = the simple one */
  const frg=(q=1,c='#2F5D8C',o={})=>at2(R(-46,-116,92,116,o.gh?'none':'#E4EAF3',{st:o.gh?c:I,w:2.5,r:3,d:o.gh?'7 5':''})+(o.gh?'':R(-46,-116,92,15,c,{st:I,w:2.5})+[0,1].map(i=>R(-40+i*41,-95,39,82,'#D5EAF2',{st:I,w:1.8})).join('')+[0,1,2].map(r=>[-35,-25,-15,6,16,26].map((x,j)=>R(x,-78+r*26,8,12,['#C08A1E','#B8402E','#2F7D4E','#6D4B8C'][(j+r)%4])).join('')+L(-40,-66+r*26,40,-66+r*26,I,1.5)).join('')+R(-46,-10,92,10,'#8A93A6',{st:I,w:2})),0,0,q);
- const mkt=(q=1,c='#1F7A6D')=>at2(R(-62,-70,124,70,'#F3E6D0',{st:I,w:2.5})+R(-68,-88,136,22,c,{st:I,w:2.5})+T(0,-72,'MARKET',{s:16,b:800,c:'#fff',a:'middle'})+R(-52,-48,44,34,'#D5EAF2',{st:I,w:2})+R(8,-48,40,48,'#D5EAF2',{st:I,w:2})+L(28,-48,28,0,I,2),0,0,q);
+ const mkt=(q=1,c='#1F7A6D')=>at2(R(-62,-70,124,70,'#F3E6D0',{st:I,w:2.5})+R(-68,-88,136,22,c,{st:I,w:2.5})+[-26,0,26].map((v,i)=>O(v,-76,6,i===1?'#fff':'#F2C94C')+D('M'+v+' -82q2 -5 6 -4','none',{st:'#fff',w:2})).join('')+R(-52,-48,44,34,'#D5EAF2',{st:I,w:2})+R(8,-48,40,48,'#D5EAF2',{st:I,w:2})+L(28,-48,28,0,I,2),0,0,q);
  const cloud=(q=1,c='#8A93A6')=>at2(O(-26,0,22,c)+O(4,-12,28,c)+O(34,2,20,c)+R(-28,0,64,22,c,{r:8}),0,0,q);
  const sun=(q=1)=>at2(O(0,0,20,'#E9B949',{st:'#9A6F12',w:2.5})+[0,1,2,3,4,5,6,7].map(i=>L(28*Math.cos(i*.785),28*Math.sin(i*.785),40*Math.cos(i*.785),40*Math.sin(i*.785),'#E9B949',5,{cap:1})).join(''),0,0,q);
  const kv=(q=1)=>V3.maker(q,'KELVANE');
@@ -162,7 +162,7 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,PU,R,L,O,D,T,G,at2,tx,lab}=V3;
  const nur=(i,x,y,q=1,o=1,z={})=>G(at2(V3.pr({i,c:'#3E8E86',...z}),x,y,q),o);
  const plan=(q=1,n=99)=>at2(R(-74,-104,148,96,'#33405F',{st:I,w:3,r:6})+R(-66,-97,132,82,'#fff')+['M','T','W','T','F','S'].map((d,i)=>T(-50+i*20,-84,d,{s:9,b:700,a:'middle',c:MU})).join('')+[0,1,2].map(r=>[0,1,2,3,4,5].map(c=>(r*6+c<n&&(r*2+c)%3<2)?R(-58+c*20,-78+r*20,16,15,[TE,GO,BL][(r+c)%3],{r:2}):R(-58+c*20,-78+r*20,16,15,'#E6E9F0',{r:2})).join('')).join('')+D('M-90 -8H90L82 2H-82Z','#8A93A6',{st:I,w:2.5,cap:1}),0,0,q);
  const sv=(q=1,c=GR,o={})=>at2(R(-34,-104,68,104,'#4B5875',{st:I,w:3,r:4})+[0,1,2,3].map(i=>R(-26,-94+i*23,52,16,'#2B3550',{r:2})+O(-18,-86+i*23,3.6,Array.isArray(c)?c[i]:c)+L(-6,-86+i*23,20,-86+i*23,'#8A93A6',2)).join(''),0,0,q);
- const rota=(q=1)=>at2(R(-50,-104,100,104,'#E3EAF4',{st:I,w:3})+R(-58,-126,116,28,PU,{st:I,w:3,r:4})+T(0,-105,'ROTA',{s:20,b:800,a:'middle',c:'#fff'})+[0,1].map(r=>[0,1,2].map(c=>R(-38+c*28,-88+r*28,20,18,'#BFD9EE',{st:I,w:2})).join('')).join('')+R(-11,-30,22,30,'#7A4E2A',{st:I,w:2}),0,0,q);
+ const rota=(q=1)=>at2(R(-50,-104,100,104,'#E3EAF4',{st:I,w:3})+R(-58,-126,116,28,PU,{st:I,w:3,r:4})+D('M-3.5 -123H3.5V-115.5H11V-108.5H3.5V-101H-3.5V-108.5H-11V-115.5H-3.5Z','#fff')+[0,1].map(r=>[0,1,2].map(c=>R(-38+c*28,-88+r*28,20,18,'#BFD9EE',{st:I,w:2})).join('')).join('')+R(-11,-30,22,30,'#7A4E2A',{st:I,w:2}),0,0,q);
  const VB=(x,b,w,h,c,t='',o=1,s=24)=>R(x,b-h,w,h,c,{o})+(t!==''?lab(x+w/2,b-h-10,t,c,o,s):'');
  const HB=(x,y,w,h,c,t='',o=1,s=24)=>R(x,y,Math.max(w,.1),h,c,{o})+(t!==''?lab(x+w/2,y+h/2+s*.36,t,'#fff',o,s):'');
  const W=(x,y,t,c,o=1,s=25)=>tx(x,y,t,c,o,s,800);
@@ -182,7 +182,7 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,PU,R,L,O,D,T,G,at2,tx,lab}=V3;
  /* chapter 13: Bellini's ice cream */
  const cone=(x,y,q=1,o=1,c='#F2B8C6')=>G(at2(D('M-13 -26L0 14L13 -26Z','#D9A55A',{st:I,w:2.5})+L(-8,-14,7,-20,'#9A6F30',1.5)+L(-4,-2,9,-14,'#9A6F30',1.5)+O(0,-34,15,c,{st:I,w:2.5}),x,y,q),o);
  const sun2=(x,y,q=1,o=1)=>G(at2(D('M-20 -34H20L12 0H-12Z','#DCEBF5',{st:I,w:2.5})+R(-12,0,24,5,'#8A93A6',{st:I,w:2})+O(-10,-40,11,'#F2B8C6',{st:I,w:2.5})+O(10,-40,11,'#8B5A3C',{st:I,w:2.5})+O(0,-52,11,'#FFF3D6',{st:I,w:2.5})+O(0,-66,4.5,RD,{st:I,w:1.5}),x,y,q),o);
- const icv=(q=1,o={})=>at2(R(-74,-92,118,76,'#FFF3D6',{st:I,w:3,r:6})+D('M44 -66H64L80 -40V-16H44Z','#F2B8C6',{st:I,w:3})+D('M50 -60H62L72 -42H50Z','#BFD9EE',{st:I,w:2})+R(-60,-70,62,30,'#BFD9EE',{st:I,w:2.5})+[0,1,2,3,4].map(i=>R(-64+i*14,-80,14,12,i%2?'#fff':RD,{st:I,w:1.5})).join('')+T(-14,-24,'BELLINI',{s:15,b:800,a:'middle',c:RD})+O(-42,-14,13,I)+O(-42,-14,5,'#C9C2B4')+O(56,-14,13,I)+O(56,-14,5,'#C9C2B4')+D('M10 -92l8 -8h16l8 8Z','#D9A55A',{st:I,w:2})+O(26,-108,11,'#F2B8C6',{st:I,w:2.5}),0,0,q);
+ const icv=(q=1,o={})=>at2(R(-74,-92,118,76,'#FFF3D6',{st:I,w:3,r:6})+D('M44 -66H64L80 -40V-16H44Z','#F2B8C6',{st:I,w:3})+D('M50 -60H62L72 -42H50Z','#BFD9EE',{st:I,w:2})+R(-60,-70,62,30,'#BFD9EE',{st:I,w:2.5})+[0,1,2,3,4].map(i=>R(-64+i*14,-80,14,12,i%2?'#fff':RD,{st:I,w:1.5})).join('')+D('M-22 -31L-14 -11L-6 -31Z','#D9A25A',{st:I,w:1.6})+O(-14,-33,8.5,'#F3B6C4',{st:I,w:1.6})+O(-42,-14,13,I)+O(-42,-14,5,'#C9C2B4')+O(56,-14,13,I)+O(56,-14,5,'#C9C2B4')+D('M10 -92l8 -8h16l8 8Z','#D9A55A',{st:I,w:2})+O(26,-108,11,'#F2B8C6',{st:I,w:2.5}),0,0,q);
  const cafe=(q=1)=>at2(R(-50,-64,100,64,'#F6E3B4',{st:I,w:3})+D('M-58 -64L-48 -84H48L58 -64Z',RD,{st:I,w:3})+R(-12,-36,24,36,'#7A4E2A',{st:I,w:2})+R(-42,-46,22,20,'#BFD9EE',{st:I,w:2})+R(20,-46,22,20,'#BFD9EE',{st:I,w:2})+D('M-9 -60h14v9a5 5 0 0 1 -5 5h-4a5 5 0 0 1 -5 -5Z','#fff',{st:I,w:2}),0,0,q);
  const frz=(q=1)=>at2(R(-46,-56,92,56,'#DCEBF5',{st:I,w:3,r:5})+R(-46,-66,92,14,'#8FB8D0',{st:I,w:3,r:4})+T(0,-20,'ICE',{s:22,b:800,a:'middle',c:BL}),0,0,q);
  const kid=(i,x,y,q=1,o=1,z={})=>G(at2(V3.pr({i,...z}),x,y,q*.62),o);
@@ -194,11 +194,11 @@ Object.assign(V3,(()=>{const {I,MU,GR,RD,GO,BL,TE,PU,R,L,O,D,T,G,at2,tx,lab}=V3;
  /* chapter 13.3: Kofi's bicycles. bik stands on y */
  const bik=(x,y,q=1,c='#C0504D',o=1)=>G(at2(O(-30,-20,19,'none',{st:I,w:4})+O(30,-20,19,'none',{st:I,w:4})+D('M-30 -20L-14 -50L22 -50L4 -20ZM4 -20L-14 -50M22 -50L30 -20','none',{st:c,w:5,cap:1})+D('M-22 -56H-6M-14 -56V-50M22 -50L18 -62H30','none',{st:I,w:4,cap:1})+O(4,-20,4,I),x,y,q),o);
  const whl=(x,y,q=1,o=1)=>G(at2(O(0,-20,19,'#fff',{st:I,w:4})+[0,1,2].map(i=>{const a=i*1.047;return L(-17*Math.cos(a),-20-17*Math.sin(a),17*Math.cos(a),-20+17*Math.sin(a),'#8A93A6',1.5)}).join('')+O(0,-20,3,I),x,y,q),o);
- const hal=(q=1)=>at2(D('M-90 0V-70L0 -112L90 -70V0Z','#E3E9F0',{st:I,w:4})+R(-34,-56,68,56,'#fff',{st:I,w:3})+T(0,-70,'KOFI',{s:18,b:800,a:'middle',c:BL}),0,0,q);
+ const hal=(q=1)=>at2(D('M-90 0V-70L0 -112L90 -70V0Z','#E3E9F0',{st:I,w:4})+R(-34,-56,68,56,'#fff',{st:I,w:3})+O(0,-70,9,'none',{st:BL,w:3})+D('M-9 -70H9M0 -79V-61','none',{st:BL,w:1.5}),0,0,q);
  const shp=(q=1)=>at2(R(-46,-58,92,58,'#FFF3D6',{st:I,w:3})+[0,1,2,3,4].map(i=>R(-50+i*20,-74,20,18,i%2?'#fff':TE,{st:I,w:2})).join('')+R(-36,-46,40,30,'#BFD9EE',{st:I,w:2})+R(14,-40,22,40,'#7A4E2A',{st:I,w:2}),0,0,q);
  const shi=(q=1,c='#7A4E2A')=>at2(D('M-80 -20H80L58 10H-58Z',c,{st:I,w:3})+[0,1,2].map(i=>R(-52+i*36,-44,32,24,[RD,GO,BL][i],{st:I,w:2})).join('')+D('M-94 14q15 -8 30 0t30 0t30 0t30 0t30 0t30 0','none',{st:'#8FC1DE',w:4}),0,0,q);
  /* chapter 13.4: Ines's tea. tin stands on y */
- const tin=(x,y,q=1,o=1,c='#2E7D6B')=>G(at2(R(-20,-56,40,56,c,{st:I,w:3,r:3})+R(-22,-66,44,12,'#D9B25A',{st:I,w:2.5,r:2})+R(-18,-42,36,22,'#FFF9EA',{st:I,w:1.5})+T(0,-26,'TEA',{s:15,b:800,a:'middle',c:I}),x,y,q),o);
+ const tin=(x,y,q=1,o=1,c='#2E7D6B')=>G(at2(R(-20,-56,40,56,c,{st:I,w:3,r:3})+R(-22,-66,44,12,'#D9B25A',{st:I,w:2.5,r:2})+R(-18,-42,36,22,'#FFF9EA',{st:I,w:1.5})+D('M-11 -24Q-9 -38 11 -38Q11 -24 -11 -24ZM-13 -22L4 -33',c,{st:I,w:1.4}),x,y,q),o);
  const pot=(q=1)=>at2(D('M-34 0Q-46 -44 0 -48Q46 -44 34 0Z','#C9784A',{st:I,w:3})+D('M34 -20Q58 -24 60 -44','none',{st:I,w:8,cap:1})+D('M-36 -12Q-62 -16 -50 -36Q-44 -42 -34 -34','none',{st:I,w:6})+O(0,-52,6,I),0,0,q);
  const par=(x,y,q=1,o=1,c='#C99A62')=>G(at2(R(-28,-40,56,40,c,{st:I,w:3})+R(-5,-40,10,40,'#E9D3AE',{st:I,w:1}),x,y,q),o);
  /* line of quarters with its corridor: SPK(x,y,w,h,values,min,max,[bandlow,bandhigh],shown 0..1,colour) */
