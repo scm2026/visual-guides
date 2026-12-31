@@ -94,7 +94,7 @@
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
    "version": "08d42d43474d",
-   "built": "2026-12-30 22:09",
+   "built": "2026-12-30 22:14",
    "bytes": 629594045,
    "clips": 699,
    "files": [
@@ -313,20 +313,20 @@
   "cdd2": {
    "title": "CDD Playbook \u00b7 Volume 2",
    "short": "CDD 2",
-   "version": "dd5217311c32",
-   "built": "2026-12-30 22:10",
-   "bytes": 757395247,
+   "version": "eaa423af6b9b",
+   "built": "2026-12-30 22:16",
+   "bytes": 757820969,
    "clips": 876,
    "files": [
     {
      "url": "/cdd2/index.html",
-     "bytes": 9806057,
-     "hash": "b634207dd66d1221"
+     "bytes": 9806142,
+     "hash": "fb5330865788eff7"
     },
     {
      "url": "/cdd2/clips.json",
-     "bytes": 60415,
-     "hash": "fa565a2ef70af79f"
+     "bytes": 60416,
+     "hash": "9daf0493c6cd071f"
     },
     {
      "url": "/cdd2/s/90-4aae1aa8bd.js",
@@ -334,9 +334,9 @@
      "hash": "4aae1aa8bd4b6206"
     },
     {
-     "url": "/cdd2/s/00-8b97487357.js",
-     "bytes": 2132333,
-     "hash": "8b974873575fc162"
+     "url": "/cdd2/s/00-0817b234ad.js",
+     "bytes": 2131799,
+     "hash": "0817b234adb9e950"
     },
     {
      "url": "/cdd2/s/01-853ce5da85.js",
@@ -349,9 +349,9 @@
      "hash": "2647544196092e0e"
     },
     {
-     "url": "/cdd2/s/03-f0476d47ef.js",
-     "bytes": 6175934,
-     "hash": "f0476d47ef24411e"
+     "url": "/cdd2/s/03-435bcc0c61.js",
+     "bytes": 6239161,
+     "hash": "435bcc0c61597018"
     },
     {
      "url": "/cdd2/s/04-5977871d90.js",
@@ -529,34 +529,34 @@
      "hash": "2219d6fa776a2f02"
     },
     {
-     "url": "/cdd2/m/pee2db06158efd97b.bin",
-     "bytes": 20939323,
-     "hash": "ee2db06158efd97b"
+     "url": "/cdd2/m/p2964e51b201afb28.bin",
+     "bytes": 20769190,
+     "hash": "2964e51b201afb28"
     },
     {
-     "url": "/cdd2/m/p6a7c277876c43da5.bin",
-     "bytes": 20866360,
-     "hash": "6a7c277876c43da5"
+     "url": "/cdd2/m/p41c669fbacce13a5.bin",
+     "bytes": 20909690,
+     "hash": "41c669fbacce13a5"
     },
     {
-     "url": "/cdd2/m/p7ce64c5526e9e115.bin",
-     "bytes": 20605182,
-     "hash": "7ce64c5526e9e115"
+     "url": "/cdd2/m/pd41a156a831917b6.bin",
+     "bytes": 20552579,
+     "hash": "d41a156a831917b6"
     },
     {
-     "url": "/cdd2/m/pea80892af77f726e.bin",
-     "bytes": 20609404,
-     "hash": "ea80892af77f726e"
+     "url": "/cdd2/m/p6746b614957a6a74.bin",
+     "bytes": 20660454,
+     "hash": "6746b614957a6a74"
     },
     {
-     "url": "/cdd2/m/p2e5cbd8f9778da60.bin",
-     "bytes": 20551845,
-     "hash": "2e5cbd8f9778da60"
+     "url": "/cdd2/m/pc2ef285042a21d83.bin",
+     "bytes": 20481732,
+     "hash": "c2ef285042a21d83"
     },
     {
-     "url": "/cdd2/m/p2fc3f026039eec2f.bin",
-     "bytes": 11611902,
-     "hash": "2fc3f026039eec2f"
+     "url": "/cdd2/m/p8542ad3b9c289f74.bin",
+     "bytes": 12173314,
+     "hash": "8542ad3b9c289f74"
     }
    ]
   },
