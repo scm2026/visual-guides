@@ -93,20 +93,20 @@
   "cdd1": {
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
-   "version": "8d7e25a75c60",
-   "built": "2026-12-31 03:12",
-   "bytes": 633711898,
+   "version": "3029a086fe23",
+   "built": "2026-12-31 03:20",
+   "bytes": 634958070,
    "clips": 699,
    "files": [
     {
      "url": "/cdd1/index.html",
      "bytes": 11111564,
-     "hash": "ae47280ddd589c6d"
+     "hash": "726accc0aefb676b"
     },
     {
      "url": "/cdd1/clips.json",
      "bytes": 48505,
-     "hash": "3a7fc83e85e4f283"
+     "hash": "fd17e75e4f885d97"
     },
     {
      "url": "/cdd1/s/90-4aae1aa8bd.js",
@@ -129,9 +129,9 @@
      "hash": "2647544196092e0e"
     },
     {
-     "url": "/cdd1/s/03-11aa3d7321.js",
-     "bytes": 5855252,
-     "hash": "11aa3d732134d6b7"
+     "url": "/cdd1/s/03-a62c651772.js",
+     "bytes": 5863728,
+     "hash": "a62c6517723e684d"
     },
     {
      "url": "/cdd1/s/04-2eec5d5a31.js",
@@ -159,9 +159,9 @@
      "hash": "4ac88b33e558f289"
     },
     {
-     "url": "/cdd1/s/09-26b3cdf226.js",
-     "bytes": 1465303,
-     "hash": "26b3cdf22698b750"
+     "url": "/cdd1/s/09-0c8e405cea.js",
+     "bytes": 1465312,
+     "hash": "0c8e405cea13b36c"
     },
     {
      "url": "/cdd1/m/p14c6945534e5e855.bin",
@@ -279,14 +279,14 @@
      "hash": "9ccb7eff8ee1bfed"
     },
     {
-     "url": "/cdd1/m/pfd2718dffac10138.bin",
-     "bytes": 20388581,
-     "hash": "fd2718dffac10138"
+     "url": "/cdd1/m/pda484da5bd8c7939.bin",
+     "bytes": 20925825,
+     "hash": "da484da5bd8c7939"
     },
     {
-     "url": "/cdd1/m/p7a0ee7f04e310122.bin",
-     "bytes": 20238658,
-     "hash": "7a0ee7f04e310122"
+     "url": "/cdd1/m/p2af0c1b3a85438a5.bin",
+     "bytes": 20939101,
+     "hash": "2af0c1b3a85438a5"
     },
     {
      "url": "/cdd1/m/p43dc720259a29196.bin",
@@ -314,7 +314,7 @@
    "title": "CDD Playbook \u00b7 Volume 2",
    "short": "CDD 2",
    "version": "0eb9f0815bd4",
-   "built": "2026-12-31 03:15",
+   "built": "2026-12-31 03:22",
    "bytes": 788867609,
    "clips": 876,
    "files": [
