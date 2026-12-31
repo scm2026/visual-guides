@@ -1407,7 +1407,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {h: 'Revenue is not profit', say: 'Times CM2.', keys: [String(p.cm2), {k: '×', d: hp(c, 0)}], disp: hp(c, 0), show: [`× ${p.cm2} = ${$(c)}`]},
   {h: 'Risk-adjust', say: 'Times the chance it clears its gates.', keys: [String(p.prob), {k: '×', d: hp(v, 0)}], disp: hp(v, 0), show: [`× ${p.prob} = <b>${$(v)}</b>`]}]; },
  steps: p => [{ask: 'Synergy revenue', ans: p.acc * p.att * p.acv, unit: '$', tol: 0.001, rung: 0}, {ask: 'Synergy CM2', ans: p.acc * p.att * p.acv * p.cm2, unit: '$', tol: 0.001, rung: 1}, {ask: 'Risk-adjusted CM2', ans: p.acc * p.att * p.acv * p.cm2 * p.prob, unit: '$', tol: 0.001, rung: 2}],
- ladder: [{f: 'wm15rscake', b: 'from readers to cakes', w: 'One card: cross-sell'}, {f: 'wm15csmarble', b: 'profit and the box', w: 'Revenue is not profit'}, {f: 'wm15rsperhaps', b: 'three gates on the way', w: 'Risk-adjust and staff it'}]},
+ ladder: [{f: 'wm15rscake', b: "way too much cake", w: 'One card: cross-sell'}, {f: 'wm15csmarble', b: 'profit and the box', w: 'Revenue is not profit'}, {f: 'wm15rsperhaps', b: 'three gates on the way', w: 'Risk-adjust and staff it'}]},
 
 {id: 'H02', type: 'mc', topic: 'Synergies take time',
  q: () => 'A revenue synergy is booked at full run-rate in Year 1. What does the playbook expect instead?',
@@ -1417,7 +1417,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'Nothing in Year 1.', why: 'Some fast plays can land early; the point is a realistic curve.'},
   {t: 'Double the run-rate in Year 3 to catch up.', why: 'No basis for catch-up.'}],
  why: () => 'Synergies take time, revenue is not profit, and lost revenue (dis-synergies) is subtracted.',
- ladder: [{f: 'wm15csramp', b: 'add up the months', w: 'It takes time'}, {f: 'wm15rsbread', b: 'first the oven, then the bread', w: 'Subtract what is lost'}]},
+ ladder: [{f: 'wm15csramp', b: 'add up the months', w: 'It takes time'}, {f: 'wm15rsbread', b: "thirty people without a", w: 'Subtract what is lost'}]},
 
 {id: 'H03', type: 'num', unit: '$', topic: 'Net cost synergies',
  gen: () => ({gross: X.rnd(30, 80) * 100000, real: X.pick([0.6, 0.7, 0.8]), dis: X.rnd(3, 10) * 100000}),
