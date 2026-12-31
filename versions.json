@@ -93,20 +93,20 @@
   "cdd1": {
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
-   "version": "848f70bf1ff0",
-   "built": "2026-12-31 04:32",
-   "bytes": 646522909,
+   "version": "1679420015fa",
+   "built": "2026-12-31 04:43",
+   "bytes": 647985495,
    "clips": 699,
    "files": [
     {
      "url": "/cdd1/index.html",
      "bytes": 11111564,
-     "hash": "f8ecd31ab671eb82"
+     "hash": "d218fc255dee0747"
     },
     {
      "url": "/cdd1/clips.json",
-     "bytes": 48494,
-     "hash": "fa18c9849f723ad0"
+     "bytes": 48493,
+     "hash": "c0e05579f03c8025"
     },
     {
      "url": "/cdd1/s/90-7041387c7f.js",
@@ -134,9 +134,9 @@
      "hash": "9234b8653da1ac7e"
     },
     {
-     "url": "/cdd1/s/04-891e20e6c5.js",
-     "bytes": 12147081,
-     "hash": "891e20e6c5119be7"
+     "url": "/cdd1/s/04-043144511e.js",
+     "bytes": 12157237,
+     "hash": "043144511e4604dd"
     },
     {
      "url": "/cdd1/s/05-ec7a648bff.js",
@@ -159,9 +159,9 @@
      "hash": "4ac88b33e558f289"
     },
     {
-     "url": "/cdd1/s/09-31f6214bfb.js",
-     "bytes": 1465387,
-     "hash": "31f6214bfb227f20"
+     "url": "/cdd1/s/09-082690d6e5.js",
+     "bytes": 1465397,
+     "hash": "082690d6e5e2746f"
     },
     {
      "url": "/cdd1/m/p14c6945534e5e855.bin",
@@ -304,14 +304,14 @@
      "hash": "505a0095d0a7c749"
     },
     {
-     "url": "/cdd1/m/pe8438225e39e505e.bin",
-     "bytes": 20608203,
-     "hash": "e8438225e39e505e"
+     "url": "/cdd1/m/pa05a30a643e39c0b.bin",
+     "bytes": 20426978,
+     "hash": "a05a30a643e39c0b"
     },
     {
-     "url": "/cdd1/m/pcf384e317758d753.bin",
-     "bytes": 7144964,
-     "hash": "cf384e317758d753"
+     "url": "/cdd1/m/p246ee7ec741bc5e9.bin",
+     "bytes": 8778610,
+     "hash": "246ee7ec741bc5e9"
     }
    ]
   },
@@ -319,7 +319,7 @@
    "title": "CDD Playbook \u00b7 Volume 2",
    "short": "CDD 2",
    "version": "2b5bbbaaac18",
-   "built": "2026-12-31 04:34",
+   "built": "2026-12-31 04:45",
    "bytes": 788867747,
    "clips": 876,
    "files": [
