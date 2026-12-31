@@ -93,20 +93,20 @@
   "cdd1": {
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
-   "version": "a8dee467c78f",
-   "built": "2026-12-31 05:43",
-   "bytes": 683056164,
+   "version": "e4fff9dde0d0",
+   "built": "2026-12-31 05:51",
+   "bytes": 688308448,
    "clips": 699,
    "files": [
     {
      "url": "/cdd1/index.html",
-     "bytes": 11078477,
-     "hash": "e50e458a545bd2de"
+     "bytes": 11076869,
+     "hash": "ba9f6b8b46afc24d"
     },
     {
      "url": "/cdd1/clips.json",
-     "bytes": 48600,
-     "hash": "d77a7fe79a53e1ec"
+     "bytes": 48615,
+     "hash": "7f10242e6052628c"
     },
     {
      "url": "/cdd1/s/90-7041387c7f.js",
@@ -114,9 +114,9 @@
      "hash": "7041387c7fc9e04e"
     },
     {
-     "url": "/cdd1/s/00-407f082032.js",
-     "bytes": 1397968,
-     "hash": "407f0820326fd881"
+     "url": "/cdd1/s/00-d76024e82f.js",
+     "bytes": 1391112,
+     "hash": "d76024e82f4a8d79"
     },
     {
      "url": "/cdd1/s/01-853ce5da85.js",
@@ -134,9 +134,9 @@
      "hash": "9234b8653da1ac7e"
     },
     {
-     "url": "/cdd1/s/04-6ed0a8dd1a.js",
-     "bytes": 10731581,
-     "hash": "6ed0a8dd1a041c1c"
+     "url": "/cdd1/s/04-7cbead7eb2.js",
+     "bytes": 10557951,
+     "hash": "7cbead7eb26acd5b"
     },
     {
      "url": "/cdd1/s/05-ec7a648bff.js",
@@ -149,9 +149,9 @@
      "hash": "4a5b49b28278d6f5"
     },
     {
-     "url": "/cdd1/s/07-c968842e6b.js",
-     "bytes": 5218149,
-     "hash": "c968842e6b83c59c"
+     "url": "/cdd1/s/07-2a7b5dd307.js",
+     "bytes": 5218872,
+     "hash": "2a7b5dd30796837c"
     },
     {
      "url": "/cdd1/s/08-4ac88b33e5.js",
@@ -159,9 +159,9 @@
      "hash": "4ac88b33e558f289"
     },
     {
-     "url": "/cdd1/s/09-18857b330f.js",
-     "bytes": 1461810,
-     "hash": "18857b330fc3ff6b"
+     "url": "/cdd1/s/09-03725a9586.js",
+     "bytes": 1461040,
+     "hash": "03725a9586d1ea17"
     },
     {
      "url": "/cdd1/m/p14c6945534e5e855.bin",
@@ -319,9 +319,9 @@
      "hash": "366ca9c3a7fa8a1a"
     },
     {
-     "url": "/cdd1/m/p15868cb4af3e4e61.bin",
-     "bytes": 4623540,
-     "hash": "15868cb4af3e4e61"
+     "url": "/cdd1/m/pf948db3bf8b7cbc9.bin",
+     "bytes": 10057950,
+     "hash": "f948db3bf8b7cbc9"
     }
    ]
   },
@@ -329,7 +329,7 @@
    "title": "CDD Playbook \u00b7 Volume 2",
    "short": "CDD 2",
    "version": "2b5bbbaaac18",
-   "built": "2026-12-31 05:46",
+   "built": "2026-12-31 05:54",
    "bytes": 788867747,
    "clips": 876,
    "files": [
