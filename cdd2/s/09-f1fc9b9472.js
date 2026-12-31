@@ -571,7 +571,7 @@ EXAMS.C = {title: 'Market and customers', qs: [
   {t: 'Q1, Q2, Q3, Q4.', why: 'A calendar split isn\'t a driver split.'},
   {t: 'Marketing vs sales.', why: 'Functions don\'t explain the drivers.'}],
  why: () => 'Four operating drivers, with noise (FX, M&A, one-offs) in separate buckets, in a fixed order.',
- ladder: [{f: 'n13mdads', b: 'keep it shut', w: 'The four operating drivers'}, {f: 'n8hazard', b: 'hazards in your own data', w: 'Noise in its own buckets'}]},
+ ladder: [{f: 'n13mdads', b: "keep it shut", w: 'The four operating drivers'}, {f: 'n8hazard', b: 'hazards in your own data', w: 'Noise in its own buckets'}]},
 
 {id: 'C06', type: 'num', unit: '%', topic: 'Net revenue retention',
  gen: () => ({start: X.rnd(40, 90) * 100000, churn: X.rnd(4, 10) / 100, contr: X.rnd(2, 5) / 100, exp: X.rnd(10, 25) / 100}),
@@ -691,7 +691,7 @@ EXAMS.C = {title: 'Market and customers', qs: [
   {t: 'So the cohorts look better.', why: 'Freezing prevents convenient re-cuts.'},
   {t: 'It isn\'t necessary.', why: 'Definitions that drift cause rework and disputes.'}],
  why: () => 'Three definitions frozen with QofE; cohort design choices frozen; quality checks that catch masking.',
- ladder: [{f: 'n13rbthree', b: 'the whole beach', w: 'Three definitions, frozen with QofE'}, {f: 'n6cfix', b: 'three choices', w: 'Cohort design: three choices'}]}
+ ladder: [{f: 'n13rbthree', b: "the whole beach", w: 'Three definitions, frozen with QofE'}, {f: 'n6cfix', b: 'three choices', w: 'Cohort design: three choices'}]}
 ]};
 })();
 /* Part D exam: competition and the offer (chapters 7–8). */
@@ -1129,7 +1129,7 @@ EXAMS.F = {title: 'External forces and technology', qs: [
   {t: 'The number of tools in the stack.', why: 'Tool count isn\'t capability.'},
   {t: 'The CTO\'s self-assessment.', why: 'Scores need evidence.'}],
  why: () => 'Ten pillars scored with evidence and weighted by segment; the output that matters is the gap list tied to economics.',
- ladder: [{f: 'n12digwhy', b: 'points', w: 'Ten pillars, one score'}, {f: 'n12digheat', b: 'a leak', w: 'Two sets of model edits'}]},
+ ladder: [{f: 'n12digwhy', b: "points", w: 'Ten pillars, one score'}, {f: 'n12digheat', b: "a leak", w: 'Two sets of model edits'}]},
 
 {id: 'F09', type: 'mc', topic: 'Reliability and price',
  q: () => 'SLA credits are chronic and p95 latency is rising, with no error-budget process. What should happen to the model\'s price-increase assumption?',
@@ -1139,7 +1139,7 @@ EXAMS.F = {title: 'External forces and technology', qs: [
   {t: 'Increase it to fund the fixes.', why: 'That compounds the churn risk.'},
   {t: 'Remove all revenue growth.', why: 'Too blunt; the issue is price power.'}],
  why: () => 'A red flag from the digital review: chronic credits plus rising latency without an error budget → price power to upside only.',
- ladder: [{f: 'n12digred', b: 'one and two', w: 'Watch and flag'}, {f: 'n12digplan', b: 'what pays soon', w: 'Govern with error budgets'}]},
+ ladder: [{f: 'n12digred', b: "one and two", w: 'Watch and flag'}, {f: 'n12digplan', b: "what pays soon", w: 'Govern with error budgets'}]},
 
 {id: 'F10', type: 'mc', topic: 'Against what buyers compare',
  q: () => 'How should a tech stack be benchmarked?',
@@ -1149,7 +1149,7 @@ EXAMS.F = {title: 'External forces and technology', qs: [
   {t: 'Against the CTO\'s ideal architecture.', why: 'Not a market benchmark.'},
   {t: 'By counting lines of code.', why: 'Not a measure of competitiveness.'}],
  why: () => 'Score each plane with proof, weight it, compare it to the rival, and turn scores into dollars.',
- ladder: [{f: 'wm12cmpidx2', b: 'eight each', w: 'Against what buyers compare'}, {f: 'n12cmpusd', b: 'points into dollars', w: 'Turn scores into dollars'}]},
+ ladder: [{f: 'wm12cmpidx2', b: "eight each", w: 'Against what buyers compare'}, {f: 'n12cmpusd', b: "points into dollars", w: 'Turn scores into dollars'}]},
 
 {id: 'F11', type: 'num', unit: '$', topic: 'An incident in dollars',
  gen: () => ({rev: X.rnd(80, 300) * 1000, days: X.rnd(2, 6), lost: X.pick([0.4, 0.5, 0.6]), fix: X.rnd(3, 9) * 100000}),
@@ -1163,7 +1163,7 @@ EXAMS.F = {title: 'External forces and technology', qs: [
   {h: 'Lost for good', say: 'Only part is lost; the rest is delayed.', keys: [String(p.lost), {k: '×', d: hp(l, 0)}], disp: hp(l, 0), show: [`× ${p.lost} = ${$(l)}`]},
   {h: 'Add recovery costs', say: 'Recovery, forensics and notification.', keys: [String(p.fix), {k: '+', d: hp(v, 0)}], disp: hp(v, 0), show: [`+ ${$(p.fix)} = <b>${$(v)}</b>`]}]; },
  steps: p => [{ask: 'Revenue permanently lost', ans: p.rev * p.days * p.lost, unit: '$', tol: 0.001, rung: 0}, {ask: 'Total incident cost', ans: p.rev * p.days * p.lost + p.fix, unit: '$', tol: 0.001, rung: 1}],
- ladder: [{f: 'wm11regrisk', b: 'into dollars', w: 'Revenue at risk per day'}, {f: 'wm12cybcost', b: 'nobody notices', w: 'Add up the incident'}]},
+ ladder: [{f: 'wm11regrisk', b: 'into dollars', w: 'Revenue at risk per day'}, {f: 'wm12cybcost', b: "nobody notices", w: 'Add up the incident'}]},
 
 {id: 'F12', type: 'mc', topic: 'Crown jewels',
  q: () => 'Where does a commercial cyber review start?',
@@ -1173,7 +1173,7 @@ EXAMS.F = {title: 'External forces and technology', qs: [
   {t: 'With the insurance policy.', why: 'Insurance comes after sizing the exposure.'},
   {t: 'With the security budget.', why: 'Spend isn\'t coverage.'}],
  why: () => 'Crown jewels and blast radius, then revenue and margin at risk per day, then the fix that changes the outcome.',
- ladder: [{f: 'n12cybmap', b: 'seven', w: 'Crown jewels and blast radius'}]},
+ ladder: [{f: 'n12cybmap', b: "seven", w: 'Crown jewels and blast radius'}]},
 
 {id: 'F13', type: 'num', unit: '$', topic: 'Risk-adjusted value',
  gen: () => ({v: X.rnd(20, 60), p1: X.pick([0.6, 0.7, 0.8]), p2: X.pick([0.4, 0.5, 0.6])}),
@@ -1186,7 +1186,7 @@ EXAMS.F = {title: 'External forces and technology', qs: [
   {h: 'First gate', say: 'Value times the chance of passing the pilot.', keys: [String(p.v), 'ENTER', String(p.p1), {k: '×', d: hp(a, 2)}], disp: hp(a, 2), show: [`${p.v} × ${p.p1} = ${a.toFixed(2)}`]},
   {h: 'Second gate', say: 'Then the chance of certification: gates multiply.', keys: [String(p.p2), {k: '×', d: hp(b, 2)}], disp: hp(b, 2), show: [`× ${p.p2} = <b>$${b.toFixed(2)}M</b>`]}]; },
  steps: p => [{ask: 'Probability of passing both gates', ans: p.p1 * p.p2, tol: 0.002, rung: 0}, {ask: 'Risk-adjusted value ($M)', ans: p.v * p.p1 * p.p2, tol: 0.002, rung: 1}],
- ladder: [{f: 'wm12innscore', b: 'not equally wide', w: 'Weight by the chance of getting there'}, {f: 'n12innst1', b: 'eighty percent', w: 'Stage gates'}]},
+ ladder: [{f: 'wm12innscore', b: "not equally wide", w: 'Weight by the chance of getting there'}, {f: 'n12innst1', b: "eighty percent", w: 'Stage gates'}]},
 
 {id: 'F14', type: 'mc', topic: 'Kill rules',
  q: () => 'Why does an innovation pipeline need kill rules?',
@@ -1196,7 +1196,7 @@ EXAMS.F = {title: 'External forces and technology', qs: [
   {t: 'Because most innovation fails.', why: 'True, but rules decide which and when.'},
   {t: 'Regulators require them.', why: 'They are governance, not regulation.'}],
  why: () => 'One inventory, evidence gates, kill rules, and two cases; wire it to the other chapters.',
- ladder: [{f: 'n12innport', b: 'when to stop', w: 'Kill rules and the two cases'}]},
+ ladder: [{f: 'n12innport', b: "when to stop", w: 'Kill rules and the two cases'}]},
 
 {id: 'F15', type: 'mc', topic: 'Leading indicators',
  q: () => 'Which is a leading indicator for an industrial demand downturn?',
@@ -1206,7 +1206,7 @@ EXAMS.F = {title: 'External forces and technology', qs: [
   {t: 'The target\'s headcount.', why: 'Lagging and internal.'},
   {t: 'Annual audited margins.', why: 'Lagging.'}],
  why: () => 'Leading indicators tie scenarios to triggers, so management can act before lagging KPIs move.',
- ladder: [{f: 'n11maclead', b: 'mirror and headlights', w: 'Leading indicators'}, {f: 'n14scday', b: 'awake', w: 'Triggers and actions'}]}
+ ladder: [{f: 'n11maclead', b: 'mirror and headlights', w: 'Leading indicators'}, {f: 'n14scday', b: "awake", w: 'Triggers and actions'}]}
 ]};
 })();
 /* Part G exam: financials and the forecast (chapters 13–14). */
@@ -1225,7 +1225,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {h: 'Midpoint volume', say: 'Average the old and new volume so price and volume share the cross term.', keys: [String(p.q0), 'ENTER', String(q1), '+', '2', {k: '÷', d: hp(m, 0)}], disp: hp(m, 0), show: [`(${N(p.q0)} + ${N(q1)}) ÷ 2 = ${N(m)}`]},
   {h: 'Price effect', say: 'Price change times midpoint volume.', keys: [String(p.dp), {k: '×', d: hp(v, 0)}], disp: hp(v, 0), show: [`${$(p.dp)} × ${N(m)} = <b>${$(v)}</b>`]}]; },
  steps: p => [{ask: 'Midpoint volume', ans: (2 * p.q0 + p.dq) / 2, tol: 0.001, rung: 0}, {ask: 'Price effect ($)', ans: p.dp * (2 * p.q0 + p.dq) / 2, unit: '$', tol: 0.001, rung: 1}],
- ladder: [{f: 'wm13rbrect', b: 'two strips', w: 'The mid-point split'}, {f: 'n13rbwhy', b: 'rules first', w: 'The math behind the picture'}]},
+ ladder: [{f: 'wm13rbrect', b: "two strips", w: 'The mid-point split'}, {f: 'n13rbwhy', b: "rules first", w: 'The math behind the picture'}]},
 
 {id: 'G02', type: 'mc', topic: 'Noise first',
  q: () => 'Before building a revenue bridge, what must be stripped out?',
@@ -1235,7 +1235,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Discounts.', why: 'Discounts are part of price.'},
   {t: 'Nothing: the bridge should match reported revenue exactly.', why: 'It reconciles to reported, with noise in its own bars.'}],
  why: () => 'Strip the noise first; mix is attributed visibly, not buried.',
- ladder: [{f: 'n13rbwhy', b: 'rules first', w: 'Strip the noise first'}]},
+ ladder: [{f: 'n13rbwhy', b: "rules first", w: 'Strip the noise first'}]},
 
 {id: 'G03', type: 'mc', topic: 'Margin patterns',
  q: () => 'CM2 is falling while CM1 is flat. What does that usually mean?',
@@ -1245,7 +1245,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Prices are falling.', why: 'That would also hit CM1.'},
   {t: 'Overheads are rising.', why: 'Overheads sit below CM2.'}],
  why: () => 'Read the patterns: CM1 up with flat price is real cost wins; CM2 down with CM1 flat is serving costs.',
- ladder: [{f: 'n13mdread', b: 'brighter above', w: 'What the patterns mean'}, {f: 'wm13mdtree', b: 'on one page', w: 'The margin tree'}]},
+ ladder: [{f: 'n13mdread', b: "brighter above", w: 'What the patterns mean'}, {f: 'wm13mdtree', b: "on one page", w: 'The margin tree'}]},
 
 {id: 'G04', type: 'num', unit: 'days', topic: 'Cash conversion cycle',
  gen: () => ({dso: X.rnd(35, 70), dio: X.rnd(40, 90), dpo: X.rnd(25, 60)}),
@@ -1257,7 +1257,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
  film: p => { const a = p.dso + p.dio, c = a - p.dpo; return [
   {h: 'Cash out', say: 'Days to collect plus days on the shelf.', keys: [String(p.dso), 'ENTER', String(p.dio), {k: '+', d: hp(a, 0)}], disp: hp(a, 0), show: [`${p.dso} + ${p.dio} = ${a}`]},
   {h: 'Less what suppliers fund', say: 'Subtract days payable.', keys: [String(p.dpo), {k: '−', d: hp(c, 0)}], disp: hp(c, 0), show: [`${a} − ${p.dpo} = <b>${c}</b> days`]}]; },
- ladder: [{f: 'wm14drcash', b: 'the tea', w: 'Days, and the cycle'}, {f: 'tryccc', b: 'days into dollars', w: 'Days into dollars'}]},
+ ladder: [{f: 'wm14drcash', b: "the tea", w: 'Days, and the cycle'}, {f: 'tryccc', b: 'days into dollars', w: 'Days into dollars'}]},
 
 {id: 'G05', type: 'num', unit: '$', topic: 'Days into dollars',
  gen: () => ({rev: X.rnd(50, 300), d: X.rnd(3, 12)}),
@@ -1280,7 +1280,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Whether the bank agrees.', why: 'The supplier\'s reaction is the risk.'},
   {t: 'Whether receivables can be stretched too.', why: 'That would hurt customers.'}],
  why: () => 'Payables: discipline, not stretching.',
- ladder: [{f: 'n13wcap', b: 'fifteen days', w: 'Payables: discipline, not stretching'}]},
+ ladder: [{f: 'n13wcap', b: "fifteen days", w: 'Payables: discipline, not stretching'}]},
 
 {id: 'G07', type: 'mc', topic: 'Benchmark ladder',
  q: () => 'What is the default benchmark for each KPI on the dashboard?',
@@ -1290,7 +1290,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Management\'s budget.', why: 'A target, not a benchmark.'},
   {t: 'The best competitor.', why: 'One peer isn\'t a corridor.'}],
  why: () => 'Benchmarks climb a ladder; label which rung each chart uses.',
- ladder: [{f: 'n13kpqa', b: 'then we can start', w: 'A benchmark ladder'}]},
+ ladder: [{f: 'n13kpqa', b: "then we can start", w: 'A benchmark ladder'}]},
 
 {id: 'G08', type: 'num', unit: '%', topic: 'Ratio of sums',
  gen: () => ({r1: X.rnd(20, 60), m1: X.rnd(20, 40) / 100, r2: X.rnd(5, 20), m2: X.rnd(45, 70) / 100}),
@@ -1304,7 +1304,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {h: 'Margin dollars, B', say: 'Same for B, then add.', keys: [String(p.r2), 'ENTER', String(p.m2), '×', {k: '+', d: hp(t, 2)}], disp: hp(t, 2), show: [`+ ${p.r2} × ${p.m2} = ${t.toFixed(2)}`]},
   {h: 'Over total revenue', say: 'Divide by combined revenue.', keys: [String(r), {k: '÷', d: hp(t / r, 4)}], disp: hp(t / r, 4), show: [`${t.toFixed(2)} ÷ ${r} = <b>${P(t / r, 1)}</b>`]}]; },
  steps: p => [{ask: 'Total CM2 dollars ($M)', ans: p.r1 * p.m1 + p.r2 * p.m2, tol: 0.001, rung: 0}, {ask: 'Portfolio CM2 %', ans: (p.r1 * p.m1 + p.r2 * p.m2) / (p.r1 + p.r2), unit: '%', abs: 0.0005, rung: 1}],
- ladder: [{f: 'n13kprules', b: 'whom, and how', w: 'Ratio of sums'}, {f: 'n14mqwhy', b: 'reliable', w: 'Never average ratios'}]},
+ ladder: [{f: 'n13kprules', b: "whom, and how", w: 'Ratio of sums'}, {f: 'n14mqwhy', b: "reliable", w: 'Never average ratios'}]},
 
 {id: 'G09', type: 'mc', topic: 'Driver-based',
  q: () => 'What makes a model "driver-based"?',
@@ -1314,7 +1314,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Every line grows at a fixed rate.', why: 'That is the opposite.'},
   {t: 'It uses monthly periods.', why: 'Helpful, but not the definition.'}],
  why: () => 'One sentence before any formula; revenue from operating drivers; costs from consumption; working capital, debt, tax and FX wired in.',
- ladder: [{f: 'n14drsub', b: 'not earned yet', w: 'Revenue from operating drivers'}, {f: 'n14dropex', b: 'no tenth of a person', w: 'Costs from consumption'}]},
+ ladder: [{f: 'n14drsub', b: "not earned yet", w: 'Revenue from operating drivers'}, {f: 'n14dropex', b: "no tenth of a person", w: 'Costs from consumption'}]},
 
 {id: 'G10', type: 'mc', topic: 'Scenarios',
  q: () => 'Which set of scenarios best follows the playbook?',
@@ -1324,7 +1324,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Ten scenarios covering every possibility.', why: 'Too many with tiny differences.'},
   {t: 'Management case only.', why: 'No downside world to run.'}],
  why: () => 'Choose structurally different cases, not louder versions; never bake the response into the weather.',
- ladder: [{f: 'n14scdiff', b: 'more rain', w: 'Different, not louder'}, {f: 'n14scworld', b: 'a mood', w: 'Worlds you can run'}]},
+ ladder: [{f: 'n14scdiff', b: "more rain", w: 'Different, not louder'}, {f: 'n14scworld', b: "a mood", w: 'Worlds you can run'}]},
 
 {id: 'G11', type: 'mc', topic: 'Weather vs response',
  q: () => 'In a recession scenario, demand falls 12% and the model also shows mix improving. What\'s wrong?',
@@ -1334,7 +1334,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Demand should fall more.', why: 'The issue is the conservation of effects.'},
   {t: 'Mix should be held at base.', why: 'Only the modeled action may change it.'}],
  why: () => 'Orthogonality and conservation checks keep the math honest.',
- ladder: [{f: 'n14scnot', b: 'dearer wine?', w: 'The scenario card'}]},
+ ladder: [{f: 'n14scnot', b: "dearer wine?", w: 'The scenario card'}]},
 
 {id: 'G12', type: 'num', unit: '$ per bp', topic: 'Central difference',
  gen: () => ({base: X.rnd(30, 60) * 1e6, up: X.rnd(4, 9) * 1e5, dn: X.rnd(3, 8) * 1e5}),
@@ -1346,7 +1346,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
  film: p => { const s = p.up + p.dn, v = s / 200; return [
   {h: 'The full swing', say: 'Up move plus down move spans 200 basis points.', keys: [String(p.up), 'ENTER', String(p.dn), {k: '+', d: hp(s, 0)}], disp: hp(s, 0), show: [`${$(p.up)} + ${$(p.dn)} = ${$(s)}`]},
   {h: 'Per basis point', say: 'Divide by the 200 bps between the two points.', keys: ['200', {k: '÷', d: hp(v, 0)}], disp: hp(v, 0), show: [`÷ 200 = <b>${$(v)}</b> per bp`]}]; },
- ladder: [{f: 'wm14snslope', b: 'up, and down', w: 'Standard shocks, central difference'}, {f: 'wm14snslope', b: 'five times', w: 'Curvature flags the cliffs'}]},
+ ladder: [{f: 'wm14snslope', b: "up, and down", w: 'Standard shocks, central difference'}, {f: 'wm14snslope', b: "five times", w: 'Curvature flags the cliffs'}]},
 
 {id: 'G13', type: 'mc', topic: 'Break-evens',
  q: () => 'What does a break-even analysis add to a tornado chart?',
@@ -1356,7 +1356,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'The base case.', why: 'Break-evens are measured from it.'},
   {t: 'A probability for each driver.', why: 'That is a VaR step, not a break-even.'}],
  why: () => 'Break-evens tell you what has to be true; publish them for cash-zero and headroom-zero.',
- ladder: [{f: 'n14snhowl', b: 'turn it round', w: 'Break-evens: what has to be true'}]},
+ ladder: [{f: 'n14snhowl', b: "turn it round", w: 'Break-evens: what has to be true'}]},
 
 {id: 'G14', type: 'mc', topic: 'The smoke test',
  q: () => 'What is the model QA "smoke test"?',
@@ -1366,7 +1366,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Running every scenario overnight.', why: 'That is a stress run.'},
   {t: 'Comparing to last year\'s model.', why: 'Not the test.'}],
  why: () => 'Run the smoke test before any share; watch for decay: slower recalcs, new external links, rising residuals.',
- ladder: [{f: 'n14mqfive', b: 'a smoke test', w: 'Smoke test and signals'}]},
+ ladder: [{f: 'n14mqfive', b: "a smoke test", w: 'Smoke test and signals'}]},
 
 {id: 'G15', type: 'mc', topic: 'Cash closes exactly',
  q: () => 'Operating cash flow in the model doesn\'t tie to EBITDA less working-capital change, cash taxes and non-cash items. A "balancing" line makes it close. What\'s the verdict?',
@@ -1376,7 +1376,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Fine, if labeled.', why: 'Labeling doesn\'t make it right.'},
   {t: 'Delete the line and accept the difference.', why: 'The break remains.'}],
  why: () => 'Arithmetic integrity: the balance sheet balances and the cash bridge closes exactly. No silent plugs.',
- ladder: [{f: 'n14mqleft', b: 'owned, and paid for', w: 'Structure and ties'}]},
+ ladder: [{f: 'n14mqleft', b: "owned, and paid for", w: 'Structure and ties'}]},
 
 {id: 'G16', type: 'mc', topic: 'One switch, every page',
  q: () => 'Why should a scenario be a single switch that updates every page?',
@@ -1386,7 +1386,7 @@ EXAMS.G = {title: 'Financials and the forecast', qs: [
   {t: 'Because the IC prefers fewer switches.', why: 'The point is integrity.'},
   {t: 'So scenarios can\'t be changed.', why: 'They can; they just change everywhere at once.'}],
  why: () => 'A model that refuses to lie: one switch, every page, a driver register.',
- ladder: [{f: 'n14drscen', b: 'three, and one more', w: 'One switch, every page'}, {f: 'n14drqa', b: 'the scales', w: 'A model that refuses to lie'}]}
+ ladder: [{f: 'n14drscen', b: "three, and one more", w: 'One switch, every page'}, {f: 'n14drqa', b: "the scales", w: 'A model that refuses to lie'}]}
 ]};
 })();
 /* Part H exam: value and risk (chapters 15–16). */
