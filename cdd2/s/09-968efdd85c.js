@@ -1589,7 +1589,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'Delete it.', why: 'It may still have option value.'},
   {t: 'Into the base case with a footnote.', why: 'Unproven dollars don\'t belong in base.'}],
  why: () => 'Tiers decide the deck: big provable levers lead; exciting but unproven ideas sit in upside.',
- ladder: [{f: 'n17esseven', b: 'the door, the sign, the stranger', w: 'An exciting but unproven idea'}, {f: 'n17ipshelf', b: "three shelves in the", w: 'Tiers decide the deck'}]},
+ ladder: [{f: 'n17esseven', b: "he had seen it", w: 'An exciting but unproven idea'}, {f: 'n17ipshelf', b: "three shelves in the", w: 'Tiers decide the deck'}]},
 
 {id: 'I03', type: 'mc', topic: 'Answer first',
  q: () => 'Which slide title follows the Pyramid Principle?',
