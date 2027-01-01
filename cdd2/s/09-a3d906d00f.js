@@ -1615,7 +1615,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'Did the partner approve it?', why: 'Approval isn\'t the test.'},
   {t: 'Are all charts in brand colors?', why: 'Cosmetic.'}],
  why: () => 'Test it, then freeze it: each term-sheet ask maps to a residual risk.',
- ladder: [{f: 'n17esdays', b: 'three days', w: 'Test it, then freeze it'}, {f: 'n17pysheet', b: 'the last day, and the morning', w: 'Red-team questions'}]},
+ ladder: [{f: 'n17esdays', b: 'three days', w: 'Test it, then freeze it'}, {f: 'n17pysheet', b: "just decoration sams already", w: 'Red-team questions'}]},
 
 {id: 'I06', type: 'mc', topic: 'Triangulate value',
  q: () => 'Which three lenses triangulate valuation in recommendation validation?',
