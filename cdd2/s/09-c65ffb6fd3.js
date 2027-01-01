@@ -1876,7 +1876,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Fill it with placeholder text.', why: 'Placeholders look like content.'},
   {t: 'Leave it blank.', why: 'Blank is ambiguous.'}],
  why: () => 'Customize without breaking the spine: change everywhere and restamp; never hard-type model numbers; N/A with rationale.',
- ladder: [{f: 'n20bcut', b: 'three rules for cutting', w: 'Customize without breaking'}]},
+ ladder: [{f: 'n20bcut', b: "the tail gets a", w: 'Customize without breaking'}]},
 
 {id: 'J16', type: 'mc', topic: 'Research ethics',
  q: () => 'Which is required before recording an expert interview?',
