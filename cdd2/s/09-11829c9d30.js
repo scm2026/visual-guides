@@ -1736,7 +1736,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Yes, for the top 10 accounts only.', why: 'Any coordination is gun-jumping risk.'},
   {t: 'Yes, if it is documented.', why: 'Documentation doesn\'t cure it.'}],
  why: () => 'Antitrust guardrails: competitively sensitive data only to the clean team; counsel clears sensitive agendas.',
- ladder: [{f: 'n19pstwo', b: 'two rivals until summer', w: 'No gun-jumping'}, {f: 'n19pswhisb', b: 'six whistles', w: 'Stop triggers'}]},
+ ladder: [{f: 'n19pstwo', b: "a new shirt already", w: 'No gun-jumping'}, {f: 'n19pswhisb', b: 'six whistles', w: 'Stop triggers'}]},
 
 {id: 'J02', type: 'mc', topic: 'MNPI',
  q: () => 'You\'re unsure whether a piece of information is material non-public information. What do you do?',
@@ -1746,7 +1746,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Ask the source whether it is public.', why: 'The rule is to escalate, not self-certify.'},
   {t: 'Delete it and move on silently.', why: 'Escalate so restricted lists stay accurate.'}],
  why: () => '"If in doubt, treat as MNPI and escalate"; restricted lists and essential-staff access.',
- ladder: [{f: 'n19pstwo', b: 'two rivals until summer', w: 'MNPI rules'}]},
+ ladder: [{f: 'n19pstwo', b: "a new shirt already", w: 'MNPI rules'}]},
 
 {id: 'J03', type: 'mc', topic: 'AI tools',
  q: () => 'Can client data be pasted into a public AI chatbot to speed up analysis?',
