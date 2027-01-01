@@ -1460,13 +1460,13 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'Lower the gate to 98.5%.', why: 'Loosening the gate defeats it.'},
   {t: 'Cut over and fix errors with customers afterwards.', why: 'Protect customers first.'}],
  why: () => 'Go/no-go gates written as tests; a failed gate pauses work and reroutes the synergy to upside.',
- ladder: [{f: 'n15ifnight', b: "three kinds of switching", w: 'Gates before cutover'}, {f: 'n15vchands', b: 'three teams with faces', w: 'Waves with gates'}]},
+ ladder: [{f: 'n15ifnight', b: "three kinds of switching", w: 'Gates before cutover'}, {f: 'n15vchands', b: "three toms on brunos", w: 'Waves with gates'}]},
 
 {id: 'H07', type: 'order', topic: 'Value capture waves',
  q: () => 'Put the value capture waves in order.',
  items: () => ['Wave 0: Day-1 readiness', 'Wave 1: quick wins', 'Wave 2: structural moves', 'Wave 3: platform'],
  why: () => 'Each wave enters and exits on tests, staffed by squads with capped work in progress.',
- ladder: [{f: 'n15vchands', b: 'three teams with faces', w: 'Waves with gates'}]},
+ ladder: [{f: 'n15vchands', b: "three toms on brunos", w: 'Waves with gates'}]},
 
 {id: 'H08', type: 'mc', topic: 'No metrics, no money',
  q: () => 'A savings initiative has launched but there is no GL tag or baseline to measure it. Can its savings be claimed?',
@@ -1476,7 +1476,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'Yes, at half value.', why: 'An arbitrary haircut is not measurement.'},
   {t: 'Only if the CFO agrees.', why: 'Agreement isn\'t evidence.'}],
  why: () => 'Benefits are proven with counterfactuals or holdouts and tracked in a ledger with GL codes.',
- ladder: [{f: 'n15vchail', b: 'not measured, still borrowed', w: 'Flip rules and guardrails'}, {f: 'n15vchands', b: 'the strings between the works', w: 'Attribution and the ledger'}]},
+ ladder: [{f: 'n15vchail', b: 'not measured, still borrowed', w: 'Flip rules and guardrails'}, {f: 'n15vchands', b: "cut the ghost at", w: 'Attribution and the ledger'}]},
 
 {id: 'H09', type: 'num', unit: '$', topic: 'Expected loss',
  gen: () => ({prob: X.pick([0.1, 0.15, 0.2, 0.25, 0.3]), sev: X.rnd(10, 60) * 100000}),
