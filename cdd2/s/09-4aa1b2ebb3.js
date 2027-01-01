@@ -1417,7 +1417,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'Nothing in Year 1.', why: 'Some fast plays can land early; the point is a realistic curve.'},
   {t: 'Double the run-rate in Year 3 to catch up.', why: 'No basis for catch-up.'}],
  why: () => 'Synergies take time, revenue is not profit, and lost revenue (dis-synergies) is subtracted.',
- ladder: [{f: 'wm15csramp', b: 'add up the months', w: 'It takes time'}, {f: 'wm15rsbread', b: "thirty people without a", w: 'Subtract what is lost'}]},
+ ladder: [{f: 'wm15csramp', b: "a full month at", w: 'It takes time'}, {f: 'wm15rsbread', b: "thirty people without a", w: 'Subtract what is lost'}]},
 
 {id: 'H03', type: 'num', unit: '$', topic: 'Net cost synergies',
  gen: () => ({gross: X.rnd(30, 80) * 100000, real: X.pick([0.6, 0.7, 0.8]), dis: X.rnd(3, 10) * 100000}),
@@ -1430,7 +1430,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {h: 'Year-1 realization', say: 'Gross savings times the share realized in Year 1.', keys: [String(p.gross), 'ENTER', String(p.real), {k: '×', d: hp(r, 0)}], disp: hp(r, 0), show: [`${$(p.gross)} × ${p.real} = ${$(r)}`]},
   {h: 'Net of dis-synergies', say: 'Subtract what harmonizing costs.', keys: [String(p.dis), {k: '−', d: hp(v, 0)}], disp: hp(v, 0), show: [`− ${$(p.dis)} = <b>${$(v)}</b>`]}]; },
  steps: p => [{ask: 'Realized gross savings', ans: p.gross * p.real, unit: '$', tol: 0.001, rung: 0}, {ask: 'Net Year-1 savings', ans: p.gross * p.real - p.dis, unit: '$', tol: 0.001, rung: 1}],
- ladder: [{f: 'wm15csramp', b: 'each thing has its own gate', w: 'Realization curves, with gates'}, {f: 'wm15csafter', b: 'the five troubles of living together', w: 'Dis-synergies, first class'}]},
+ ladder: [{f: 'wm15csramp', b: "a gate in front", w: 'Realization curves, with gates'}, {f: 'wm15csafter', b: "five things nobody ordered", w: 'Dis-synergies, first class'}]},
 
 {id: 'H04', type: 'mc', topic: 'Equations, not percentages',
  q: () => 'Which is a defensible cost-synergy statement?',
