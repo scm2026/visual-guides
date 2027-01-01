@@ -1856,7 +1856,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'When it flatters the target.', why: 'That is cherry-picking.'},
   {t: 'Always: benchmarks are facts.', why: 'Benchmarks are guardrails, not answers.'}],
  why: () => 'If you can\'t do all three, strip it or move it to a labeled appendix.',
- ladder: [{f: 'n20duse', b: 'three pegs', w: 'Three anchors for a benchmark'}]},
+ ladder: [{f: 'n20duse', b: "three pegs with three", w: 'Three anchors for a benchmark'}]},
 
 {id: 'J14', type: 'mc', topic: 'Glossary: Cash-VaR',
  q: () => 'What does "p10 Cash-VaR" mean?',
