@@ -1460,7 +1460,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'Lower the gate to 98.5%.', why: 'Loosening the gate defeats it.'},
   {t: 'Cut over and fix errors with customers afterwards.', why: 'Protect customers first.'}],
  why: () => 'Go/no-go gates written as tests; a failed gate pauses work and reroutes the synergy to upside.',
- ladder: [{f: 'n15ifnight', b: 'three ways, three things', w: 'Gates before cutover'}, {f: 'n15vchands', b: 'three teams with faces', w: 'Waves with gates'}]},
+ ladder: [{f: 'n15ifnight', b: "three kinds of switching", w: 'Gates before cutover'}, {f: 'n15vchands', b: 'three teams with faces', w: 'Waves with gates'}]},
 
 {id: 'H07', type: 'order', topic: 'Value capture waves',
  q: () => 'Put the value capture waves in order.',
