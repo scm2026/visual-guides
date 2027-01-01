@@ -1450,7 +1450,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'Federate: shared standards with local systems.', why: 'Not enough when the synergy needs one flow.'},
   {t: 'No integration needed.', why: 'The synergy requires it.'}],
  why: () => 'Choose a posture per domain, anchored on the value drivers you underwrote.',
- ladder: [{f: 'n15ifweld', b: 'three ways', w: 'Fuse, federate, interface'}]},
+ ladder: [{f: 'n15ifweld', b: "the smallest thing that", w: 'Fuse, federate, interface'}]},
 
 {id: 'H06', type: 'mc', topic: 'Gates before cutover',
  q: () => 'The billing dry run shows 98.7% accuracy against a 99.5% gate. What happens to the synergy that depends on it?',
