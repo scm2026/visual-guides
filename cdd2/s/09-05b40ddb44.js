@@ -1549,7 +1549,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'None: reserves are inefficient.', why: 'Fast risks can breach headroom first.'},
   {t: 'All of them.', why: 'Over-reserving ties up cash.'}],
  why: () => 'Reserves for fast risks; headroom and VaR; a residual-risk card with governance.',
- ladder: [{f: 'wm16rrbuck', b: 'the bad month, times its weeks', w: 'Reserves for fast risks'}]},
+ ladder: [{f: 'wm16rrbuck', b: "enough for the worst", w: 'Reserves for fast risks'}]},
 
 {id: 'H16', type: 'mc', topic: 'Pre-positioned playbooks',
  q: () => 'Why are mitigation playbooks drilled before a trigger fires?',
