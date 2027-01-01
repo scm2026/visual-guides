@@ -1599,7 +1599,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: '"We looked at pricing across segments"', why: 'Describes activity, not the conclusion.'},
   {t: '"Pricing: key considerations"', why: 'Lead-up, not answer-first.'}],
  why: () => 'Answer-first means cash-first: titles with a number and a verb, tied to dollars.',
- ladder: [{f: 'n17pythread', b: "forty pieces on the", w: 'Answer first, cash first'}, {f: 'n17pymece', b: 'places are not reasons', w: 'Numbers first, adjectives last'}]},
+ ladder: [{f: 'n17pythread', b: "forty pieces on the", w: 'Answer first, cash first'}, {f: 'n17pymece', b: "the corkscrew its a", w: 'Numbers first, adjectives last'}]},
 
 {id: 'I04', type: 'order', topic: 'SCQA',
  q: () => 'Put SCQA in order.',
