@@ -1677,7 +1677,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'Red: prohibited before close.', why: 'Red is named customer pricing alongside competitive strategy, or privacy breaches.'},
   {t: 'No class needed.', why: 'Every file has a class.'}],
  why: () => 'Green: aggregated or anonymized; Amber: clean team only; Red: prohibited pre-close.',
- ladder: [{f: 'n18drshelf', b: 'green, amber, red', w: 'Green, amber, red'}]},
+ ladder: [{f: 'n18drshelf', b: "green amber red before", w: 'Green, amber, red'}]},
 
 {id: 'I12', type: 'mc', topic: 'Live model navigation',
  q: () => 'A committee member asks you to change the growth rate to 15% live in the model. What\'s the right response?',
