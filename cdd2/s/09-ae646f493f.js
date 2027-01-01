@@ -1476,7 +1476,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'Yes, at half value.', why: 'An arbitrary haircut is not measurement.'},
   {t: 'Only if the CFO agrees.', why: 'Agreement isn\'t evidence.'}],
  why: () => 'Benefits are proven with counterfactuals or holdouts and tracked in a ledger with GL codes.',
- ladder: [{f: 'n15vchail', b: 'not measured, still borrowed', w: 'Flip rules and guardrails'}, {f: 'n15vchands', b: "cut the ghost at", w: 'Attribution and the ledger'}]},
+ ladder: [{f: 'n15vchail', b: "first take the money", w: 'Flip rules and guardrails'}, {f: 'n15vchands', b: "cut the ghost at", w: 'Attribution and the ledger'}]},
 
 {id: 'H09', type: 'num', unit: '$', topic: 'Expected loss',
  gen: () => ({prob: X.pick([0.1, 0.15, 0.2, 0.25, 0.3]), sev: X.rnd(10, 60) * 100000}),
