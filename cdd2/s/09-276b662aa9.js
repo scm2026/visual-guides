@@ -1539,7 +1539,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {h: 'Preventive controls', say: 'Start from gross Cash-VaR and take off what prevention removes.', keys: [String(p.gross), 'ENTER', String(p.prev), {k: '−', d: hp(a, 0)}], disp: hp(a, 0), show: [`${$(p.gross)} − ${$(p.prev)} = ${$(a)}`]},
   {h: 'Transfer', say: 'Insurance transfers part of what is left.', keys: [String(p.tr), {k: '−', d: hp(b, 0)}], disp: hp(b, 0), show: [`− ${$(p.tr)} = ${$(b)}`]},
   {h: 'Mitigation is not free', say: 'Add back its cost and lag.', keys: [String(p.add), {k: '+', d: hp(c, 0)}], disp: hp(c, 0), show: [`+ ${$(p.add)} = <b>${$(c)}</b> residual`]}]; },
- ladder: [{f: 'n16rrwet', b: "everybody claps in finns", w: 'What is still underwritten'}, {f: 'wm16rrform', b: 'paper against diesel, and the real price of help', w: 'Insurance, honestly'}]},
+ ladder: [{f: 'n16rrwet', b: "everybody claps in finns", w: 'What is still underwritten'}, {f: 'wm16rrform', b: "how much paper and", w: 'Insurance, honestly'}]},
 
 {id: 'H15', type: 'mc', topic: 'Reserves for fast risks',
  q: () => 'Which residual risks need a cash reserve rather than a covenant or a price adjustment?',
