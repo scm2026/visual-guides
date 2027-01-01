@@ -1687,7 +1687,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'Refuse.', why: 'Engage, but through governed toggles.'},
   {t: 'Promise to update the base case.', why: 'Not without evidence.'}],
  why: () => 'Control without rigidity: read-only model, toggles for named drivers, objection scripts.',
- ladder: [{f: 'n18rdhard', b: 'too rosy, too thin', w: 'Control without rigidity'}]},
+ ladder: [{f: 'n18rdhard', b: "the first hard ball", w: 'Control without rigidity'}]},
 
 {id: 'I13', type: 'mc', topic: 'Pre-wiring',
  q: () => 'Why pre-wire deciders the day before a read-out?',
@@ -1697,7 +1697,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'To shorten the meeting.', why: 'A side effect.'},
   {t: 'It isn\'t needed.', why: 'The day before matters more than the day itself.'}],
  why: () => 'Map deciders, recommenders, influencers and spoilers; pre-wire; freeze versions an hour before.',
- ladder: [{f: 'n18rdhalls', b: 'two lists on the mirror', w: 'The day before, the hour before'}]},
+ ladder: [{f: 'n18rdhalls', b: "the day before the", w: 'The day before, the hour before'}]},
 
 {id: 'I14', type: 'num', unit: '%', topic: 'Forecast error (WAPE)',
  gen: () => ({a1: X.rnd(10, 30), f1: X.rnd(10, 30), a2: X.rnd(10, 30), f2: X.rnd(10, 30)}),
