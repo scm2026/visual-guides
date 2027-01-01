@@ -1796,7 +1796,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'S3.', why: 'Too low.'},
   {t: 'Not an incident if the data is returned.', why: 'Still S1.'}],
  why: () => 'Incidents are graded; the most severe triggers containment and notification.',
- ladder: [{f: 'n19isbell', b: 'the first hour', w: 'Vendors, research, AI, incidents'}]},
+ ladder: [{f: 'n19isbell', b: "four check marks and", w: 'Vendors, research, AI, incidents'}]},
 
 {id: 'J08', type: 'mc', topic: 'Bribery red flags',
  q: () => 'A local agent asks for an unusually high success fee paid to a third-country account. What happens?',
@@ -1886,7 +1886,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Only the expert network\'s permission.', why: 'The interviewee must consent.'},
   {t: 'Paying a higher honorarium.', why: 'Payment doesn\'t replace consent.'}],
  why: () => 'Disclose who you are and why, get consent, pay reasonable pre-set honoraria.',
- ladder: [{f: 'n19isbell', b: 'the first hour', w: 'Bribery, data, research'}, {f: 'intguide', b: 'survey skeleton', w: 'The consent script'}]}
+ ladder: [{f: 'n19isbell', b: "four check marks and", w: 'Bribery, data, research'}, {f: 'intguide', b: 'survey skeleton', w: 'The consent script'}]}
 ]};
 })();
 /* Section 1.1 definitions exam: Key definitions: what commercial due diligence is. Written by tools/examkit.py (update 61); edit the Python source, not this file. */
