@@ -1720,7 +1720,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'A score for the team.', why: 'Scores without action don\'t improve the next deal.'},
   {t: 'A recommendation to redo the deal.', why: 'It doesn\'t relitigate the decision.'}],
  why: () => 'Run it like a safety investigation: blameless, factual, tied to drivers, with countermeasures.',
- ladder: [{f: 'n18pmrules', b: "the quiet boathouse nils", w: 'Blameless, fact-rich'}, {f: 'n18pmwhy', b: 'down the rope', w: 'Timeline, findings, updates'}]}
+ ladder: [{f: 'n18pmrules', b: "the quiet boathouse nils", w: 'Blameless, fact-rich'}, {f: 'n18pmwhy', b: "feel sorry or ask", w: 'Timeline, findings, updates'}]}
 ]};
 })();
 /* Part J exam: standards and toolkit (chapters 19–20). */
