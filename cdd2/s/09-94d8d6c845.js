@@ -1766,7 +1766,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Medium: disclosure is enough.', why: 'Disclosure alone isn\'t enough at high proximity.'},
   {t: 'Not a conflict.', why: 'Advising both sides on the same asset is the classic conflict.'}],
  why: () => 'Rate proximity: same decision high, same company medium, adjacent market low; use the smallest control that works.',
- ladder: [{f: 'wm19coscale', b: "five dials with your", w: 'Rate it, then the smallest control'}, {f: 'n19codoor', b: 'three doors', w: 'Accept, mitigate, decline'}]},
+ ladder: [{f: 'wm19coscale', b: "five dials with your", w: 'Rate it, then the smallest control'}, {f: 'n19codoor', b: "three doors with every", w: 'Accept, mitigate, decline'}]},
 
 {id: 'J05', type: 'mc', topic: 'Fees',
  q: () => 'Which fee structure raises a conflict concern?',
