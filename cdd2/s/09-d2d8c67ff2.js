@@ -1625,7 +1625,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'Management\'s, the banker\'s and the sponsor\'s numbers.', why: 'Opinions, not lenses.'},
   {t: 'Revenue, EBITDA and cash multiples.', why: 'One lens (multiples), three ways.'}],
  why: () => 'Trace thesis → drivers → dollars, then triangulate value three ways.',
- ladder: [{f: 'wm17rvthree', b: 'glasses one: what it brings home', w: 'Trace and triangulate'}]},
+ ladder: [{f: 'wm17rvthree', b: "what the car will", w: 'Trace and triangulate'}]},
 
 {id: 'I07', type: 'num', unit: '%', topic: 'Headroom cushion',
  gen: () => ({cov: X.pick([4.5, 5, 5.5]), fc: X.pick([3.6, 3.8, 4, 4.2])}),
