@@ -1786,7 +1786,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'It is reviewed at the weekly check.', why: 'Weekly review is a backstop; revocation is immediate.'},
   {t: 'It\'s reduced to read-only.', why: 'Clean vs non-clean is deny by default.'}],
  why: () => 'Least privilege, reviewed weekly, revoked immediately on role change; SSO + MFA everywhere.',
- ladder: [{f: 'n19isdoors', b: 'keys that open one door', w: 'Least privilege'}]},
+ ladder: [{f: 'n19isdoors', b: "no more than you", w: 'Least privilege'}]},
 
 {id: 'J07', type: 'mc', topic: 'Incident severity',
  q: () => 'A confirmed leak of restricted, clean-team data occurs. Which severity is it?',
