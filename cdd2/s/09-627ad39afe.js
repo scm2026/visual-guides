@@ -1440,7 +1440,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: '"Peers saved 8% after similar deals."', why: 'Useful as a sanity check only.'},
   {t: '"Overlaps exist in back office."', why: 'A topic, not a priced lever.'}],
  why: () => 'Specific, repeatable, priced: equations from one spend truth, by lever family.',
- ladder: [{f: 'wm15csrate', b: 'each from its own price', w: 'Equations, not percentages'}, {f: 'n15csbills', b: "every bill of a", w: 'One spend truth'}]},
+ ladder: [{f: 'wm15csrate', b: "two different steps twelve", w: 'Equations, not percentages'}, {f: 'n15csbills', b: "every bill of a", w: 'One spend truth'}]},
 
 {id: 'H05', type: 'mc', topic: 'Fuse, federate, interface',
  q: () => 'The cross-sell synergy depends on one quote-and-bill flow for both product lines. Which integration posture fits that domain?',
