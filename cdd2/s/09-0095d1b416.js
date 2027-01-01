@@ -1846,7 +1846,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
  why: p => `Growth % + margin % = ${p.g} + ${p.m} = ${p.g + p.m}. At or above 40 is a common quality corridor, read by segment, not as an absolute.`,
  film: p => [
   {h: 'Growth plus margin', say: 'Add the growth rate and the margin, in points.', keys: [String(p.g), 'ENTER', String(p.m), {k: '+', d: hp(p.g + p.m, 0)}], disp: hp(p.g + p.m, 0), show: [`${p.g} + ${p.m} = <b>${p.g + p.m}</b>`]}],
- ladder: [{f: 'n20dforty', b: 'the forty', w: 'The rule of 40'}, {f: 'n20dmouse', b: 'two hearts', w: 'Guardrails, not answers'}]},
+ ladder: [{f: 'n20dforty', b: 'the forty', w: 'The rule of 40'}, {f: 'n20dmouse', b: "five hundred beats a", w: 'Guardrails, not answers'}]},
 
 {id: 'J13', type: 'mc', topic: 'Using a benchmark',
  q: () => 'When may a benchmark appear in the deck\'s spine?',
