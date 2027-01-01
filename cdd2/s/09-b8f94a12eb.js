@@ -1776,7 +1776,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Time and materials.', why: 'Independent of the outcome.'},
   {t: 'A capped, disclosed milestone element.', why: 'Allowed when disclosed and capped.'}],
  why: () => 'Default to fixed or time-and-materials; prohibit fees contingent solely on close.',
- ladder: [{f: 'n19copay', b: 'the helpers and the wages', w: 'Plumbing, fees, disclosure'}]},
+ ladder: [{f: 'n19copay', b: "whose plates are these", w: 'Plumbing, fees, disclosure'}]},
 
 {id: 'J06', type: 'mc', topic: 'Least privilege',
  q: () => 'An analyst moves from the clean team to the general team. What happens to their access?',
