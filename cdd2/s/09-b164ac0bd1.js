@@ -1836,7 +1836,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'A partner\'s signature.', why: 'Sign-off follows from tests.'},
   {t: 'A customer survey.', why: 'Not what the term means here.'}],
  why: () => 'Treat each acceptance test literally; when time is short, use the fast-start subset.',
- ladder: [{f: 'n20aline', b: 'one list', w: 'One list, and a No keeps it down'}, {f: 'n20aquick', b: 'the short list', w: 'The short list for a hurry'}]},
+ ladder: [{f: 'n20aline', b: "the list before the", w: 'One list, and a No keeps it down'}, {f: 'n20aquick', b: 'the short list', w: 'The short list for a hurry'}]},
 
 {id: 'J12', type: 'num', unit: 'points', topic: 'Rule of 40',
  gen: () => ({g: X.rnd(10, 45), m: X.rnd(5, 35)}),
