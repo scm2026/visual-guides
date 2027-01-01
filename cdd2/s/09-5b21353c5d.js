@@ -1710,7 +1710,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {h: 'Absolute errors', say: 'Take each miss without its sign, so overs and unders can\'t cancel.', keys: [String(e1), 'ENTER', String(e2), {k: '+', d: hp(e, 0)}], disp: hp(e, 0), show: [`|${p.f1} − ${p.a1}| + |${p.f2} − ${p.a2}| = ${e}`]},
   {h: 'Over total actuals', say: 'Weight by actual dollars.', keys: [String(a), {k: '÷', d: hp(e / a, 4)}], disp: hp(e / a, 4), show: [`${e} ÷ ${a} = <b>${P(e / a, 1)}</b> WAPE`]}]; },
  steps: p => [{ask: 'Sum of absolute errors ($M)', ans: Math.abs(p.f1 - p.a1) + Math.abs(p.f2 - p.a2), abs: 0.01, rung: 0}, {ask: 'WAPE', ans: (Math.abs(p.f1 - p.a1) + Math.abs(p.f2 - p.a2)) / (p.a1 + p.a2), unit: '%', abs: 0.0005, rung: 1}],
- ladder: [{f: 'wm18pmwrong', b: 'five legs', w: 'Metrics that travel'}, {f: 'n18pmrules', b: 'the film in the boathouse', w: 'Blameless, fact-rich'}]},
+ ladder: [{f: 'wm18pmwrong', b: "five legs kaja measures", w: 'Metrics that travel'}, {f: 'n18pmrules', b: "the quiet boathouse nils", w: 'Blameless, fact-rich'}]},
 
 {id: 'I15', type: 'mc', topic: 'Blameless post-mortem',
  q: () => 'What does every post-mortem finding end with?',
@@ -1720,7 +1720,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'A score for the team.', why: 'Scores without action don\'t improve the next deal.'},
   {t: 'A recommendation to redo the deal.', why: 'It doesn\'t relitigate the decision.'}],
  why: () => 'Run it like a safety investigation: blameless, factual, tied to drivers, with countermeasures.',
- ladder: [{f: 'n18pmrules', b: 'the film in the boathouse', w: 'Blameless, fact-rich'}, {f: 'n18pmwhy', b: 'down the rope', w: 'Timeline, findings, updates'}]}
+ ladder: [{f: 'n18pmrules', b: "the quiet boathouse nils", w: 'Blameless, fact-rich'}, {f: 'n18pmwhy', b: 'down the rope', w: 'Timeline, findings, updates'}]}
 ]};
 })();
 /* Part J exam: standards and toolkit (chapters 19–20). */
