@@ -1016,13 +1016,14 @@ function leave(){B.classList.remove('vgclean');D.documentElement.style.backgroun
  if(kept){var s=$('.cwstage',kept);if(s){s.style.removeProperty('background');s.style.removeProperty('--vgup')}}kept=null;tint='';fig=null}
 function busy(){return B.classList.contains('cwrail')||[].some.call(D.querySelectorAll('.cwpcsbox,.cwpcspan,.crsbas,.crsside,.slv'),function(x){return x.offsetWidth>0&&getComputedStyle(x).visibility!=='hidden'})}
 /* 1 Jan 2027 (Sid: "in full screen and otherwise, when I press contents, the moment it opens ... now playing is in the middle") */
-var seen=null;function here(){if(staged())return cur();var P=[].filter.call(D.querySelectorAll('.cwatch.playing'),function(x){return !x.closest('.crsside')&&x._playing&&x._playing()})[0];if(P)seen=P;
+var seen=null;function plays(){if(seen&&seen.isConnected&&seen._playing&&seen._playing())return seen;var L=films();for(var i=0;i<L.length;i++){var x=L[i].box;if(x._playing&&x._playing())return x}return null}
+function here(){if(staged())return cur();var P=plays();if(P)seen=P;
  if(seen&&seen.isConnected&&(P||window.VGNEAR&&VGNEAR(seen)))return seen;var L=films(),h=innerHeight/2;for(var i=0;i<L.length;i++){if(window.VGNEAR&&!VGNEAR(L[i].box))continue;var r=L[i].box.getBoundingClientRect();if(r.height&&r.top<h+200&&r.bottom>h-200)return L[i].box}return seen&&seen.isConnected?seen:null}
 var held=0;if(side)['touchstart','wheel','pointerdown'].forEach(function(n){side.addEventListener(n,function(){held=performance.now()},{passive:true})});
 function toNow(){var b=here(),u=b&&uidOf(b);if(!u)return;var t0=performance.now();[0,40,120,260,420,700,1100].forEach(function(t){setTimeout(function(){if(held>t0||here()!==b)return;fill(u,b,true)},t)})}
 D.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#navtog,#cwrailbtn'))setTimeout(function(){if(staged()?B.classList.contains('cwrail'):!B.classList.contains('navc'))toNow()},0)},true);
 addEventListener('keydown',function(e){if(/^c$/i.test(e.key)&&staged())setTimeout(function(){if(B.classList.contains('cwrail'))toNow()},30)});
-var pnow=null;function pageTick(){if(!side)return;var b=here();if(b&&b!==pnow&&b._playing&&b._playing()){pnow=b;var u=uidOf(b);if(u&&performance.now()-held>6000)toNow();else if(u)fill(u,b,false)}}
+var pnow=null;function pageTick(){if(!side||D.hidden)return;var b=plays();if(b)seen=b;if(b&&b!==pnow){pnow=b;var u=uidOf(b);if(u&&performance.now()-held>6000)toNow();else if(u)fill(u,b,false)}}
 function tick(){var s=staged();if(!s){if(fig||kept)leave();sideSeen();pageTick();return}var b=cur();if(!b)return;
  var pl=b._playing&&b._playing();B.classList.toggle('vgclean',!!pl&&performance.now()-last>2600&&!busy());
  if(b!==fig){fig=b;last=performance.now();var u=uidOf(b);if(u)fill(u,b,B.classList.contains('cwrail'))}edge(b)}
