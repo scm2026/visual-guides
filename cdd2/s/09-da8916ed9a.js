@@ -1599,13 +1599,13 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: '"We looked at pricing across segments"', why: 'Describes activity, not the conclusion.'},
   {t: '"Pricing: key considerations"', why: 'Lead-up, not answer-first.'}],
  why: () => 'Answer-first means cash-first: titles with a number and a verb, tied to dollars.',
- ladder: [{f: 'n17pythread', b: 'forty on the floor, one on a thread', w: 'Answer first, cash first'}, {f: 'n17pymece', b: 'places are not reasons', w: 'Numbers first, adjectives last'}]},
+ ladder: [{f: 'n17pythread', b: "forty pieces on the", w: 'Answer first, cash first'}, {f: 'n17pymece', b: 'places are not reasons', w: 'Numbers first, adjectives last'}]},
 
 {id: 'I04', type: 'order', topic: 'SCQA',
  q: () => 'Put SCQA in order.',
  items: () => ['Situation', 'Complication', 'Question', 'Answer'],
  why: () => 'Situation frames the market; Complication says why the deal is non-obvious; Question is what the IC must decide; Answer is the call, compressed to one sentence.',
- ladder: [{f: 'n17pyscqa', b: 'four steps in the stairwell', w: 'SCQA to the governing thought'}]},
+ ladder: [{f: 'n17pyscqa', b: "four steps four questions", w: 'SCQA to the governing thought'}]},
 
 {id: 'I05', type: 'mc', topic: 'Red-team test',
  q: () => 'What is the red-team test for the executive summary?',
