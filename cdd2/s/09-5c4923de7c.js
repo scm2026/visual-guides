@@ -1657,7 +1657,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'The author\'s name.', why: 'Not the traceability requirement.'},
   {t: 'Nothing; footers are clutter.', why: 'Furniture makes the deck auditable.'}],
  why: () => 'Headers with project, confidentiality and audience; footers with version, extract date and sources.',
- ladder: [{f: 'n18dsrim', b: 'what stands on the rim', w: 'Furniture on every page'}]},
+ ladder: [{f: 'n18dsrim', b: "always in the same", w: 'Furniture on every page'}]},
 
 {id: 'I10', type: 'mc', topic: 'Three clicks',
  q: () => 'What standard should a data room meet?',
