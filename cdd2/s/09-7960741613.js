@@ -1579,7 +1579,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {h: 'Operability at 15%', say: 'Can the owner act on it?', keys: [String(p.o), 'ENTER', '0.15', '×', {k: '+', d: hp(b, 2)}], disp: hp(b, 2), show: [`+ 0.15 × ${p.o} = ${b.toFixed(2)}`]},
   {h: 'Velocity at 20%', say: 'How fast it pays.', keys: [String(p.v), 'ENTER', '0.2', '×', {k: '+', d: hp(c, 2)}], disp: hp(c, 2), show: [`+ 0.2 × ${p.v} = ${c.toFixed(2)}`]},
   {h: 'Evidence at 25%', say: 'How well it is proven.', keys: [String(p.e), 'ENTER', '0.25', '×', {k: '+', d: hp(t, 2)}], disp: hp(t, 2), show: [`+ 0.25 × ${p.e} = <b>${t.toFixed(2)}</b>`]}]; },
- ladder: [{f: 'wm17ipmove', b: 'four strips, one level', w: 'The MOVE score'}, {f: 'n17ipweigh', b: 'how heavy, and can one pick it up', w: 'How each dimension is scored'}]},
+ ladder: [{f: 'wm17ipmove', b: "as wide as it", w: 'The MOVE score'}, {f: 'n17ipweigh', b: "how big is it", w: 'How each dimension is scored'}]},
 
 {id: 'I02', type: 'mc', topic: 'Tiers decide the deck',
  q: () => 'An exciting idea scores high on materiality but low on evidence. Where does it go?',
@@ -1589,7 +1589,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'Delete it.', why: 'It may still have option value.'},
   {t: 'Into the base case with a footnote.', why: 'Unproven dollars don\'t belong in base.'}],
  why: () => 'Tiers decide the deck: big provable levers lead; exciting but unproven ideas sit in upside.',
- ladder: [{f: 'n17esseven', b: 'the door, the sign, the stranger', w: 'An exciting but unproven idea'}, {f: 'n17ipshelf', b: 'three shelves', w: 'Tiers decide the deck'}]},
+ ladder: [{f: 'n17esseven', b: 'the door, the sign, the stranger', w: 'An exciting but unproven idea'}, {f: 'n17ipshelf', b: "three shelves in the", w: 'Tiers decide the deck'}]},
 
 {id: 'I03', type: 'mc', topic: 'Answer first',
  q: () => 'Which slide title follows the Pyramid Principle?',
