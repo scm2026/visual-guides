@@ -1866,7 +1866,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'A 10% loss of cash.', why: 'p10 refers to a percentile, not a size.'},
   {t: 'The average loss inside the tail.', why: 'That is conditional VaR (CVaR).'}],
  why: () => 'Cash-VaR is the loss at a chosen percentile; CVaR is the average loss within that tail.',
- ladder: [{f: 'n20cfire', b: 'a hundred years', w: 'The bad ten of a hundred'}]},
+ ladder: [{f: 'n20cfire', b: "the bell at a", w: 'The bad ten of a hundred'}]},
 
 {id: 'J15', type: 'mc', topic: 'Customizing templates',
  q: () => 'Scope narrows and a template section no longer applies. What should you do?',
