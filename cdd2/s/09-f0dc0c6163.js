@@ -1506,7 +1506,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'Note it in the appendix.', why: 'Flags need owners and responses.'},
   {t: 'Ask management for comfort.', why: 'Comfort isn\'t evidence.'}],
  why: () => 'Anchor each flag to a driver, an indicator and a term; respond in three steps; fast-moving flags go daily.',
- ladder: [{f: 'n16rfsign', b: 'when, and what hangs on it', w: 'Patterns, not worries'}, {f: 'n16rfwords', b: 'the word on the sign', w: 'Concentration haircuts'}]},
+ ladder: [{f: 'n16rfsign', b: "that one stays here", w: 'Patterns, not worries'}, {f: 'n16rfwords', b: 'the word on the sign', w: 'Concentration haircuts'}]},
 
 {id: 'H12', type: 'mc', topic: 'Not every flag is a flag',
  q: () => 'A subscription business shows negative working capital. Is that a red flag?',
