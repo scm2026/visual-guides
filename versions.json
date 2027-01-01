@@ -94,7 +94,7 @@
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
    "version": "157a4b2fc8b2",
-   "built": "2027-01-01 03:42",
+   "built": "2027-01-01 03:55",
    "bytes": 894465658,
    "clips": 699,
    "files": [
@@ -378,20 +378,20 @@
   "cdd2": {
    "title": "CDD Playbook \u00b7 Volume 2",
    "short": "CDD 2",
-   "version": "6ed4dc2ce5fe",
-   "built": "2027-01-01 03:47",
-   "bytes": 1023654215,
+   "version": "0c904daf80cc",
+   "built": "2027-01-01 04:03",
+   "bytes": 1026592681,
    "clips": 876,
    "files": [
     {
      "url": "/cdd2/index.html",
-     "bytes": 9767886,
-     "hash": "331db6c6204b5cd2"
+     "bytes": 9767813,
+     "hash": "68d07d4b8781fb87"
     },
     {
      "url": "/cdd2/clips.json",
-     "bytes": 60999,
-     "hash": "acb004f344f51e8e"
+     "bytes": 61005,
+     "hash": "e79604af85c9549f"
     },
     {
      "url": "/cdd2/s/90-7041387c7f.js",
@@ -399,9 +399,9 @@
      "hash": "7041387c7fc9e04e"
     },
     {
-     "url": "/cdd2/s/00-5721b6bb3a.js",
-     "bytes": 2099722,
-     "hash": "5721b6bb3a412516"
+     "url": "/cdd2/s/00-f74c4c9ecd.js",
+     "bytes": 2099548,
+     "hash": "f74c4c9ecd06dc50"
     },
     {
      "url": "/cdd2/s/01-853ce5da85.js",
@@ -419,14 +419,14 @@
      "hash": "b881f25e95a3c5bc"
     },
     {
-     "url": "/cdd2/s/04-706f096e8c.js",
-     "bytes": 5142729,
-     "hash": "706f096e8c986d0c"
+     "url": "/cdd2/s/04-b966fbc8bc.js",
+     "bytes": 5142735,
+     "hash": "b966fbc8bcca9b50"
     },
     {
-     "url": "/cdd2/s/05-2d08441e00.js",
-     "bytes": 12143538,
-     "hash": "2d08441e00ac3d32"
+     "url": "/cdd2/s/05-e52651e60c.js",
+     "bytes": 11887761,
+     "hash": "e52651e60c1392a8"
     },
     {
      "url": "/cdd2/s/06-dec7ee4caf.js",
@@ -689,9 +689,9 @@
      "hash": "34f52295e9cf9fab"
     },
     {
-     "url": "/cdd2/m/p2b62d1bb4fed1ebe.bin",
-     "bytes": 4434360,
-     "hash": "2b62d1bb4fed1ebe"
+     "url": "/cdd2/m/p90cb3e1fb82e5cc0.bin",
+     "bytes": 7628838,
+     "hash": "90cb3e1fb82e5cc0"
     }
    ]
   },
