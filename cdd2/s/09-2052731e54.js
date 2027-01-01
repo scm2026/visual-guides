@@ -1667,7 +1667,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
   {t: 'As many files as possible.', why: 'Organization by driver matters more than volume.'},
   {t: 'Open access for all advisors.', why: 'Classes and clean-team rules apply.'}],
  why: () => 'Folders mirror the model\'s drivers; files are named, dated and documented; data classed green, amber or red.',
- ladder: [{f: 'n18drroom', b: "edmund takes off his", w: 'Three clicks to the source'}, {f: 'n18drlabel', b: 'what is a customer', w: 'Folders, names, metadata'}]},
+ ladder: [{f: 'n18drroom', b: "edmund takes off his", w: 'Three clicks to the source'}, {f: 'n18drlabel', b: "line one on every", w: 'Folders, names, metadata'}]},
 
 {id: 'I11', type: 'mc', topic: 'Data classes',
  q: () => 'Row-level customer transactions with discount detail belong in which class?',
