@@ -1736,7 +1736,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Yes, for the top 10 accounts only.', why: 'Any coordination is gun-jumping risk.'},
   {t: 'Yes, if it is documented.', why: 'Documentation doesn\'t cure it.'}],
  why: () => 'Antitrust guardrails: competitively sensitive data only to the clean team; counsel clears sensitive agendas.',
- ladder: [{f: 'n19pstwo', b: "a new shirt already", w: 'No gun-jumping'}, {f: 'n19pswhisb', b: 'six whistles', w: 'Stop triggers'}]},
+ ladder: [{f: 'n19pstwo', b: "a new shirt already", w: 'No gun-jumping'}, {f: 'n19pswhisb', b: "learning to whistle now", w: 'Stop triggers'}]},
 
 {id: 'J02', type: 'mc', topic: 'MNPI',
  q: () => 'You\'re unsure whether a piece of information is material non-public information. What do you do?',
