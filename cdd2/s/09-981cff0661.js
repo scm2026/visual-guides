@@ -1637,7 +1637,7 @@ EXAMS.I = {title: 'Synthesis and delivery', qs: [
  film: p => { const g = p.cov - p.fc; return [
   {h: 'The gap', say: 'Covenant minus downside peak leverage.', keys: [String(p.cov), 'ENTER', String(p.fc), {k: '−', d: hp(g, 2)}], disp: hp(g, 2), show: [`${p.cov} − ${p.fc} = ${g.toFixed(2)}×`]},
   {h: 'As a share of the covenant', say: 'Divide by the covenant.', keys: [String(p.cov), {k: '÷', d: hp(g / p.cov, 4)}], disp: hp(g / p.cov, 4), show: [`${g.toFixed(2)} ÷ ${p.cov} = <b>${P(g / p.cov, 1)}</b>`]}]; },
- ladder: [{f: 'wm17rvquickb', b: "twenty too many the", w: 'Four math checks'}, {f: 'n20cbank', b: 'the counter', w: 'Headroom, defined'}]},
+ ladder: [{f: 'wm17rvquickb', b: "twenty too many the", w: 'Four math checks'}, {f: 'n20cbank', b: "the banker counts finn", w: 'Headroom, defined'}]},
 
 {id: 'I08', type: 'mc', topic: 'Alternatives',
  q: () => 'The red team breaks a key assumption. Which set of alternatives should be framed for the IC?',
