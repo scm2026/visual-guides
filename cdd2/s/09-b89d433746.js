@@ -1806,7 +1806,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Negotiate the fee down.', why: 'The account and structure are the red flags.'},
   {t: 'Split it into smaller invoices.', why: 'Splitting invoices is itself a red flag.'}],
  why: () => 'Triggers: high commissions, third-country accounts, secrecy, pressure; freeze, open a case, escalate.',
- ladder: [{f: 'n19abwhis', b: 'the whistle', w: 'Books, payments, triggers'}]},
+ ladder: [{f: 'n19abwhis', b: "the whistle edna hardly", w: 'Books, payments, triggers'}]},
 
 {id: 'J09', type: 'mc', topic: 'Testing the target',
  q: () => 'How does the playbook test a target\'s books for bribery risk?',
@@ -1816,7 +1816,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Review only the last quarter.', why: 'Too short to see patterns.'},
   {t: 'Rely on the audit opinion.', why: 'Audits are not designed to find bribery.'}],
  why: () => 'Test the ledger directly: high-risk accounts, a two-year look-back, sector-specific samples.',
- ladder: [{f: 'n19abdays', b: 'three days', w: 'The target and the deal'}]},
+ ladder: [{f: 'n19abdays', b: "the evening before once", w: 'The target and the deal'}]},
 
 {id: 'J10', type: 'mc', topic: 'Earnouts and ABAC',
  q: () => 'How should earnouts be designed with bribery risk in mind?',
@@ -1826,7 +1826,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Avoid earnouts entirely.', why: 'They are fine with clean KPIs.'},
   {t: 'Pay them in cash up front.', why: 'That isn\'t an earnout.'}],
  why: () => 'Deal protections: reps, covenants, CPs, and earnouts tied to clean KPIs with clawbacks.',
- ladder: [{f: 'n19abdays', b: 'three days', w: 'Deal protections'}]},
+ ladder: [{f: 'n19abdays', b: "the evening before once", w: 'Deal protections'}]},
 
 {id: 'J11', type: 'mc', topic: 'Acceptance tests',
  q: () => 'In the master checklist, what is an "acceptance test"?',
