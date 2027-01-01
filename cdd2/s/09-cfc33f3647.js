@@ -1516,7 +1516,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'Yes, if it is below −10% of revenue.', why: 'No such rule; check the cash cycle.'},
   {t: 'Only if the auditors flag it.', why: 'The business model explains it.'}],
  why: () => 'Check the net cash conversion cycle; customer prepayment is a feature, not a flag.',
- ladder: [{f: 'n16rfcard', b: 'three days and four questions', w: 'Card and triage'}, {f: 'tryccc', b: 'customers fund it', w: 'Customers fund it'}]},
+ ladder: [{f: 'n16rfcard', b: "a card a number", w: 'Card and triage'}, {f: 'tryccc', b: 'customers fund it', w: 'Customers fund it'}]},
 
 {id: 'H13', type: 'mc', topic: 'Choose on a frontier',
  q: () => 'How should mitigation plays be chosen?',
@@ -1526,7 +1526,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'All plays at once.', why: 'Some cost more than the risk they remove.'},
   {t: 'Whatever management prefers.', why: 'Preference isn\'t a frontier.'}],
  why: () => 'The bow-tie, targets and menu, each play modeled with lags, then a frontier.',
- ladder: [{f: 'n16mdfast', b: 'the field on the floor', w: 'Choose on a frontier'}, {f: 'n16mdrules', b: 'pipe, before, during, after', w: 'The bow-tie'}]},
+ ladder: [{f: 'n16mdfast', b: 'the field on the floor', w: 'Choose on a frontier'}, {f: 'n16mdrules', b: "every hose needs a", w: 'The bow-tie'}]},
 
 {id: 'H14', type: 'num', unit: '$', topic: 'Residual Cash-VaR',
  gen: () => ({gross: X.rnd(40, 90) * 100000, prev: X.rnd(10, 25) * 100000, tr: X.rnd(5, 15) * 100000, add: X.rnd(1, 5) * 100000}),
@@ -1559,7 +1559,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'Because risks always happen.', why: 'They might not; drilling is cheap insurance.'},
   {t: 'To replace monitoring.', why: 'Playbooks need indicators to fire them.'}],
  why: () => 'Execute without debate: pre-position, drill, and activate on KRIs.',
- ladder: [{f: 'n16mdring', b: 'the list puts out no fire', w: 'Execute without debate'}, {f: 'n16mddrill', b: 'at the table, then for real', w: 'Pre-position, then drill'}]}
+ ladder: [{f: 'n16mdring', b: "the long list in", w: 'Execute without debate'}, {f: 'n16mddrill', b: 'at the table, then for real', w: 'Pre-position, then drill'}]}
 ]};
 })();
 /* Part I exam: synthesis and delivery (chapters 17–18). */
