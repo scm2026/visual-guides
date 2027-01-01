@@ -1486,7 +1486,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
  why: p => `Probability × severity = ${p.prob} × ${$(p.sev)} = ${$(p.prob * p.sev)}. The heat-map plots both axes; the product ranks.`,
  film: p => [
   {h: 'Probability times severity', say: 'Expected loss ranks the risk.', keys: [String(p.prob), 'ENTER', String(p.sev), {k: '×', d: hp(p.prob * p.sev, 0)}], disp: hp(p.prob * p.sev, 0), show: [`${p.prob} × ${$(p.sev)} = <b>${$(p.prob * p.sev)}</b>`]}],
- ladder: [{f: 'n16rhlarge', b: 'how likely', w: 'What each risk is scored on'}]},
+ ladder: [{f: 'n16rhlarge', b: "four rangers four answers", w: 'What each risk is scored on'}]},
 
 {id: 'H10', type: 'mc', topic: 'A heat-map that decides',
  q: () => 'What makes a risk heat-map decision-grade?',
@@ -1496,7 +1496,7 @@ EXAMS.H = {title: 'Value and risk', qs: [
   {t: 'As many risks as possible.', why: 'Focus on what moves value.'},
   {t: 'Qualitative labels only.', why: 'Scores need dollars.'}],
  why: () => 'Built to change decisions: one page, scored, and wired to the model.',
- ladder: [{f: 'n16rhrules', b: 'the corner, not the forest', w: 'Built to change decisions'}, {f: 'n16rhwood', b: 'north to east: the four outside', w: 'Wired to the model'}]},
+ ladder: [{f: 'n16rhrules', b: "look at the corner", w: 'Built to change decisions'}, {f: 'n16rhwood', b: "like the spokes of", w: 'Wired to the model'}]},
 
 {id: 'H11', type: 'mc', topic: 'Red flag response',
  q: () => 'A red flag appears: top-10 customers are 48% of revenue. What are the three immediate steps?',
