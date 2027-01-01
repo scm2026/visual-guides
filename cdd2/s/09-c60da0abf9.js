@@ -1756,7 +1756,7 @@ EXAMS.J = {title: 'Standards and toolkit', qs: [
   {t: 'Yes, for summaries only.', why: 'Still client data in an unapproved tool.'},
   {t: 'Yes, if the output is checked.', why: 'Checking output doesn\'t fix the data exposure.'}],
  why: () => 'Licensed sources, approved AI, objectivity, no investment/legal/tax advice, named approvers.',
- ladder: [{f: 'n19pspagesb', b: 'the clever machine', w: 'Sources, AI, objectivity'}]},
+ ladder: [{f: 'n19pspagesb', b: "two machines julias got", w: 'Sources, AI, objectivity'}]},
 
 {id: 'J04', type: 'mc', topic: 'Conflict proximity',
  q: () => 'Your firm advised the seller on the same asset last month. How is that conflict rated?',
