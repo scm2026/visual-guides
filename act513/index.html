@@ -1012,7 +1012,7 @@ function edge(b){var st=$('.cwstage',b),v=st&&$('svg',st);if(!v||!v.getScreenCTM
   if(r.top<=y0+3&&r.bottom>y0+4)t=mix(t,solid(e,0),o);if(r.bottom>=y1-3&&r.top<y1-4)u=mix(u,solid(e,1),o)}
  t='rgb('+t.map(Math.round)+')';u='rgb('+u.map(Math.round)+')';var k=t+u;if(k!==tint||b!==kept){tint=k;kept=b;st.style.setProperty('background','linear-gradient('+t+' 50%,'+u+' 50%)','important');$('#cwstage').style.background=t;D.documentElement.style.backgroundColor=t;B.style.backgroundColor=t;var m=$('meta[name="theme-color"]');if(m){if(was==='')was=m.content;m.content=t}}
  var bar=$('.cwbar',b),h=bar?bar.offsetHeight:0,s=st.getBoundingClientRect(),H=y1-y0,gap=(s.height-H)/2,up=B.classList.contains('vgclean')?0:Math.max(0,Math.min(gap,h-gap));st.style.setProperty('--vgup',Math.round(up));b.style.setProperty('--vgbar',h+'px')}
-function leave(){B.classList.remove('vgclean');D.documentElement.style.backgroundColor='';B.style.backgroundColor='';var m=$('meta[name="theme-color"]');if(m&&was!==''){m.content=was;was=''}
+var hush=false;function leave(){hush=false;B.classList.remove('vgclean');D.documentElement.style.backgroundColor='';B.style.backgroundColor='';var m=$('meta[name="theme-color"]');if(m&&was!==''){m.content=was;was=''}
  if(kept){var s=$('.cwstage',kept);if(s){s.style.removeProperty('background');s.style.removeProperty('--vgup')}}kept=null;tint='';fig=null}
 function busy(){return B.classList.contains('cwrail')||[].some.call(D.querySelectorAll('.cwpcsbox,.cwpcspan,.crsbas,.crsside,.slv'),function(x){return x.offsetWidth>0&&getComputedStyle(x).visibility!=='hidden'})}
 /* 1 Jan 2027 (Sid: "in full screen and otherwise, when I press contents, the moment it opens ... now playing is in the middle") */
@@ -1025,12 +1025,14 @@ D.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#n
 addEventListener('keydown',function(e){if(/^c$/i.test(e.key)&&staged())setTimeout(function(){if(B.classList.contains('cwrail'))toNow()},30)});
 var pnow=null;function pageTick(){if(!side||D.hidden)return;var b=plays();if(b)seen=b;if(b&&b!==pnow){pnow=b;var u=uidOf(b);if(u&&performance.now()-held>6000)toNow();else if(u)fill(u,b,false)}}
 function tick(){var s=staged();if(!s){if(fig||kept)leave();sideSeen();pageTick();return}var b=cur();if(!b)return;
- var pl=b._playing&&b._playing();B.classList.toggle('vgclean',!!pl&&performance.now()-last>2600&&!busy());
+ var pl=b._playing&&b._playing();B.classList.toggle('vgclean',(hush||!!pl&&performance.now()-last>2600)&&!busy());
  if(b!==fig){fig=b;last=performance.now();var u=uidOf(b);if(u)fill(u,b,B.classList.contains('cwrail'))}edge(b)}
 setInterval(tick,350);setInterval(function(){if(staged()&&fig)edge(fig)},110);addEventListener('resize',function(){setTimeout(tick,60)});
 new MutationObserver(function(){var r=staged()&&B.classList.contains('cwrail');if(r&&!B._vr){var b=cur(),u=b&&uidOf(b);if(u)toNow()}if(r!==!!B._vr){B._vr=r;last=performance.now()}if(!staged()&&fig)leave()}).observe(B,{attributes:true,attributeFilter:['class']});
 /* a tap while the bars are away brings them back; a quick second tap at the left or right goes 10 seconds back or on */
-var t1=0,eat=false;addEventListener('pointerdown',function(e){eat=staged()&&B.classList.contains('vgclean')&&!!(e.target.closest&&e.target.closest('#cwstage'));last=performance.now();if(staged())B.classList.remove('vgclean');if(eat&&e.target.closest('.cwstage'))e.stopImmediatePropagation()},true);
+/* 2 Jan 2027 (Sid: "when I press spacebar to pause, then the control bar below must not popup"): with the space bar the bars stay away, paused or playing, until a tap, a click or Tab */
+addEventListener('keydown',function(e){if(e.key==='Tab'){hush=false;if(staged())B.classList.remove('vgclean');last=performance.now();return}if(e.key!==' '||!staged()||busy()||e.target.closest&&e.target.closest('input:not([type=range]),textarea,select,[contenteditable]'))return;hush=true;B.classList.add('vgclean')},true);
+var t1=0,eat=false;addEventListener('pointerdown',function(e){hush=false;eat=staged()&&B.classList.contains('vgclean')&&!!(e.target.closest&&e.target.closest('#cwstage'));last=performance.now();if(staged())B.classList.remove('vgclean');if(eat&&e.target.closest('.cwstage'))e.stopImmediatePropagation()},true);
 ['pointerup','touchstart','touchend','mousedown','mouseup'].forEach(function(n){addEventListener(n,function(e){if(window.VGTOUCH&&n.slice(0,5)==='touch')VGTOUCH(e);if(eat&&e.target.closest&&e.target.closest('#cwstage .cwstage'))e.stopImmediatePropagation()},{capture:true,passive:n!=='touchend'})});
 addEventListener('click',function(e){if(!staged()||!(e.target.closest&&e.target.closest('#cwstage .cwstage'))){eat=false;return}var n=performance.now(),x=e.clientX/innerWidth;
  if(eat){eat=false;t1=n;e.stopImmediatePropagation();e.preventDefault();return}
