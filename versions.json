@@ -3,15 +3,15 @@
   "act513": {
    "title": "ACT 513 \u00b7 Managerial Accounting",
    "short": "ACT 513",
-   "version": "f9ce75e41f68",
-   "built": "2027-01-01 19:15",
-   "bytes": 128718874,
+   "version": "2a6794f1960d",
+   "built": "2027-01-01 19:38",
+   "bytes": 128739123,
    "clips": 236,
    "files": [
     {
      "url": "/act513/index.html",
-     "bytes": 2020560,
-     "hash": "e53dcf0691f9ad32"
+     "bytes": 2040761,
+     "hash": "ed256fa5382f2cc3"
     },
     {
      "url": "/act513/clips.json",
@@ -54,9 +54,9 @@
      "hash": "f129624c90d6781b"
     },
     {
-     "url": "/act513/s/07-61fea921aa.js",
-     "bytes": 595861,
-     "hash": "61fea921aa4cdb7a"
+     "url": "/act513/s/07-ceacbca205.js",
+     "bytes": 595909,
+     "hash": "ceacbca205346b2b"
     },
     {
      "url": "/act513/s/08-81719321cc.js",
@@ -748,15 +748,15 @@
   "act512": {
    "title": "ACT 512 \u00b7 Financial Statement Analysis",
    "short": "ACT 512",
-   "version": "641fc2f96c65",
-   "built": "2026-12-29 20:16",
+   "version": "bca063e48a0c",
+   "built": "2027-01-01 19:36",
    "bytes": 155254237,
    "clips": 244,
    "files": [
     {
      "url": "/act512/index.html",
      "bytes": 2303410,
-     "hash": "951a0b7ead0deb34"
+     "hash": "bbb334560de08502"
     },
     {
      "url": "/act512/clips.json",
@@ -838,15 +838,15 @@
   "stats": {
    "title": "Statistics in Plain English",
    "short": "Statistics",
-   "version": "451a5d2196c6",
-   "built": "2026-12-30 06:13",
+   "version": "b25c44eab708",
+   "built": "2027-01-01 19:36",
    "bytes": 76877285,
    "clips": 166,
    "files": [
     {
      "url": "/stats/index.html",
      "bytes": 1692404,
-     "hash": "344e9f31e7b8b0be"
+     "hash": "53a3849e66d36713"
     },
     {
      "url": "/stats/clips.json",
