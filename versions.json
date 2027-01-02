@@ -3,15 +3,15 @@
   "act513": {
    "title": "ACT 513 \u00b7 Managerial Accounting",
    "short": "ACT 513",
-   "version": "2a6794f1960d",
-   "built": "2027-01-01 19:38",
-   "bytes": 128739123,
+   "version": "92566102215d",
+   "built": "2027-01-01 19:46",
+   "bytes": 128742025,
    "clips": 236,
    "files": [
     {
      "url": "/act513/index.html",
-     "bytes": 2040761,
-     "hash": "ed256fa5382f2cc3"
+     "bytes": 2043663,
+     "hash": "68c17ee6d70b1c89"
     },
     {
      "url": "/act513/clips.json",

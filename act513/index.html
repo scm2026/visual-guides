@@ -4009,7 +4009,7 @@ F.addTabs=(name,o)=>{const cur=F[name];if(!cur)return;const list=cur._list?cur._
   // ← → (5 seconds), Shift + ← → (previous / next beat), < > (slower / faster, also , .), M (mute) and ? (this list); Space,
   // E and V already work everywhere. ← → only move between topics when no started film is on screen. Inside the course
   // (body.crson) course.js keeps every key.
-  const PKEYS = [['Space', 'play / pause'], ['← →', 'back / forward 5 seconds'], ['Shift + ← →', 'previous / next beat'], ['< >', 'slower / faster'], ['M', 'mute / unmute'], ['S', 'subtitles on / off'],
+  const PKEYS = [['Space', 'play / pause'], ['← →', 'back / forward 5 seconds'], ['→ →', 'two quick presses: the next film'], ['← ←', 'two quick presses: the previous film'], ['Shift + ← →', 'previous / next beat'], ['< >', 'slower / faster'], ['M', 'mute / unmute'], ['S', 'subtitles on / off'],
     ['E', 'explore this frame'], ['V', 'voice on / off'], ['N', 'back to the film that is playing'], ['?', 'this list']];
   function pageHelp(show) { let k = document.querySelector('.cwkeys'); if (k || show === false) { if (k) k.remove(); return; }
     k = document.createElement('div'); k.className = 'cwkeys crskeys';
@@ -5590,7 +5590,7 @@ body.crsmodon .crshdl{display:flex}body.crscomp .crshdl{display:none!important}
   // ↑ ↓ previous / next film, < > slower / faster, ? the key list. A piece open: ← → the pieces, Esc back to the film.
   // Never while typing or on a control (a slider, a sheet cell, search). Runs in the capture phase so the page's own
   // ← → (topics, js/navkit.js) and Esc (leave focus, js/fit.js) do not also act.
-  const KEYS = [['Space', 'play / pause'], ['← →', 'back / forward 5 seconds'], ['Shift + ← →', 'previous / next beat'], ['↑ ↓', 'previous / next film'],
+  const KEYS = [['Space', 'play / pause'], ['← →', 'back / forward 5 seconds'], ['→ →', 'two quick presses: the next film'], ['← ←', 'two quick presses: the previous film'], ['Shift + ← →', 'previous / next beat'], ['↑ ↓', 'previous / next film'],
     ['< >', 'slower / faster'], ['M', 'mute / unmute'], ['S', 'subtitles on / off'], ['E', 'explore this frame: Tab / arrows / a number walk its notes and terms; [ ] preview beats; Esc done'], ['V', 'voice on / off: notes and terms read aloud (keyboard and mouse)'], ['F', 'full screen on / off'], ['Esc', 'one step back: list → piece → film → (side trip: back) → page'], ['P', 'this film\u2019s pieces: ← → pick, Enter open'],
     ['1 – 9', 'open piece 1 – 9 (0 = the film)'], ['W', 'the math film for this concept (or the concept for this math); its end or Esc comes back'], ['T', 'walk me through this topic: its basics, every film in it, its Check yourself, then the plan'], ['D', 'slow down on / off: each film starts with the key moments of its basics'], ['H', 'back to your film after a detour (walk-through, Slow down, Basics)'], ['Double tap a side', 'back / forward 10 seconds'], ['Drag (paused)', 'previous / next film'], ['?', 'this list']];
   function keyHelp(show) { let k = document.querySelector('.crskeys'); if (show === false || (k && show !== true)) { if (k) k.remove(); return; }
@@ -9538,7 +9538,8 @@ body.cwstaged.cwrail aside.side.vgcon{box-shadow:4px 0 22px rgba(28,36,54,.18)!i
 /* a second film under one heading carries its own number */
 .cwl[data-no]::before{content:attr(data-no) ' '}
 @media(min-width:981px){aside.side.vgcon{width:var(--sidew,320px)!important;flex-basis:var(--sidew,320px)!important}}
-body:has(.vgcon) #maptab{background:#fff!important;color:#1C2436!important;border:1px solid #CBD1DC!important;border-right:0!important;box-shadow:-2px 0 10px rgba(28,36,54,.14)!important}</style><script id="vgconjs">/* Contents (tools/contents, 2 Jan 2027). One list: chapters; one chapter open at a time, with Basics, its films and its exams. Opening the menu
+body:has(.vgcon) #maptab{background:#fff!important;color:#1C2436!important;border:1px solid #CBD1DC!important;border-right:0!important;box-shadow:-2px 0 10px rgba(28,36,54,.14)!important}
+.vgkey{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:9900;background:rgba(28,36,54,.92);color:#fff;font:600 16px/1.35 Inter,"Segoe UI",Arial,sans-serif;padding:11px 20px;border-radius:10px;max-width:70vw;pointer-events:none}</style><script id="vgconjs">/* Contents (tools/contents, 2 Jan 2027). One list: chapters; one chapter open at a time, with Basics, its films and its exams. Opening the menu
    always shows the same thing: the chapter of the film that plays, that film marked and in the middle. It has its own scroller, and nothing else moves it.
    Built from what every deck has: the old contents' links (parts, chapters, exams), COURSE.list() (films), the boards without a film (basics). */
 (function go(w) {
@@ -9588,12 +9589,27 @@ body:has(.vgcon) #maptab{background:#fff!important;color:#1C2436!important;borde
     if (b.dataset.ex) { const k = b.dataset.ex; return leave(() => { const o = side.querySelector(`nav [data-exam-open="${k}"]`); if (o) o.click(); }); }
     if (b.dataset.f) { const x = F[+b.dataset.f].x.box; if (staged()) { if (window.VGGO) VGGO(x); else if (window.VGSTAGE && VGSTAGE(x)) setTimeout(() => x._play0 && x._play0(), 30); setTimeout(() => mark(here()), 120); } else { seen = x; goTo(x.closest('.board') || x); mark(x); } return; }
     if (b.dataset.bs) { const [i, j] = b.dataset.bs.split(':'); return leave(() => goTo(bas[C[i].u][j])); } if (b.dataset.h) { const n = D.getElementById(b.dataset.h); if (n) leave(() => goTo(n)); } });
-  build(); side.classList.add('vgcon'); side.appendChild(el); side.scrollTop = 0; window.VGC = {show, here, build, films: F, chapters: C};
+  build(); side.classList.add('vgcon'); side.appendChild(el); side.scrollTop = 0; window.VGC = {seen: () => seen, show, here, build, films: F, chapters: C};
   // opened: show; another film: mark it, and follow it unless he is reading the list himself
   let was = false, lastB = null; new MutationObserver(() => { const v = visible(); if (v && !was) show(); was = v; }).observe(B, {attributes: true, attributeFilter: ['class']});
   const tick = () => { if (D.hidden) return; const b = staged() ? here() : (plays(seen) ? seen : (F.find(q => plays(q.x.box)) || {x: {}}).x.box); if (b && b !== lastB) { lastB = b; if (!staged()) seen = b; if (visible() && performance.now() - hold > 6000) show(); else mark(b); } else if (!b && !staged() && !N.hidden) N.hidden = true; };
   setInterval(tick, 400); setTimeout(() => { if (C.some(c => !c.ex.length) && side.querySelectorAll('nav a.exlink').length !== C.reduce((a, c) => a + c.ex.length, 0)) build(); was = visible(); show(); }, 1200);
-})(0);</script><!-- the app build (py/webbuild.py): a way back to the library, and a note when a guide that is not downloaded is opened offline -->
+})(0);
+/* Double key while a film is open (2 Jan 2027, Sid: "add the double key feature to when the films are playing as well"): → → the next film, ← ← the previous one,
+   on the page, in full screen and in the course. One press still moves 5 seconds; holding the key only moves through the film. Two presses within 0.4 s count. */
+(() => {
+  const D = document, GAP = 400; let k0 = '', t0 = 0, tt = 0;
+  const say = s => { let e = D.querySelector('.vgkey'); if (!e) { e = D.createElement('div'); e.className = 'vgkey'; e.setAttribute('role', 'status'); } (D.getElementById('cwstage') || D.body).appendChild(e); e.textContent = s; clearTimeout(tt); tt = setTimeout(() => e.remove(), 2200); };
+  const film = () => { const s = D.querySelector('#cwstage .cwatch'); if (s) return s; const b = window.VGC && VGC.seen(); if (!b) return null; const r = b.getBoundingClientRect(); return r.height && r.bottom > 60 && r.top < innerHeight - 40 ? b : null; };
+  addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') { k0 = ''; return; } if (e.repeat) { k0 = ''; return; } if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey || !e.isTrusted) return;
+    const g = e.target; if (g && g.closest && g.closest('input:not([type=checkbox]):not([type=radio]):not([type=button]),textarea,select,[contenteditable]')) return;
+    if ([...D.querySelectorAll('.slv,.exov,.exbox,[role=dialog]')].some(x => x.offsetWidth && !x.closest('#cwstage'))) return; const crs = D.body.classList.contains('crson') && !D.body.classList.contains('cwstaged'); if (D.body.classList.contains('thpieces')) return; const b = crs ? null : film(); if (!crs && !b) return;
+    const now = performance.now(), two = k0 === e.key && now - t0 < GAP; k0 = two ? '' : e.key; t0 = now; if (!two) return; e.preventDefault(); e.stopImmediatePropagation(); const d = e.key === 'ArrowRight' ? 1 : -1;
+    if (crs) { const x = [...D.querySelectorAll('[class*=crs] button')].find(q => q.offsetWidth && q.textContent.trim() === (d > 0 ? '⏭' : '⏮') && !q.closest('.cwatch')); if (x) x.click(); return; }
+    const L = VGC.films, i = L.findIndex(q => q.x.box === b), n = L[i + d]; if (i < 0) return; if (!n) return say(d > 0 ? 'This is the last film' : 'This is the first film');
+    const x = b.querySelectorAll('.cwpn')[d > 0 ? 1 : 0]; if (!x) return; x.click(); say((d > 0 ? 'Next film: ' : 'Previous film: ') + n.n + ' ' + n.t); }, true);
+})();</script><!-- the app build (py/webbuild.py): a way back to the library, and a note when a guide that is not downloaded is opened offline -->
 <a href="/" id="vglib" aria-label="Back to the library">‹ Library</a>
 <style>#vglib{position:fixed;left:calc(10px + env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));z-index:9000;background:rgba(14,29,69,.88);color:#fff;
 font:600 13px/1 -apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif;padding:9px 12px;border-radius:20px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}
