@@ -9601,10 +9601,10 @@ body:has(.vgcon) #maptab{background:#fff!important;color:#1C2436!important;borde
 (() => {
   const D = document, GAP = 400; let k0 = '', t0 = 0, tt = 0;
   const say = s => { let e = D.querySelector('.vgkey'); if (!e) { e = D.createElement('div'); e.className = 'vgkey'; e.setAttribute('role', 'status'); } (D.getElementById('cwstage') || D.body).appendChild(e); e.textContent = s; clearTimeout(tt); tt = setTimeout(() => e.remove(), 2200); };
-  const film = () => { const s = D.querySelector('#cwstage .cwatch'); if (s) return s; const b = window.VGC && VGC.seen(); if (!b) return null; const r = b.getBoundingClientRect(); return r.height && r.bottom > 60 && r.top < innerHeight - 40 ? b : null; };
+  const film = () => { const s = D.querySelector('#cwstage .cwatch'); if (s) return s; if (!window.VGC) return null; const pl = VGC.films.find(q => q.x.box._playing && q.x.box._playing()); if (pl) return pl.x.box; const b = VGC.seen(); if (!b || !b.isConnected) return null; const r = b.getBoundingClientRect(); return r.height && r.bottom > 60 && r.top < innerHeight - 40 ? b : null; };
   addEventListener('keydown', e => {
     if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') { k0 = ''; return; } if (e.repeat) { k0 = ''; return; } if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey || !e.isTrusted) return;
-    const g = e.target; if (g && g.closest && g.closest('input:not([type=checkbox]):not([type=radio]):not([type=button]),textarea,select,[contenteditable]')) return;
+    const g = e.target; if (g && g.closest && g.closest('input:not([type=checkbox]):not([type=radio]):not([type=button]):not([type=range]),textarea,select,[contenteditable]')) return;
     if ([...D.querySelectorAll('.slv,.exov,.exbox,[role=dialog]')].some(x => x.offsetWidth && !x.closest('#cwstage'))) return; const crs = D.body.classList.contains('crson') && !D.body.classList.contains('cwstaged'); if (D.body.classList.contains('thpieces')) return; const b = crs ? null : film(); if (!crs && !b) return;
     const now = performance.now(), two = k0 === e.key && now - t0 < GAP; k0 = two ? '' : e.key; t0 = now; if (!two) return; e.preventDefault(); e.stopImmediatePropagation(); move(e.key === 'ArrowRight' ? 1 : -1, b, crs); }, true);
   const next = (b, d) => { const L = window.VGC ? VGC.films : [], i = L.findIndex(q => q.x.box === b); return i < 0 ? null : L[i + d] || 0; };
