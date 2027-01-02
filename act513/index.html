@@ -1031,7 +1031,7 @@ setInterval(tick,350);setInterval(function(){if(staged()&&fig)edge(fig)},110);ad
 new MutationObserver(function(){var r=staged()&&B.classList.contains('cwrail');if(r&&!B._vr){var b=cur(),u=b&&uidOf(b);if(u)toNow()}if(r!==!!B._vr){B._vr=r;last=performance.now()}if(!staged()&&fig)leave()}).observe(B,{attributes:true,attributeFilter:['class']});
 /* a tap while the bars are away brings them back; a quick second tap at the left or right goes 10 seconds back or on */
 var t1=0,eat=false;addEventListener('pointerdown',function(e){eat=staged()&&B.classList.contains('vgclean')&&!!(e.target.closest&&e.target.closest('#cwstage'));last=performance.now();if(staged())B.classList.remove('vgclean');if(eat&&e.target.closest('.cwstage'))e.stopImmediatePropagation()},true);
-['pointerup','touchstart','touchend','mousedown','mouseup'].forEach(function(n){addEventListener(n,function(e){if(eat&&e.target.closest&&e.target.closest('#cwstage .cwstage'))e.stopImmediatePropagation()},{capture:true,passive:true})});
+['pointerup','touchstart','touchend','mousedown','mouseup'].forEach(function(n){addEventListener(n,function(e){if(window.VGTOUCH&&n.slice(0,5)==='touch')VGTOUCH(e);if(eat&&e.target.closest&&e.target.closest('#cwstage .cwstage'))e.stopImmediatePropagation()},{capture:true,passive:n!=='touchend'})});
 addEventListener('click',function(e){if(!staged()||!(e.target.closest&&e.target.closest('#cwstage .cwstage'))){eat=false;return}var n=performance.now(),x=e.clientX/innerWidth;
  if(eat){eat=false;t1=n;e.stopImmediatePropagation();e.preventDefault();return}
  if(n-t1<380&&(x<.34||x>.66)){t1=n;e.stopImmediatePropagation();e.preventDefault();var k=[].filter.call(cur().querySelectorAll('.cwsk'),function(q){return q.textContent.indexOf('10')>=0})[x<.5?0:1];if(k)k.click()}},true);
@@ -9539,7 +9539,8 @@ body.cwstaged.cwrail aside.side.vgcon{box-shadow:4px 0 22px rgba(28,36,54,.18)!i
 .cwl[data-no]::before{content:attr(data-no) ' '}
 @media(min-width:981px){aside.side.vgcon{width:var(--sidew,320px)!important;flex-basis:var(--sidew,320px)!important}}
 body:has(.vgcon) #maptab{background:#fff!important;color:#1C2436!important;border:1px solid #CBD1DC!important;border-right:0!important;box-shadow:-2px 0 10px rgba(28,36,54,.14)!important}
-.vgkey{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:9900;background:rgba(28,36,54,.92);color:#fff;font:600 16px/1.35 Inter,"Segoe UI",Arial,sans-serif;padding:11px 20px;border-radius:10px;max-width:70vw;pointer-events:none}</style><script id="vgconjs">/* Contents (tools/contents, 2 Jan 2027). One list: chapters; one chapter open at a time, with Basics, its films and its exams. Opening the menu
+.vgkey{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:9900;background:rgba(28,36,54,.92);color:#fff;font:600 16px/1.35 Inter,"Segoe UI",Arial,sans-serif;padding:11px 20px;border-radius:10px;max-width:70vw;pointer-events:none}
+.cwatch:not(.crsside *)>.cwstage{touch-action:pan-y pinch-zoom}</style><script id="vgconjs">/* Contents (tools/contents, 2 Jan 2027). One list: chapters; one chapter open at a time, with Basics, its films and its exams. Opening the menu
    always shows the same thing: the chapter of the film that plays, that film marked and in the middle. It has its own scroller, and nothing else moves it.
    Built from what every deck has: the old contents' links (parts, chapters, exams), COURSE.list() (films), the boards without a film (basics). */
 (function go(w) {
@@ -9605,10 +9606,23 @@ body:has(.vgcon) #maptab{background:#fff!important;color:#1C2436!important;borde
     if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') { k0 = ''; return; } if (e.repeat) { k0 = ''; return; } if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey || !e.isTrusted) return;
     const g = e.target; if (g && g.closest && g.closest('input:not([type=checkbox]):not([type=radio]):not([type=button]),textarea,select,[contenteditable]')) return;
     if ([...D.querySelectorAll('.slv,.exov,.exbox,[role=dialog]')].some(x => x.offsetWidth && !x.closest('#cwstage'))) return; const crs = D.body.classList.contains('crson') && !D.body.classList.contains('cwstaged'); if (D.body.classList.contains('thpieces')) return; const b = crs ? null : film(); if (!crs && !b) return;
-    const now = performance.now(), two = k0 === e.key && now - t0 < GAP; k0 = two ? '' : e.key; t0 = now; if (!two) return; e.preventDefault(); e.stopImmediatePropagation(); const d = e.key === 'ArrowRight' ? 1 : -1;
-    if (crs) { const x = [...D.querySelectorAll('[class*=crs] button')].find(q => q.offsetWidth && q.textContent.trim() === (d > 0 ? '⏭' : '⏮') && !q.closest('.cwatch')); if (x) x.click(); return; }
-    const L = VGC.films, i = L.findIndex(q => q.x.box === b), n = L[i + d]; if (i < 0) return; if (!n) return say(d > 0 ? 'This is the last film' : 'This is the first film');
-    const x = b.querySelectorAll('.cwpn')[d > 0 ? 1 : 0]; if (!x) return; x.click(); say((d > 0 ? 'Next film: ' : 'Previous film: ') + n.n + ' ' + n.t); }, true);
+    const now = performance.now(), two = k0 === e.key && now - t0 < GAP; k0 = two ? '' : e.key; t0 = now; if (!two) return; e.preventDefault(); e.stopImmediatePropagation(); move(e.key === 'ArrowRight' ? 1 : -1, b, crs); }, true);
+  const next = (b, d) => { const L = window.VGC ? VGC.films : [], i = L.findIndex(q => q.x.box === b); return i < 0 ? null : L[i + d] || 0; };
+  const label = (n, d) => n ? (d > 0 ? 'Next film: ' : 'Previous film: ') + n.n + ' ' + n.t : d > 0 ? 'This is the last film' : 'This is the first film';
+  function move(d, b, crs) { if (crs) { const x = [...D.querySelectorAll('[class*=crs] button')].find(q => q.offsetWidth && q.textContent.trim() === (d > 0 ? '⏭' : '⏮') && !q.closest('.cwatch')); if (x) x.click(); return; }
+    const n = next(b, d); if (n === null) return; say(label(n, d)); if (!n) return; const x = b.querySelectorAll('.cwpn')[d > 0 ? 1 : 0]; if (x) x.click(); }
+  /* A finger across the picture (2 Jan 2027, Sid: "swipe with finger to change video"): to the left the next film, to the right the previous one. The picture follows the finger and
+     the film's name shows; let go early and nothing happens. Up and down still scrolls the page; two fingers, a zoomed page, the screen's own edges and parts that can be dragged are left alone. */
+  let w = null; const end = go => { const v = w; w = null; if (!v) return; v.st.style.transition = 'translate .18s'; v.st.style.translate = ''; setTimeout(() => { v.st.style.transition = ''; }, 200); if (!v.h) return; if (go && Math.abs(v.dx) > NEED() && performance.now() - v.t < 1200) move(v.dx < 0 ? 1 : -1, v.b, v.crs); else { const e = D.querySelector('.vgkey'); if (e) e.remove(); } };
+  const NEED = () => Math.min(110, innerWidth * .14);
+  function touch(e) { if (e._vg) return; e._vg = 1; const q = e.touches[0];
+    if (e.type === 'touchstart') { if (w) end(false); if (e.touches.length !== 1 || (window.visualViewport && visualViewport.scale > 1.05)) return; const st = e.target.closest && e.target.closest('.cwatch .cwstage'); if (!st || st.closest('.crsside,.slv,.bmex') || e.target.closest('.drag,input,button,select,a,[draggable=true],canvas')) return;
+      if (q.clientX < 26 || q.clientX > innerWidth - 26) return; const b = st.closest('.cwatch'), crs = D.body.classList.contains('crson') && !D.body.classList.contains('cwstaged'); if (!crs && next(b, 1) === null) return; w = {b, st, crs, x: q.clientX, y: q.clientY, t: performance.now(), dx: 0, h: false};
+      for (const n of ['touchmove', 'touchend', 'touchcancel']) e.target.addEventListener(n, touch, {passive: n !== 'touchend'}); return; }   // a playing film redraws: the touched shape leaves the page, and its events then reach only the shape itself
+    if (!w) return; if (e.type === 'touchcancel') return end(false); if (e.type === 'touchend') { if (w.h && e.cancelable) e.preventDefault(); return end(true); }
+    if (e.touches.length !== 1) return end(false); const dx = q.clientX - w.x, dy = q.clientY - w.y; if (!w.h) { if (Math.abs(dy) > 12 && Math.abs(dy) > Math.abs(dx)) { w = null; return; } if (Math.abs(dx) < 14 || Math.abs(dx) < Math.abs(dy) * 1.5) return; w.h = true; w.t = Math.max(w.t, performance.now() - 300); }
+    w.dx = dx; w.st.style.transition = 'none'; w.st.style.translate = dx * .45 + 'px 0'; const far = Math.abs(dx) > NEED(); if (far && !w.crs) say(label(next(w.b, dx < 0 ? 1 : -1), dx < 0 ? 1 : -1)); else if (!far) { const k = D.querySelector('.vgkey'); if (k) k.remove(); } }
+  window.VGTOUCH = touch; ['touchstart', 'touchmove', 'touchend', 'touchcancel'].forEach(n => addEventListener(n, touch, {capture: true, passive: n !== 'touchend'}));
 })();</script><!-- the app build (py/webbuild.py): a way back to the library, and a note when a guide that is not downloaded is opened offline -->
 <a href="/" id="vglib" aria-label="Back to the library">‹ Library</a>
 <style>#vglib{position:fixed;left:calc(10px + env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));z-index:9000;background:rgba(14,29,69,.88);color:#fff;
