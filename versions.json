@@ -3,15 +3,15 @@
   "act513": {
    "title": "ACT 513 \u00b7 Managerial Accounting",
    "short": "ACT 513",
-   "version": "f651f22ab354",
-   "built": "2027-01-01 20:32",
-   "bytes": 128751481,
+   "version": "7f1085bc2a79",
+   "built": "2027-01-01 20:57",
+   "bytes": 128752118,
    "clips": 236,
    "files": [
     {
      "url": "/act513/index.html",
-     "bytes": 2053119,
-     "hash": "a96b1753df46cd36"
+     "bytes": 2053756,
+     "hash": "a95e146e23cf14a4"
     },
     {
      "url": "/act513/clips.json",
@@ -93,15 +93,15 @@
   "cdd1": {
    "title": "CDD Playbook \u00b7 Volume 1",
    "short": "CDD 1",
-   "version": "2919b2cab94d",
-   "built": "2027-01-01 20:27",
-   "bytes": 894509248,
+   "version": "4a87b235b795",
+   "built": "2027-01-01 20:57",
+   "bytes": 894509615,
    "clips": 699,
    "files": [
     {
      "url": "/cdd1/index.html",
-     "bytes": 11030804,
-     "hash": "f739b28ee5144c87"
+     "bytes": 11031171,
+     "hash": "8e4eed02614d9a63"
     },
     {
      "url": "/cdd1/clips.json",

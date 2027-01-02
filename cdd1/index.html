@@ -8676,9 +8676,9 @@ body:has(.vgcon) #maptab{background:#fff!important;color:#1C2436!important;borde
 })(0);
 /* Film keys (2 Jan 2027). Sid first asked for a double arrow while films play; then: "it supersedes the +10 -10 seek ... when I intend to quickly seek forward ten, it registers as a double key".
    So → and ← always move 5 seconds, however fast. Only where there is nothing left to seek do they change the film, as in the slides: at the end → names the next film and → again opens it;
-   at the start the same with ←. A fast run of presses that reaches the end stops there. Anywhere in a film: Shift + ↓ the next film, Shift + ↑ the previous one. */
+   at the start the same with ← ("start" and "end" are the first and last 5 seconds: one press uses them up, the next leaves the film; at first only 1 second counted, and ← ← could hardly be hit while playing). A fast run of presses that reaches the end stops there. Anywhere in a film: Shift + ↓ the next film, Shift + ↑ the previous one. */
 (() => {
-  const D = document, RUN = 500; let arm = 0, ta = 0, t0 = 0, tt = 0;
+  const D = document, RUN = 500; let arm = 0, ab = null, ta = 0, t0 = 0, tt = 0;
   const say = (s, ms) => { let e = D.querySelector('.vgkey'); if (!e) { e = D.createElement('div'); e.className = 'vgkey'; e.setAttribute('role', 'status'); } (D.getElementById('cwstage') || D.body).appendChild(e); e.textContent = s; clearTimeout(tt); tt = setTimeout(() => e.remove(), ms || 2200); };
   const film = () => { const s = D.querySelector('#cwstage .cwatch'); if (s) return s; if (!window.VGC) return null; const pl = VGC.films.find(q => q.x.box._playing && q.x.box._playing()); if (pl) return pl.x.box; const b = VGC.seen(); if (!b || !b.isConnected) return null; const r = b.getBoundingClientRect(); return r.height && r.bottom > 60 && r.top < innerHeight - 40 ? b : null; };
   addEventListener('keydown', e => {
@@ -8687,8 +8687,9 @@ body:has(.vgcon) #maptab{background:#fff!important;color:#1C2436!important;borde
     if ([...D.querySelectorAll('.slv,.exov,.exbox,[role=dialog]')].some(x => x.offsetWidth && !x.closest('#cwstage'))) return; const crs = D.body.classList.contains('crson') && !D.body.classList.contains('cwstaged'); if (D.body.classList.contains('thpieces')) return; const b = crs ? null : film(); if (!crs && !b) return;
     const stop = () => { e.preventDefault(); e.stopImmediatePropagation(); }; if (ud) { stop(); if (!e.repeat) move(k === 'ArrowDown' ? 1 : -1, b, crs); return; } if (crs) return;
     const now = performance.now(), run = now - t0 < RUN, d = k === 'ArrowRight' ? 1 : -1, t = b._time ? b._time() : 0, dur = (b._C || {}).dur || 0; t0 = now;
-    if (arm === d && now - ta < 5000) { stop(); if (e.repeat) return; arm = 0; move(d, b, false); return; } arm = 0; if (!dur || (d > 0 ? t < dur - .35 : t > 1.2)) return;
-    stop(); if (e.repeat || run) return; const n = next(b, d); if (n) { arm = d; ta = now; } if (n !== null) say(n ? (d > 0 ? 'End of this film. Press → again for ' : 'Start of this film. Press ← again for ') + n.n + ' ' + n.t : label(0, d), 5000); }, true);
+    if (arm === d && ab === b && now - ta < 5000) { stop(); if (e.repeat) return; arm = 0; move(d, b, false); return; } arm = 0;
+    if (!dur || (d > 0 ? t < dur - 5.2 : t > 5.2)) return; if (d > 0 ? t > dur - .35 : t < .35) stop();   // the last (first) 5 seconds: this press still goes to the very end (start), and the next one leaves the film
+    if (e.repeat || run) return; const n = next(b, d); if (n) { arm = d; ab = b; ta = now; } if (n !== null) say(n ? (d > 0 ? 'End of this film. Press → again for ' : 'Start of this film. Press ← again for ') + n.n + ' ' + n.t : label(0, d), 5000); }, true);
   const next = (b, d) => { const L = window.VGC ? VGC.films : [], i = window.VGC ? VGC.idx(b) : -1; return i < 0 ? null : L[i + d] || 0; };
   const label = (n, d) => n ? (d > 0 ? 'Next film: ' : 'Previous film: ') + n.n + ' ' + n.t : d > 0 ? 'This is the last film' : 'This is the first film';
   function move(d, b, crs) { if (crs) { const x = [...D.querySelectorAll('[class*=crs] button')].find(q => q.offsetWidth && q.textContent.trim() === (d > 0 ? '⏭' : '⏮') && !q.closest('.cwatch')); if (x) x.click(); return; }
